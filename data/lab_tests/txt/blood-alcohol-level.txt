@@ -1,0 +1,83 @@
+Blood Alcohol Level
+Source: https://medlineplus.gov/lab-tests/blood-alcohol-level/
+
+## Blood Alcohol Level
+
+## What is a blood alcohol test?
+A blood alcohol test measures the amount of alcohol Â (also called ethanol) in a sample of your blood. Alcohol is the ingredient in beer, wine, and distilled spirits (liquor) that makes you feel intoxicated (drunk).
+When you have an alcoholic drink, your digestive tract quickly absorbs the alcohol. It then enters your bloodstream and stays there until your liver can break it down and filter it out of your blood. Your liver needs time to do this. If you consume alcohol faster than your liver can get rid of it, your blood alcohol levels will rise. The higher these levels rise, the more intoxicated you'll feel.
+There are a few blood tests that can measure whether a person has been drinking alcohol. The most common is the blood alcohol concentration/content (BAC) test. This test shows the amount of alcohol in your blood for up to 12 hours after drinking.
+Other blood tests measure substances that may stay in your blood for weeks after you've had alcohol. These tests are typically used to test for alcohol use disorder (AUD) Â or to check whether a person recovering from AUD has stayed sober.
+Other names: blood alcohol level test, ethanol test, ethyl alcohol, blood alcohol content
+
+## What is it used for?
+A blood alcohol test is most often used to determine not only if alcohol is present in your blood but also to what extent it's affecting you. Alcohol can change various brain functions. If you've only consumed a small amount, these changes aren't often dangerous to your immediate health. Your mood might change, and your reaction time may be reduced. Larger amounts of alcohol, however, can be much more dangerous, leading to coma or even death.
+You may need to take a blood alcohol test for a number of reasons, including:
+- Legal evidence. Law officials may use BAC tests to see if someone drank while underage , broke a parole agreement, or drove while above the legal BAC limit . For quick results, a police officer may use a breathalyzer, a device that checks your breath for alcohol. Or they may bring you to a medical facility to get a blood test, which can provide a more accurate reading of your BAC.
+- Employment. Your employer may test for alcohol use before hiring you. After you're hired, they may also test you to see if you're under the influence of alcohol while on the job, especially if you're ever involved in a work accident.
+- Testing for alcohol poisoning. Hospital emergency staff may use a blood alcohol test to check for this life-threatening condition that can happen if your blood alcohol level gets dangerously high from drinking alcohol. Young children can also get alcohol poisoning from drinking household products that contain alcohol, such as mouthwash and certain cold medicines.
+- Monitoring treatment for alcohol use disorder . Some programs may require testing to see if you have been able to avoid drinking.
+
+## Why do I need a blood alcohol test?
+You may need a blood alcohol test if you are suspected of drunk driving and/or have symptoms of intoxication. These include:
+- Difficulty with balance and coordination.
+- Slurred speech.
+- Slowed reflexes.
+- Nausea and vomiting .
+- Mood changes.
+- Poor judgment.
+You or your child may also need this test if there are symptoms of alcohol poisoning. In addition to the above symptoms, alcohol poisoning can cause:
+- Confusion.
+- Irregular breathing.
+- Seizures .
+- Low body temperature.
+
+## What happens during a blood alcohol test?
+A health care professional will take a blood sample from a vein in your arm, using a small needle. After the needle is inserted, a small amount of blood will be collected into a test tube or vial. You may feel a little sting when the needle goes in or out. This process usually takes less than five minutes.
+
+## Will I need to do anything to prepare for the test?
+You don't need any special preparations for a blood alcohol test.
+
+## Are there any risks to the test?
+There is very little risk to having a blood test. You may have slight pain or bruising at the spot where the needle was put in, but most symptoms go away quickly.
+
+## What do the results mean?
+Blood alcohol level results may be given in different ways, including percentage of blood alcohol content (BAC). The legal limit for BAC is usually 0.08%, but this limit is lower in certain states and for certain driver classifications. The effects of alcohol and your level of impairment increase as your BAC increases. Typical results are below.
+- 0.01 to 0.05% BAC: You may feel relaxed, less alert, and have a slight loss of judgement.
+- 0.06-.15% BAC: You may have slurred speech, reduced muscle coordination and impaired judgement, memory or balance.
+- 0.16 to 0.30% BAC: In this range, you will feel more serious signs of intoxication such as difficulty walking and speaking. You may also feel drowsy, confused, and nauseated. You may experience gaps in memory (blackouts), vomiting or loss of consciousness.
+- Over 0.31% BAC: Levels are especially dangerous and may even be fatal. You may lose consciousness, have trouble breathing, or go into a coma.
+The timing of this test can affect the accuracy of the results. A blood alcohol test can detect alcohol in your system for up to about 12 hours after your last drink. Other factors can also affect your BAC and your level of impairment, including:
+- Weight.
+- Age.
+- Sex.
+- Type of alcohol.
+- How quickly you drank.
+- How much you ate before you drank.
+- Medicines you're taking.
+- Sensitivity (tolerance) to alcohol.
+If you have questions or concerns about your results, you may want to talk to a health care provider and/or a lawyer.
+Learn more about laboratory tests, reference ranges, and understanding results .
+
+## Is there anything else I need to know about a blood alcohol test?
+Some employers or legal officials may rely on other methods to check for alcohol use besides a breath or blood test.
+- Hair. This test can show past alcohol use over a longer period.
+- Urine. This test can check for recent alcohol use. Some urine tests can detect alcohol use over a longer time frame.
+- Saliva. This method of testing is less common, but it can still be used to see if you've recently had an alcoholic drink.
+- Sweat. This method of testing is also less common, but it can still be used to find traces of alcohol.
+
+## References
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2025. Blood Alcohol Content (BAC); [Reviewed 2022 Apr 11; cited 2025 May 27]; [about 10 screens]. Available from: https://my.clevelandclinic.org/health/diagnostics/22689-blood-alcohol-content-bac
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2025. Blood Tests; [reviewed 2022 Dec 06; cited 2025 May 27]; [about 16 screens]. Available from: https://my.clevelandclinic.org/health/diagnostics/24508-blood-tests
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2025. Drug Test; [reviewed 2022 Aug 5; cited 2025 Jun 3]; [about 12 screens]. Available from: https://my.clevelandclinic.org/health/diagnostics/10285-drug-testing
+- Ialongo C. Blood alcohol concentration in the clinical laboratory: a narrative review of the preanalytical phase in diagnostic and forensic testing. Biochem Med (Zagreb). 2024 Feb 15;34(1):010501. doi: 10.11613/BM.2024.010501. Epub 2023 Dec 15. PMID: 38107001; PMCID: PMC10564119. [cited 2025 May 28]; [about 33 screens]. Available from: https://pmc.ncbi.nlm.nih.gov/articles/PMC10564119/
+- Labcorp [Internet]. Burlington (NC): Laboratory Corporation of America(r) Holdings; c2025. Patient Test Information: Ethanol, Whole Blood; [cited 2025 May 27]; [about 4 screens]. Available from: https://www.labcorp.com/tests/017996/ethanol-whole-blood
+- Mayo Clinic: Mayo Medical Laboratories [Internet]. Mayo Foundation for Medical Education and Research; c1995-2026. Test ID: ALC: Ethanol, Blood: Test Obsolete; [cited 2026 Jan 21]; [about 2 screens]. Available from: https://www.mayocliniclabs.com/test-notifications/attachment.php?id=84263
+- National Institute on Alcohol Abuse and Alcoholism [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Understanding the Dangers of Alcohol Overdose; [updated 2024 Dec; cited 2025 May 27]; [about 4 screens]. Available from: https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/understanding-dangers-of-alcohol-overdose
+- National Institute on Alcohol Abuse and Alcoholism [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Understanding Alcohol Drinking Patterns; [updated 2025 Feb; cited 2025 May 27]; [about 5 screens]. Available from: https://www.niaaa.nih.gov/alcohol-health/overview-alcohol-consumption/moderate-binge-drinking
+- Nemours KidsHealth [Internet]. Jacksonville (FL): The Nemours Foundation; c1995-2025. Getting a Blood Test; [reviewed 2021 Sep; cited 2025 May 23]; [about 4 screens]. Available from: https://kidshealth.org/en/parents/blood-tests.html
+- Testing.com [Internet]. Seattle (WA): OneCare Media; c2025. Alcohol Blood Testing; [modified 2021 Nov 9; cited 2025 May 27]; [about 16 screens]. Available from: https://www.testing.com/tests/alcohol-blood-test/
+- Testing.com [Internet]. Seattle (WA): OneCare Media; c2025. Hair Follicle Drug Test; [modified 2021 Nov 9; cited 2025 Jun 3]; [about 18 screens]. Available from: https://www.testing.com/tests/hair-follicle-drug-test/
+- Testing.com [Internet]. Seattle (WA): OneCare Media; c2025. Urine Drug Test; [modified 2023 Feb 2; cited 2025 Jun 3]; [about 18 screens]. Available from: https://www.testing.com/tests/urine-drug-test/
+- Wolters Kluwer [Internet]. UpToDate Inc., c2026. Ethanol intoxication in adults; [updated 2026 Sep 2; cited 2026 Nov 25]. [about 14 screens]. Available from: https://www.uptodate.com/contents/ethanol-intoxication-in-adults
+The information on this site should not be used as a substitute for professional medical care or advice. Contact a health care provider if you have questions about your health.

@@ -1,0 +1,74 @@
+Therapeutic Drug Monitoring
+Source: https://medlineplus.gov/lab-tests/therapeutic-drug-monitoring/
+
+## Therapeutic Drug Monitoring
+
+## What is therapeutic drug monitoring (TDM)?
+Therapeutic drug monitoring (TDM) is testing that measures the amount of certain medicines in your blood. It checks whether the amount of medicine you take is safe and effective.
+All medicines don't require therapeutic monitoring. Usually, your health care provider can determine the right dose of medicine for you without special testing. But some medicines must maintain a certain level in your blood to work well. This is called the "therapeutic dose level."
+As soon as you take medicine, your body begins to process and remove the medicine from your body. This means that the level of the medicine in your blood will vary over time. Many things can affect how quickly this process happens, including:
+- Aging.
+- Pregnancy .
+- Illness.
+- Infection.
+If you're taking a medicine that needs to be kept at a certain level, it can be hard to figure out which dose provides enough medicine to treat your condition without causing dangerous side effects . TDM helps your provider figure out if you are taking the right dose of your medicine.
+Other names: medicine levels blood test, therapeutic drug levels
+
+## What is it used for?
+Therapeutic drug monitoring (TDM) helps determine the best dosages if you're taking certain hard-to-dose medicines. Many medicines that require TDM are ones that you might take for a long time. While you are taking the medicines, you may have changes that could affect the medicine levels in your blood. These may include:
+- Changes in your health.
+- Any other medicines you take.
+- Aging.
+For each of these changes, you may need to change your medicine dose. Otherwise, you might have too little medicine, which might not be effective, or too much (toxicity), which might not be safe.
+TDM may also be used to make sure you are taking your medicine as prescribed.
+There are many different medicines that are monitored; some of the most common ones include:
+You may also need therapeutic drug monitoring if you are taking certain biologic medicines . This type of medicine is made from living cells instead of chemicals. These cells can be used to make proteins (like insulin), antibiotics, or altered versions of your cells. By working with specific proteins or cells in your immune system , biologic medicines can often treat conditions that traditional medicine cannot (such as cancer and autoimmune diseases ).
+Like with other medicines that need therapeutic monitoring, however, your provider may closely monitor the levels of biologic medicine in your blood to make sure you don't have:
+- Low levels of the medicine in your blood, which could make the drug less effective.
+- High levels of the medicine in your blood, which could make the drug unsafe.
+- An immune response to the medicine, which is when your immune system rejects the drug.
+Monoclonal antibodies (mAb) are some of the most common biologic medicines. Laboratories make monoclonal antibodies to only work with specific cells, such as those that are cancerous. Because their targets are so specific, these artificial antibodies can make treatment much more effective. Your provider may monitor mAb levels during treatment for:
+- Cancer.
+- Organ transplant rejection.
+- Inflammation and autoimmune diseases.
+- Osteoporosis .
+- Severe viral infections .
+- Nervous system disorders.
+Other examples of biologic medicines include:
+- Adalimumab.
+- Apixaban.
+- Nivolumab.
+- Pembrolizumab.
+- Rituximab.
+
+## Why do I need TDM?
+You may need testing when you first start taking a medicine. This helps your provider figure out the most effective dose for you. Once that dose is determined, you may be tested regularly to make sure the medicine is still effective without being harmful. You may also need testing if you have symptoms of a serious side effect. Side effects can vary, depending on the medicine. Your provider will tell you which symptoms to watch out for.
+
+## What happens during TDM?
+A health care professional will take a blood sample from a vein in your arm, using a small needle. After the needle is inserted, a small amount of blood will be collected into a test tube or vial. You may feel a little sting when the needle goes in or out. This usually takes less than five minutes.
+
+## Will I need to do anything to prepare for the test?
+Depending on the type of medicine you are taking, you may need to schedule your test before or after taking your regular dose. Be sure to tell your provider if you are taking other medicines or supplements, in case they affect the results.
+
+## Are there any risks to TDM?
+There is very little risk to having a blood test. You may have slight pain or bruising at the spot where the needle was put in, but most symptoms go away quickly.
+
+## What do the results mean?
+Your results will show if medicine levels in your blood are in a range that is medically helpful but not dangerous. This is called the "therapeutic range." This range varies, depending on the type of medicine you are taking and your own health needs. If your results are not in this range, your provider may need to adjust your dosages. If your dosages change, you may get repeated tests until your medicine levels fall into the therapeutic range.
+If you have questions about your results, talk to your provider.
+Learn more about laboratory tests, reference ranges, and understanding results .
+
+## References
+- Boyer J, Hoenigl M, Kriegl L. Therapeutic drug monitoring of antifungal therapies: do we really need it and what are the best practices? Expert Rev Clin Pharmacol. 2024 Feb; 17 [cited 2025 Sep 17]; [about 1 screen]. (4):309-321. doi: 10.1080/17512433.2024.2317293. Epub 2024 Feb 21. PMID: 38379525. Available from: https://www.tandfonline.com/doi/10.1080/17512433.2024.2317293?url_ver=Z39.88-2003&rfr_id=ori:rid:crossref.org&rfr_dat=cr_pub%20%200pubmed#abstract
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2025. Biologics (Biologic Medicine); [reviewed 2024 Aug 09; cited 2025 Sep 17]; [about 7 screens]. Available from: https://my.clevelandclinic.org/health/treatments/biologics-biologic-medicine
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2025. Blood Tests; [reviewed 2022 Dec 06; cited 2025 Sep 17]; [about 16 screens]. Available from: https://my.clevelandclinic.org/health/diagnostics/24508-blood-tests
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2025. Monoclonal Antibodies; [reviewed 2021 Nov 16; cited 2025 Sep 17]; [about 9 screens]. Available from: https://my.clevelandclinic.org/health/treatments/22246-monoclonal-antibodies
+- Drugs.com [Internet]. Drugs.com; c2000-2025. What are biologic drugs and how do they work? [updated 2025 Jan 20; cited 2025 Sep 17]; [about 6 screens]. Available from: https://www.drugs.com/medical-answers/what-biologic-drug-3565613/
+- Kang JS, Lee MH. Overview of therapeutic drug monitoring. Korean J Intern Med. [Internet]. 2009 Mar [cited 2025 Sep 17]; 24(1):1-10. PubMed PMID: 19270474; PubMed Central PMCID: PMC2687654. Available from: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2687654
+- LabTestsOnline-UK [Internet]. The Association for Laboratory Medicine: Therapeutic Drug Monitoring; [reviewed 2024 Oct 25; cited 2025 Sep 17]; [5 screens]. Available from: https://labtestsonline.org.uk/tests/therapeutic-drug-monitoring
+- McCreary EK, Davis, MR, Narayanan, D, et al. Utility of triazole antifungal therapeutic drug monitoring: Insights from the Society of Infectious Diseases Pharmacists. Pharmacotherapy. [2023 Jul 17; cited 2025 Sep 17]; [about 18 screens]. Available from: https://accpjournals.onlinelibrary.wiley.com/doi/full/10.1002/phar.2850
+- McKeny PT, Nessel TA, Zito PM. Antifungal Antibiotics. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan- [Updated 2025 Jul 6; cited 2025 Sep 17]; [about 17 screens]. Available from: https://www.ncbi.nlm.nih.gov/books/NBK538168/
+- Nemours KidsHealth [Internet]. Jacksonville (FL): The Nemours Foundation; c1995-2025. Getting a Blood Test; [reviewed 2021 Sep; cited 2025 Sep 17]; [about 6 screens]. Available from: https://kidshealth.org/en/parents/blood-tests.html
+- Shubow, S., Gunsior, M., Rosenberg, A.Â et al.Â Therapeutic Drug Monitoring of Biologics: Current Practice, Challenges and Opportunities â a Workshop Report.Â AAPS JÂ 27, 62 (2025). [cited 2026 Aug 26]; [about 21 screens]. Available from: https://link.springer.com/article/10.1208/s12248-025-01050-9
+- Testing.com [Internet]. Seattle (WA): OneCare Media; c2025. Therapeutic Drug Monitoring; [modified 2021 Nov 9; cited 2025 Sep 17]; [about 12 screens]. Available from: https://www.testing.com/tests/therapeutic-drug-monitoring/
+The information on this site should not be used as a substitute for professional medical care or advice. Contact a health care provider if you have questions about your health.

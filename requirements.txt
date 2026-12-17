@@ -1,0 +1,13 @@
+
+requests
+beautifulsoup4
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-google-genai
+python-dotenv
+langchain-chroma
+chromadb
+pypdf                  
+streamlit              
+langsmith 

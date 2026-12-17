@@ -1,0 +1,77 @@
+Electromyography (EMG) and Nerve Conduction Studies
+Source: https://medlineplus.gov/lab-tests/electromyography-emg-and-nerve-conduction-studies/
+
+## Electromyography (EMG) and Nerve Conduction Studies
+
+## What are electromyography (EMG) and nerve conduction studies?
+Electromyography (EMG) and nerve conduction studies are tests that check how well your muscles and the nerves that control them are working. These nerves control your muscles by sending out electrical signals to make your muscles move. As your muscles react by tightening (contracting), they give off electrical activity, which can then be measured.
+- An EMG test looks at the electrical signals your muscles make when they are at rest and when used. A healthy muscle should not give off any electrical signals when you aren't moving it. If your muscle is damaged, it may show electrical activity while at rest or activity that is not normal while using it.
+- A nerve conduction study measures how fast and how well your body's electrical signals move along your nerves. A damaged nerve has a slower and weaker signal. This test can help check for nerve damage.
+EMG tests and nerve conduction studies can help find out if you have a health condition that has damaged your muscles or nerves or how they work together. These tests can be done separately, but they are usually done at the same time.
+Other names: electrodiagnostic study, EMG test, electromyogram, NCS, nerve conduction velocity, NCV
+
+## What are they used for?
+EMG and nerve conduction studies are used to help check for many kinds of muscle and nerve disorders. An EMG test helps find out if muscles are responding the right way to nerve signals. Nerve conduction studies help to check for nerve damage or disease. When EMG tests and nerve conduction studies are done together, it helps providers tell if your symptoms are caused by a muscle or a nerve disorder.
+
+## Why do I need an EMG test and a nerve conduction study?
+You may need these tests if you have symptoms of a muscle or nerve disorder. These symptoms include:
+- Muscle weakness
+- Tingling or numbness in arms, legs, hands, feet, and/or face
+- Muscle cramps , spasms, and/or twitching
+- Paralysis of any muscles
+
+## What happens during an EMG test and nerve conduction study?
+For an EMG test:
+- You will sit or lie on a table or bed.
+- Your provider will clean the skin over the muscle being tested.
+- Your provider will place a small needle with an electrode into the muscle. This is connected to a machine used to record your muscle's electrical activity when you move and relax it. You may have slight pain or discomfort when the electrode is inserted.
+- You will stay still while the machine records your muscle activity at rest.
+- You will tighten (contract) the muscle slowly while the machine records this muscle activity.
+- The electrode may be moved to record activity in different muscles.
+- The electrical activity is recorded and shown on a video screen. It looks like wavy and spiky lines. The activity may also be recorded and sent to an audio speaker. The audio may make popping sounds when you're contracting your muscles.
+- An EMG test may take from 30 to 60 minutes.
+For a nerve conduction study:
+- You will sit or lie on a table or bed.
+- Your provider will stick electrodes to your skin above a nerve they're checking. The electrodes, called stimulating electrodes, deliver a mild electrical pulse.
+- Your provider will attach recording electrodes to the muscles controlled by those nerves. These electrodes will record the muscles' response to the electrical stimulation from the nerve.
+- Your provider will send a small pulse of electricity through the stimulating electrodes. This stimulates the nerve to send a signal to the muscle.
+- This may cause a mild tingling feeling.
+- Your provider will write down how long it takes for your muscle to respond to the nerve signal.
+- The speed of the muscle response is called the conduction velocity.
+- A nerve conduction test may take from 15 minutes to over an hour. The length of time depends on how many nerves and muscles are tested.
+If you are having both tests, the nerve conduction study will be done first.
+
+## Will I need to do anything to prepare for these tests?
+Tell your provider if you have a pacemaker or cardiac defibrillator . Special steps will need to be taken before the test if you have one of these devices.
+Tell your provider if you take blood thinner medicines . If you're taking blood thinners, you may need to watch for more bleeding from the needle.
+Wear loose, comfortable clothing for easy access to the test area. It can be easily removed if you need to change into a hospital gown.
+Make sure your skin is clean. Don't use lotions, creams, or perfumes for a day or two before the test. They can change the results of the test.
+
+## Are there any risks to the tests?
+You may feel mild pain during an EMG test. Let your provider know if your pain becomes very uncomfortable because this may change your test results. You may have a tingly feeling, like mild static electricity, during a nerve conduction study.
+The muscles that were tested may be sore for a few days after the test. You may also have some bruises on your skin where the needles were placed.
+
+## What do the results mean?
+If your results are not normal, it can be a sign of many different conditions. Depending on which muscles or nerves are affected, it could mean one of the following:
+- Carpal tunnel syndrome , a common condition that affects nerves in the hand and arm. It causes numbness, tingling, weakness, or pain in your wrist or hand.
+- Herniated disk , a condition that happens when a part of your spine, called a disk, is damaged. Part of the disk bulges or pushes out, putting pressure on the spine which causes pain and numbness.
+- Guillain-BarrÃ© syndrome , a rare disorder that causes your immune system to attack your nerves. It can lead to numbness, tingling, and paralysis.
+- Myasthenia gravis , a rare disease that causes weakness in the muscles you can control. They may include your muscles for eye movement, facial expressions, or other muscles.
+- Muscular dystrophy (MD) , a group of genetic diseases that cause muscle weakness. This weakness can lead to trouble walking and the ability to care for yourself.
+- Charcot-Marie-Tooth disease (CMT) , a group of nerve disorders that are inherited (passed down through families). CMT causes nerve damage and muscle weakness, mostly in the arms and legs.
+- Amyotrophic lateral sclerosis (ALS), also known as Lou Gehrig's disease. It is a disorder that attacks nerve cells in your brain and spinal cord. It affects all the muscles you use to move, speak, eat, and breathe. There is no cure for ALS, and it gets worse over time.
+To understand the results of an EMG test or nerve conduction study, your provider will consider your symptoms, medical history, and the results of other tests.
+If you have questions about your results, talk to your provider.
+Learn more about laboratory tests, reference ranges, and understanding results .
+
+## References
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2023. EMG (Electromyography) ; [reviewed 2023 Feb 10; cited 2023 Oct 17]; [about 10 screens]. Available from: https://my.clevelandclinic.org/health/diagnostics/4825-emg-electromyography
+- Cleveland Clinic: Health Library: Treatments & Procedures [Internet]. Cleveland (OH): Cleveland Clinic; c2023.Nerve Conduction Study; [reviewed 2023 Mar 23; cited 2024 Jan 12]; [about 5 screens]. Available from: https://my.clevelandclinic.org/health/treatments/24821-nerve-conduction-study
+- Hinkle J, Cheever K. Brunner & Suddarth's Handbook of Laboratory and Diagnostic Tests. 2nd Ed, Kindle. Philadelphia: Wolters Kluwer Health, Lippincott Williams & Wilkins; c2014. Electromyography; p. 250-251.
+- Johns Hopkins Medicine: Health: Treatments, Tests and Therapies [Internet]. The Johns Hopkins University; c2024. Electromyography (EMG); [cited 2024 Jan 29]; [about 5 screens]. Available from: https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/electromyography-emg
+- Mayo Clinic [Internet]. Mayo Foundation for Medical Education and Research; c1998-2023. Amyotrophic lateral sclerosis: Symptoms and causes; 2023 Apr 25 [cited 2023 Oct 17]; [about 7 screens]. Available from: https://www.mayoclinic.org/diseases-conditions/amyotrophic-lateral-sclerosis/symptoms-causes/syc-20354022
+- Mayo Clinic [Internet]. Mayo Foundation for Medical Education and Research; c1998-2023. Charcot-Marie-Tooth disease: Symptoms and causes; 2023 Mar 8 [cited 2023 Oct 17]; [about 4 screens]. Available from: https://www.mayoclinic.org/diseases-conditions/charcot-marie-tooth-disease/symptoms-causes/syc-20350517
+- Mayo Clinic [Internet]. Mayo Foundation for Medical Education and Research; c1998-2023. Guillain-BarrÃ© syndrome: Symptoms and causes; 2022 Jun 14 [cited 2023 Oct 17]; [about 4 screens]. Available from: https://www.mayoclinic.org/diseases-conditions/guillain-barre-syndrome/symptoms-causes/syc-20362793
+- Merck Manual Consumer Version [Internet]. Kenilworth (NJ): Merck & Co. Inc.; c2023. Quick Facts: Electromyography (EMG) and Nerve Conduction Studies; [reviewed 2022 Aug; cited 2023 Oct 17]; [about 2 screens]. Available from: https://www.merckmanuals.com/home/quick-facts-brain-spinal-cord-and-nerve-disorders/diagnosis-of-brain-spinal-cord-and-nerve-disorders/electromyography-emg-and-nerve-conduction-studies
+- National Institute of Neurological Disorders and Stroke [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Motor Neuron Diseases; [updated 2023 Jan 23; cited 2023 Oct 17]; [about 7 screens]. Available from: https://www.ninds.nih.gov/health-information/disorders/motor-neuron-diseases
+The information on this site should not be used as a substitute for professional medical care or advice. Contact a health care provider if you have questions about your health.

@@ -1,0 +1,76 @@
+CA-125 Blood Test (Ovarian Cancer)
+Source: https://medlineplus.gov/lab-tests/ca-125-blood-test-ovarian-cancer/
+
+## CA-125 Blood Test (Ovarian Cancer)
+
+## What is a CA-125 blood test?
+This test measures the amount of a protein called CA-125 (cancer antigen 125) in a sample of your blood. CA-125 is a type of tumor marker. Tumor markers are substances that are often made by cancer Â cells or by normal cells in response to cancer.
+Organs in the female reproductive system (such as the ovaries and fallopian tubes) may make CA-125 when those organs are inflamed. This may happen in response to normal bodily functions, such as a menstrual period . However, your body may also produce high levels of CA-125 in response to ovarian cancer .
+The ovaries are a pair of female reproductive glands that store ova (eggs) and make female hormones . Ovarian cancer happens when the cells in an ovary begin to grow out of control.
+Other names: cancer antigen 125, glycoprotein antigen, ovarian cancer antigen, CA-125 tumor marker
+
+## What is it used for?
+Measuring certain tumor markers often help health care providers treat cancer. So, because high levels of CA-125 can be a sign of ovarian cancer, a CA-125 blood test can help your provider:
+- See if ovarian cancer treatment is working or to check if ovarian cancer has come back. This is the most common use of CA-125 blood testing.
+- To learn more about a growth or lump in your pelvis (the area below your belly). If a suspicious lump shows up on imaging , such as an ultrasound , your provider may check your CA-125 levels along with other tests to find out whether the lump could be ovarian cancer.
+- To screen Â for ovarian cancer if your risk is very high. If your family health history includes ovarian cancer, your provider may suggest a CA-125 blood test and other tests to look for signs of cancer.
+Your provider cannot use a CA-125 to screen for ovarian cancer if you aren't at high risk. That's because other conditions that aren't cancer can also cause high CA-125 levels. These include:
+- Endometriosis
+- Pelvic inflammatory disease (PID)
+- Uterine fibroids
+- Liver disease
+Natural bodily functions such as your menstrual period and pregnancy Â can also cause high CA-125 levels.
+
+## Why do I need a CA-125 blood test?
+If you've been diagnosed with ovarian cancer , you may have several CA-125 blood tests:
+- During your treatment to see if your cancer is going away.
+- After your treatment, to check if your cancer has returned.
+If you have a lump in your pelvis that could be ovarian cancer , your provider may use Â a CA-125 test to help find out if it could be ovarian cancer. But only a biopsy Â can diagnose ovarian cancer.
+If you have a very high risk of getting ovarian cancer , your provider may suggest checking your CA-125 levels. If they're high, you'll probably need more tests to find out if you have cancer. You're more likely to get ovarian cancer if you:
+- Have a mother or sister, or two or more other relatives who've had ovarian cancer.
+- Have family members who've had breast cancer or colorectal cancer Â (colon cancer).
+- Have inherited certain gene changes Â or conditions that increase your risk of ovarian cancer, such as: Changes in your BRCA 1 or BRCA 2 Â genes. Lynch syndrome (also called hereditary non-polyposis colorectal cancer), an inherited disorder that increases the risk for many types of cancer.
+- Changes in your BRCA 1 or BRCA 2 Â genes.
+- Lynch syndrome (also called hereditary non-polyposis colorectal cancer), an inherited disorder that increases the risk for many types of cancer.
+- Have had breast, uterine Â (uterus), or colorectal cancer.
+If you're concerned about getting ovarian cancer, talk with your provider about your risk.
+
+## What happens during a CA-125 blood test?
+A health care professional will take a blood sample from a vein in your arm, using a small needle. After the needle is inserted, a small amount of blood will be collected into a test tube or vial. You may feel a little sting when the needle goes in or out. This usually takes less than five minutes.
+
+## Will I need to do anything to prepare for the test?
+You don't need any special preparations for a CA-125 blood test.
+
+## Are there any risks to the test?
+There is very little risk to having a blood test. You may have slight pain or bruising at the spot where the needle was put in, but most symptoms go away quickly.
+
+## What do the results mean?
+Your provider will review your CA-125 test results along with other information about your condition. Together, you can discuss how your results affect your diagnosis, treatment, and need for more testing.
+In general:
+- If you are being treated for ovarian cancer , and the results of several tests show that your CA-125 levels are going down, it usually means that the treatment is helping.  If your levels go up or stay the same over time, it may mean that the treatment isn't working.
+- If you have finished your treatment for ovarian cancer and your CA-125 levels begin to increase over time, your cancer may be coming back.
+- If you have a high risk for ovarian cancer or have a suspicious pelvic lump , high CA-125 levels could be a sign of cancer. Your provider will usually order more tests to make a diagnosis.
+While high CA-125 levels don't always mean ovarian cancer, a normal CA-125 test result doesn't rule  it out. That's because CA-125 levels may be low in the early stages of cancer. And not everyone with ovarian cancer makes high levels of CA-125.
+Talk with your provider if you have questions about your results.
+Learn more about laboratory tests, reference ranges, and understanding results .
+
+## Is there anything else I need to know about a CA-125 blood test?
+The most common type of ovarian cancer is epithelial ovarian cancer. If you have been treated for this type of cancer, you may be tested for a tumor marker called HE4 along with CA-125. Some studies show that measuring both tumor markers provides more accurate information to check whether treatment is working and to look for the return of this type of cancer.
+
+## References
+- American Cancer Society [Internet]. Atlanta (GA): American Cancer Society Inc.; c2025. Can Ovarian Cancer Be Found Early?; [updated 2020 Jul 24; cited 2025 Jun 10]; [about 2 screens]. Available from: https://www.cancer.org/cancer/ovarian-cancer/detection-diagnosis-staging/detection.html
+- American Cancer Society [Internet]. Atlanta (GA): American Cancer Society Inc.; c2025. Key Statistics for Ovarian Cancer; [updated 2025 Jan 16; cited 2025 Jun 10]; [about 2 screens]. Available from: https://www.cancer.org/cancer/ovarian-cancer/about/key-statistics.html
+- American Cancer Society [Internet]. Atlanta (GA): American Cancer Society Inc.; c2025. What Is Ovarian Cancer?; [updated 2018 Apr 11; cited 2025 Jun 10]; [about 3 screens]. Available from: https://www.cancer.org/cancer/ovarian-cancer/about/what-is-ovarian-cancer.html
+- American Cancer Society [Internet]. Atlanta (GA): American Cancer Society Inc.; c2025. Ovarian Cancer Early Detection, Diagnosis, and Staging; [updated 2025 Aug 8; cited 2025 Aug 20]; [about 15 screens]. Available from: https://www.cancer.org/cancer/types/ovarian-cancer/detection-diagnosis-staging.html
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2025. Blood Tests; [reviewed 2022 Dec 06; cited 2025 Jun 10]; [about 16 screens]. Available from: https://my.clevelandclinic.org/health/diagnostics/24508-blood-tests
+- Gandhi T, Bhatt H. Cancer Antigen 125. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-. [Updated 2024 May 2 ; cited 2025 Jun 10]; [about 10 screens]. Available from: https://www.ncbi.nlm.nih.gov/books/NBK562245/
+- Innao P, Pothisuwan M, Pengsa P. Does Human Epididymis Protein 4 (HE4) Have a Role in Prediction of Recurrent Epithelial Ovarian Cancer. Asian Pac J Cancer Prev [Internet]. 2016 [cited 2025 Jun 11]; 17(9):4483-4486. PMID: 27797265. Available from: https://www.ncbi.nlm.nih.gov/pubmed/27797265
+- Mayo Clinic [Internet]. Mayo Foundation for Medical Education and Research; c1998-2025. CA 125 test: Overview; 2025 Mar 07 [cited 2025 Jun 10]; [about 10 screens]. Available from: https://www.mayoclinic.org/tests-procedures/ca-125-test/about/pac-20393295
+- Mayo Clinic: Mayo Medical Laboratories [Internet]. Mayo Foundation for Medical Education and Research; c1995-2025. Test ID: CA25: Cancer Antigen 125 (CA 125), Serum: Clinical and Interpretive; [cited 2025 Jun 10]; [about 2 screens]. Available from: https://www.mayocliniclabs.com/test-catalog/overview/9289#Clinical-and-Interpretive
+- NOCC: National Ovarian Cancer Coalition [Internet] Dallas (TX): National Ovarian Cancer Coalition; c2025. How is Ovarian Cancer Diagnosed?; [reviewed 2023 Dec; cited 2025 Jun 10]; [about 8 screens]. Available from: https://ovarian.org/about-ovarian-cancer/diagnosis/
+- NOCC: National Ovarian Cancer Coalition [Internet] Dallas (TX): National Ovarian Cancer Coalition; c2025. What is Ovarian Cancer?; [reviewed 2023 Jul; cited 2025 Jun 10]; [about 7 screens]. Available from: https://ovarian.org/about-ovarian-cancer/what-is-ovarian-cancer/
+- National Cancer Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Ovarian, Fallopian Tube, and Primary Peritoneal Cancer Screening (PDQ(r)) - Patient Version; [updated 2025 Feb 12; cited 2025 Jun 10]; [about 11 screens]. Available from: https://www.cancer.gov/types/ovarian/patient/ovarian-prevention-pdq
+- Nemours KidsHealth [Internet]. Jacksonville (FL): The Nemours Foundation; c1995-2025. Getting a Blood Test; [reviewed 2021 Sep; cited 2025 Jun 10]; [about 4 screens]. Available from: https://kidshealth.org/en/parents/blood-tests.html
+- Testing.com [Internet]. Seattle (WA): OneCare Media; c2025. CA-125; [modified 2021 Nov 9; cited 2025 Jun 10]; [about 11 screens]. Available from: https://www.testing.com/tests/ca-125/
+- Testing.com [Internet]. Seattle (WA): OneCare Media; c2025. Human Epididymis Protein 4 (HE4); [modified 2020 Apr 24; cited 2025 Jun 10]; [about 10 screens]. Available from: https://www.testing.com/tests/human-epididymis-protein-4-he4/
+The information on this site should not be used as a substitute for professional medical care or advice. Contact a health care provider if you have questions about your health.

@@ -1,0 +1,67 @@
+Phenylketonuria (PKU) Screening
+Source: https://medlineplus.gov/lab-tests/phenylketonuria-pku-screening/
+
+## Phenylketonuria (PKU) Screening
+
+## What is a PKU screening test?
+A PKU screening test measures the amount of a protein called phenylalanine (Phe) in a sample of a newborn's blood. Phe is in all foods that contain protein such as milk, meats, and nuts. It's also in an artificial sweetener called aspartame. If a newborn has high levels of Phe in their blood, it could mean that they have phenylketonuria Â (PKU).
+PKU is a rare genetic disorder , meaning it's caused by changes (also called variants Â or mutations) in a gene. Genes are parts of DNA in your cells that you inherit from your parents. You inherit two copies of each gene, one from each parent. Genes carry information that controls what you look like and how your body works.
+The gene involved in PKU helps make a substance that breaks down part of Phe in food. So, a change in that gene can make it harder for your body to break Phe down. This means that if you have PKU and eat foods with Phe, the Phe will build up in your blood. High levels of Phe can permanently damage your nervous system and brain, leading to various health problems such as seizures and possibly learning disabilities .
+PKU can vary from mild to severe, depending on whether the changed gene still works somewhat or has stopped working completely.
+Other names: PKU newborn screening, PKU test
+
+## What is it used for?
+A PKU test is used to see if a newborn has high blood levels of Phe in their blood. Though PKU is rare, all newborns in the United States are tested for it. That's because:
+- The test is easy and has almost no health risks. And doing the test may save a baby from lifelong brain damage and/or other serious health problems.
+- If PKU is found early, a special diet that's low in protein and Phe may help prevent health problems.
+If a newborn does have high Phe levels, that may mean that they have PKU. However, more tests may be needed to confirm or rule out a diagnosis.
+
+## Why does my baby need a PKU screening test?
+Newborns in the United States are required to get a PKU test. A PKU test is usually part of a series of tests called a newborn screening Â that is performed between 24 and 72 hours after birth. Some older infants and children may need testing if they were born in another country or if the results of their newborn screening were negative for PKU, especially if they have any symptoms of PKU. Symptoms include:
+- Seizures .
+- Skin Rashes, such as eczema .
+- Delayed development.
+- Intellectual and/or learning difficulties.
+- A musty odor in the breath, skin, and/or urine (pee).
+- Unusually small head (microcephaly).
+- Psychiatric problems such as mental health disorders.
+- Nausea and vomiting.
+
+## What happens during a PKU screening test?
+A health care provider will clean your baby's heel with alcohol. Then the provider will stick the baby's heel with a small needle to collect a few drops of blood. The heel will then be bandaged.
+To get accurate test results, the baby needs to have some protein from breast milk or formula before the blood sample is taken. That's why the test is usually done a day or two after birth. If your baby wasn't born in the hospital or if you left the hospital early, be sure to talk with your child's provider to schedule a PKU test as soon as possible.
+
+## Will I need to do anything to prepare my baby for the test?
+There are no special preparations needed for a PKU test.
+
+## Are there any risks to the test?
+There is very little risk to your baby from a needle stick blood test. Your baby may feel a little pinch when the heel is poked. A small bruise may form on the heel, but it should go away quickly.
+
+## What do the results mean?
+If the results are normal , it means that the amount of Phe in your baby's blood was normal. So, your baby is unlikely to have PKU. But if the test was done sooner than 24 hours after birth, your baby may need to be tested again at 1 to 2 weeks of age.
+If both parents know they carry a gene for PKU and your baby's test is normal, the baby should have genetic testing . This blood test will check the baby's genes for changes. The results will diagnose PKU or rule it out for certain. If your baby does have PKU, genetic testing can also help your provider understand how serious the condition is and how best to treat it.
+If your baby's results are not normal , it means high levels of Phe were found in your baby's blood. Your baby most likely has PKU. Your provider may order more tests to confirm or rule out PKU. These tests may include more blood tests and/or urine tests .
+If your baby is diagnosed with PKU, you can safely give your baby formula that doesn't contain Phe. Breastmilk does contain Phe, so if you would like to breastfeed, talk with your baby's provider to find out if your baby can safely have any amount of breastmilk.
+After infancy, people with PKU are generally treated with a special-low protein diet, including some food supplements, to make sure they have proper nutrition .
+Learn more about laboratory tests, reference ranges, and understanding results .
+
+## Is there anything else I need to know about a PKU screening test?
+If you're pregnant, your baby could have PKU even if you and the baby's other parent don't have it. That's because you have two copies of all your genes, one from each parent. To have PKU, you must have changes in both copies of the gene that causes PKU.
+If each parent has one changed gene for PKU, a fetus could inherit two changed genes and be born with the disease.
+A prenatal screening test Â can show whether your baby may have PKU. The test uses either a sample of:
+- Amniotic fluid that surrounds the fetus in the uterus. Your provider will remove a small amount of fluid by inserting a needle into your belly during a procedure called amniocentesis .
+- Tissue from part of the placenta, the organ that grows in the uterus to provide nutrients and oxygen to the fetus. This sample is taken using a needle inserted into your abdomen (belly) or a tube inserted through your vagina in a procedure called chorionic villus sampling .Â
+Your provider or a genetic counselor can help you decide if prenatal testing for PKU is right for you.
+
+## References
+- American Pregnancy Association [Internet]. Irving (TX): American Pregnancy Association; c2025. Phenylketonuria (PKU); [cited 2025 Oct 2]; [about 12 screens]. Available from: https://americanpregnancy.org/healthy-pregnancy/birth-defects/phenylketonuria/
+- Eunice Kennedy Shriver National Institute of Child Health and Human Development [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Other Phenylketonuria (PKU) FAQs; [reviewed 2024 Jan 16; cited 2025 Oct 2]; [about 5 screens]. Available from: https://www.nichd.nih.gov/health/topics/pku/conditioninfo/faqs
+- Eunice Kennedy Shriver National Institute of Child Health and Human Development [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; About Phenylketonuria (PKU): [reviewed 2024 Jan 16; cited 2025 Oct 2]; [about 2 screens]. Available from: https://www.nichd.nih.gov/health/topics/pku/conditioninfo/default
+- March of Dimes [Internet]. White Plains (NY): March of Dimes; c2025. PKU (Phenylketonuria) in Your Baby; [updated 2021 May; cited 2025 Oct 2]; [about 6 screens]. Available from: https://www.marchofdimes.org/complications/phenylketonuria-in-your-baby.aspx
+- Mayo Clinic [Internet]. Mayo Foundation for Medical Education and Research; c1998â2025. Phenylketonuria (PKU): Diagnosis and treatment; 2022 May 13 [cited 2025 Oct 2]; [about 16 screens]. Available from: https://www.mayoclinic.org/diseases-conditions/phenylketonuria/diagnosis-treatment/drc-20376308
+- Mayo Clinic [Internet]. Mayo Foundation for Medical Education and Research; c1998â2025. Phenylketonuria (PKU): Symptoms and causes; 2022 May 13 [cited 2025 Oct 2]; [about 13 screens]. Available from: https://www.mayoclinic.org/diseases-conditions/phenylketonuria/symptoms-causes/syc-20376302
+- Merck Manual Consumer Version [Internet]. Kenilworth (NJ): Merck & Co. Inc.; c2025. Phenylketonuria (PKU); [updated 2025 Apr; cited 2025 Oct 2]; [about 4 screens]. Available from: https://www.merckmanuals.com/home/children-s-health-issues/hereditary-metabolic-disorders/phenylketonuria-pku
+- National Cancer Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; NCI Dictionary of Cancer Terms: gene; [cited 2025 Oct 2]; [about 1 screen1]. Available from: https://www.cancer.gov/publications/dictionaries/cancer-terms/def/gene
+- National PKU Alliance [Internet]. Eau Claire (WI): National PKU Alliance. C2025. About PKU; [cited 2025 Oct 2]; [about 5 screens]. Available from: https://www.npkua.org/What-is-PKU/About-PKU
+- NORD: National Organization for Rare Disorders [Internet]. Danbury (CT): NORD: National Organization for Rare Disorders; c2025. Phenylketonuria; [updated 2025 May 8; cited 2025 Oct 2]; [about 11 screens]. Available from: https://rarediseases.org/rare-diseases/phenylketonuria
+The information on this site should not be used as a substitute for professional medical care or advice. Contact a health care provider if you have questions about your health.

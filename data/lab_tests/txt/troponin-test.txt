@@ -1,0 +1,79 @@
+Troponin Test
+Source: https://medlineplus.gov/lab-tests/troponin-test/
+
+## Troponin Test
+
+## What is a troponin test?
+A troponin test measures the level of troponin in a sample of your blood. Troponin is a protein that's mostly found in the cells of your heart muscle. There are two main types: troponin I and troponin T. A troponin test measures both of these types.
+Normally, troponin levels in blood are so low that only the most sensitive types of tests can measure them. But if your heart muscle is damaged, troponin leaks into your bloodstream, causing your troponin levels to rise.
+The most common cause of this is a heart attack . Heart attacks damage the heart by suddenly blocking the blood flow that brings oxygen to part of the heart muscle. Without oxygen from blood, heart muscle cells die and release troponin. The more damage there is to the heart, the more troponin is released into the blood. So, measuring the amount of troponin in the blood can also help estimate how much of the heart has been damaged and how severe the damage may be.
+Other names: cardiac troponin I (cTnI), cardiac troponin T (cTnT), cardiac troponin (cTn), cardiac-specific troponin I and troponin T
+
+## What is it used for?
+A troponin test is mainly used to:
+- Confirm whether a person is having or has recently had a heart attack. This is the most common reason for troponin testing. It's usually done in the emergency room along with other heart tests, such as an EKG (also called an ECG or electrocardiogram). A provider will consider symptoms along with the results of an EKG and troponin test to diagnose a heart attack.
+- Monitor heart health after a person has had a heart attack. A provider will frequently measure troponin levels to see if theyâre going down. If theyâre going down, it usually means the heart muscle is recovering.
+- Diagnose and monitor unstable angina . Angina is chest pain that happens if part of the heart muscle doesn't get as much blood as it needs. Unstable angina is a type of angina that happens at any time, even during rest. It's a medical emergency because it can lead to a heart attack.
+- Check heart health after a surgery that could damage the heart. In this case, a troponin test may be done before and after surgery so that the results can be compared.
+If your provider thinks you may have had a heart attack, they may check your troponin levels two or more times over a 24-hour period. Thatâs because troponin levels can continue to rise for about 24 hours after a heart attack begins. The results of these tests show how fast your troponin level increased and the highest level it reached. Your provider can then use this information to help estimate how much of your heart muscle is damaged and how well youâll recover.
+
+## Why do I need a troponin test?
+You may need a troponin test if you have symptoms of a heart attack. Heart attack symptoms can vary from mild to severe. The symptoms one person has may not be the same as someone elseâs. Symptoms may include:
+- Chest pain, heaviness, or discomfort in the center or left side of the chest
+- Pain or discomfort in one or both arms, your back, shoulders, neck, jaw, or above your belly button
+- Trouble breathing when resting or doing light physical activity
+- Nausea and vomiting
+- Feeling unusually tired for no reason, sometimes for days
+- Dizziness and light-headedness
+- Sweating a lot for no reason
+- Rapid or irregular heartbeat (arrhythmia)
+If you have symptoms of a heart attack, call 911 right away. Quick medical attention could save your life.
+You may also need troponin testing if you're having surgery that could affect your heart.
+
+## What happens during a troponin test?
+A health care professional will take a blood sample from a vein in your arm, using a small needle. After the needle is inserted, a small amount of blood will be collected into a test tube or vial. You may feel a little sting when the needle goes in or out. This usually takes less than five minutes.
+
+## Will I need to do anything to prepare for the test?
+You don't need any special preparations for a troponin test. However, tell your provider if youâre taking any supplements. Certain supplements containing B7 (also called biotin) can make your troponin results appear lower than they really are.
+
+## Are there any risks to the test?
+There is very little risk to having a blood test. You may have slight pain or bruising at the spot where the needle was put in, but most symptoms go away quickly.
+
+## What do the results mean?
+To understand the results of a troponin test for chest pain and other symptoms of a heart attack, your provider will consider your symptoms, medical history, and the results of other tests.
+- If your first troponin test results are normal and you have symptoms of a heart attack, you'll probably be retested during the next 12 hours. That's because increased troponin levels usually don't show up for about 2 to 3 hours after a heart attack begins. So, results from a later test may show high troponin levels. In the meantime, the results of other tests and exams will help your provider know whether to start treatment for a heart attack right away.
+- If your troponin test results show normal troponin levels 12 hours after your symptoms began , you probably did not have a heart attack.
+- If your test results show troponin levels that are above a healthy range , it usually means you have some damage in your heart muscle. Your provider may check your troponin levels two or more times over a 24-hour period.
+Very high troponin levels most often mean you've had a heart attack. However, high levels can also be caused by unstable angina and many other conditions that can damage the heart. These include:
+- Irregular heartbeat (arrhythmia), especially a heartbeat that's too fast
+- Heart failure
+- Heart valve disease
+- Infection or inflammation of the heart muscle (myocarditis)
+- Heart surgery
+- Intense exercise over a long time, such as running a marathon
+- Chest injuries
+- Chronic kidney disease
+- A blood clot in your lungs (pulmonary embolism)
+- Sepsis
+- A severe COVID-19 infection
+Your provider may order other tests to find the cause of high troponin levels if they donât think youâve had a heart attack.
+If youâve had a heart attack and your provider is using troponin tests to monitor your heartâs recovery, talk with your provider about what your results mean. Your provider will likely compare these results to previous troponin test results to see if your levels are going down.
+Talk with your provider if you have any questions about your results.
+Learn more about laboratory tests, reference ranges, and understanding results .
+
+## References
+- Aaron Shekka Espinosa, Shafaat Hussain, Amin Al-Awar, Sandeep Jha, Ahmed Elmahdy, Mana Kalani, Yalda Kakei, Ermir Zulfaj, Emma Aune, Angela Poller, Emanuele Bobbio, Sigurdur Thoirleifsson, Rickard Zeijlon, Thorstein Gudmundursson, Mathias Wernbom, Bertil Lindahl, Christian L Polte, Elmir Omerovic, Ola Hammarsten, BjÃ¶rn Redfors, Differences between cardiac troponin I vs. T according to the duration of myocardial ischaemia, European Heart Journal. Acute Cardiovascular Care , Volume 12, Issue 6, June 2023 [cited 2026 Oct 29], Pages 355â363. Available from: https://doi.org/10.1093/ehjacc/zuad01
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2026.Troponin Test; [reviewed 2022 Mar 17; cited 2026 Oct 29]; [about 4 screens]. Available from: https://my.clevelandclinic.org/health/diagnostics/22770-troponin-test
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2026. Blood Tests; [reviewed 2022 Dec 06; cited 2026 Oct 29]; [about 16 screens]. Available from: https://my.clevelandclinic.org/health/diagnostics/24508-blood-testsâ¯
+- Mingels AM, Mills NL, Mueller C. Cardiac troponin T and I: back to basics. Eur Heart J Acute Cardiovasc Care. 2023 Jul 19 [cited 2026 Oct 29];12(9):631-632. doi: 10.1093/ehjacc/zuad084. PMID: 37467051; PMCID: PMC10577520. Available from: https://pmc.ncbi.nlm.nih.gov/articles/PMC10577520/
+- National Cancer Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; NCI Dictionary of Cancer Terms: sensitivity; [cited 2026 Oct 29]; [about 1 screens]. Available from: https://www.cancer.gov/publications/dictionaries/cancer-terms/def/sensitivity
+- National Heart, Lung, and Blood Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Angina (Chest Pain): Types; [updated 2022 Mar 24; cited 2026 Oct 29]; [about 3 screens]. Available from: https://www.nhlbi.nih.gov/health/angina/types
+- National Heart, Lung, and Blood Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Heart Attack: Symptoms; [updated 2022 Mar 24; cited 2026 Oct 29]; [about 3 screens]. Available from: https://www.nhlbi.nih.gov/health/heart-attack/symptoms
+- National Heart, Lung, and Blood Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Signs, Symptoms, and Complications - Heart Attack - What Are the Symptoms of a Heart Attack?; [cited 2026 Oct 29]; [about 3 screens]. Available from: https://www.nhlbi.nih.gov/node/4280
+- Nemours KidsHealth [Internet]. Jacksonville (FL): The Nemours Foundation; c1995-2026. Getting a Blood Test; [reviewed 2026 Mar; cited 2026 Oct 29]; [about 4 screens]. Available from: https://kidshealth.org/en/parents/blood-tests.html
+- Ravanavena A, Ravindra C, Igweonu-Nwakile EO, Ali S, Paul S, Yakkali S, Teresa Selvin S, Thomas S, Bikeyeva V, Abdullah A, Radivojevic A, Abu Jad AA, Balani P. Absolute Versus Relative Changes in Cardiac Troponins in the Diagnosis of Myocardial Infarction: A Systematic Review and Meta-Analysis. Cureus. 2022 Jul 28 [cited 2026 Oct 29];14(7):e27414. doi: 10.7759/cureus.27414. PMID: 35915617; PMCID: PMC9338783. Available from: https://pmc.ncbi.nlm.nih.gov/articles/PMC9338783/
+- Sjur H. Tveit, Peder L. Myhre, Nils Jakob S. Hoff, Tri M. Le, IngebjÃ¸rg Seljeflot, Ragnhild RÃ¸ysland, Arne Didrik HÃ¸iseth, Helge RÃ¸sjÃ¸, TorbjÃ¸rn Omland, Superiority of high sensitivity cardiac troponin T vs. I for long-term prognostic value in patients with chest pain; data from the Akershus cardiac Examination (ACE) 3 study, Clinical Biochemistry, Volume 78, 2020 [cited 2026 Oct 29], Pages 10-17, ISSN 0009-9120. Available from: https://doi.org/10.1016/j.clinbiochem.2019.12.016
+- Stark M, Kerndt CC, Sharma S. Troponin. [Updated 2026 Jan 10; cited 2026 Oct 29]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2026 Jan-. Available from: https://www.ncbi.nlm.nih.gov/books/NBK507805/#_article-30637_s4_
+- Testing.com [Internet]. Seattle (WA): OneCare Media; c2026. Cardiac Biomarkers; [modified 2021 Nov 9; cited 2026 Oct 29]; [about 13 screens]. Available from: https://www.testing.com/tests/cardiac-biomarkers/
+- Testing.com [Internet]. Seattle (WA): OneCare Media; c2026. Troponin T (High Sensitivity) Cardiac Test; [modified 2026 Aug 6; cited 2026 Oct 29]; [about 13 screens]. Available from: https://www.testing.com/tests/troponin/
+The information on this site should not be used as a substitute for professional medical care or advice. Contact a health care provider if you have questions about your health.

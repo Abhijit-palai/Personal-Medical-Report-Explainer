@@ -1,0 +1,78 @@
+Bacteria Culture Test
+Source: https://medlineplus.gov/lab-tests/bacteria-culture-test/
+
+## Bacteria Culture Test
+
+## What is a bacteria culture test?
+A bacteria culture test can determine if you have a bacterial infection Â and, if so, which type of bacteria is causing it. To do a bacterial culture test, you will need to give a sample of your blood, urine, skin, or other tissue. The type of sample depends on where the infection is located.
+Bacteria are one-celled organisms. There are many different kinds of bacteria. They live just about everywhere in your body and on your skin. Some types of bacteria are harmless or even helpful, while other bacteria can cause infections and disease.
+Knowing what type of bacteria is causing your infection helps determine the best treatment. Your health care provider will need to examine many bacteria cells to find out the type of bacteria. Your sample will be sent to a lab where the bacteria cells will be put in a dish with a special substance that allows bacteria to grow. It normally takes one to two days to grow enough bacteria for the test. So your test results are often ready within a few days. But some types of bacteria grow slowly, so sometimes your results may take several days or longer.
+
+## What is it used for?
+Bacteria culture tests are used to help diagnose certain types of infections. The most common types of bacteria tests and their uses are:
+Throat Culture
+- Used to diagnose or rule out strep throat .
+- Test procedure: Your provider uses a special swab to take a sample from the back of your throat and tonsils.
+- Your provider uses a special swab to take a sample from the back of your throat and tonsils.
+Urine Culture
+- Used to diagnose a urinary tract infection Â and identify the bacteria causing the infection.
+- Test procedure: You provide a sterile urine sample in a container, following special instructions.
+- You provide a sterile urine sample in a container, following special instructions.
+Sputum Culture
+Sputum, also known as phlegm, is a thick type of mucus that is made in your lungs and can be coughed up. It is different from spit or saliva.
+- Used to help diagnose bacterial or fungal infections in your respiratory tract, such as bacterial pneumonia , tuberculosis , bronchiectasis , and histoplasmosis .
+- Test procedure: You provide a sputum sample, usually by coughing it up into a special cup. In certain cases, you may need to have a bronchoscopy Â to get a sample. A bronchoscopy involves inserting a flexible tube through your nose or mouth and into your lungs.
+- You provide a sputum sample, usually by coughing it up into a special cup. In certain cases, you may need to have a bronchoscopy Â to get a sample. A bronchoscopy involves inserting a flexible tube through your nose or mouth and into your lungs.
+Blood Culture
+- Used to look for bacterial or fungal infections in your blood.
+- Test procedure: A health care professional takes a blood sample, usually from a vein in your arm.
+- A health care professional takes a blood sample, usually from a vein in your arm.
+Stool Culture
+Another name for stool (poop) is feces.
+- Used to detect bacterial infections in your digestive system, including food poisoning . Because many things can cause digestive illness, this test is often done with other tests to look for viruses and parasites Â that may be causing symptoms.
+- Test procedure: You provide a sample of your feces in a clean container.
+- You provide a sample of your feces in a clean container.
+Wound Culture
+- Used to find infections in open wounds or on burn injuries .
+- Test procedure: A health care professional uses a special swab to collect a sample of cells or pus from your wound. For deeper wounds, a syringe may be used to draw out fluid, or you may have a biopsy Â to remove a piece of tissue from the wound.
+- A health care professional uses a special swab to collect a sample of cells or pus from your wound. For deeper wounds, a syringe may be used to draw out fluid, or you may have a biopsy Â to remove a piece of tissue from the wound.
+
+## Why do I need a bacteria culture test?
+Your provider may order a bacteria culture test if you have symptoms of a bacterial infection. The symptoms vary depending on the type of infection.
+
+## Why do I have to wait so long for my results?
+Bacteria culture tests require a large number of cells to accurately identify what type of bacteria may be causing an infection. Most test samples don't include enough cells for that. So, your sample is sent to a lab and put in a dish with a special substance that allows bacteria cells to grow until there are enough to test. Most disease-causing bacteria will be ready for testing within one to two days, but some types of bacteria take five days or longer to grow enough cells.
+
+## Will I need to do anything to prepare for the test?
+There are many different types of bacteria culture tests. Ask your provider if you need to do anything to prepare for your test.
+
+## Are there any risks to the test?
+There are no known risks to having a swab or blood test or to providing a urine, sputum, wound, or stool sample.
+
+## What do the results mean?
+If harmful bacteria are found in your sample , it usually means you have a bacterial infection. The test should also identify what type of bacteria is causing the infection. Your provider may order more tests to confirm the diagnosis or to see how serious the infection is.
+Your provider may also order a test to determine which medicine will best treat the type of bacteria causing your infection. This test is called an antibiotic sensitivity test or a susceptibility test. It checks to see how sensitive the bacteria are to different antibiotic medicines . If you have questions about your results, talk with your provider.
+Learn more about laboratory tests, reference ranges, and understanding results .
+
+## Is there anything else I should know about a bacteria culture test?
+If your results show you don't have a bacterial infection, you should not take antibiotic medicines. Antibiotics only treat bacterial infections. Taking antibiotics when you don't need them won't help you feel better and may lead to a serious problem known as antibiotic resistance .
+Antibiotic resistance allows harmful bacteria to change in a way that makes antibiotics less effective or not effective at all. Resistant bacteria may continue to grow and multiply, making infections difficult and sometimes impossible to treat. These infections can spread to other people.
+
+## References
+- Centers for Disease Control and Prevention [Internet]. Atlanta: U.S. Department of Health and Human Services; Fungal Diseases: About Histoplasmosis; [reviewed 2024 Apr 24; cited 2024 Sep 16]; [about 3 screens]. Available from: https://www.cdc.gov/histoplasmosis/about/
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2024. Bacteria Culture Test; [reviewed 2021 Nov 24; cited 2024 Sep 16]; [about 7 screens]. Available from: https://my.clevelandclinic.org/health/diagnostics/22155-bacteria-culture-test
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2024. Blood Tests; [reviewed 2022 Dec 06; cited 2024 Sep 16]; [about 16 screens]. Available from: https://my.clevelandclinic.org/health/diagnostics/24508-blood-tests
+- FDA: US Food and Drug Administration [Internet]. Silver Spring (MD): U.S. Department of Health and Human Services; Combating Antibiotic Resistance; [current as of 2019 Oct 29; cited 2024 Sep 16]; [about 4 screens]. Available from: https://www.fda.gov/consumers/consumer-updates/know-when-and-how-use-antibiotics-and-when-skip-them
+- Giuliano C, Patel CR, Kale-Pradhan PB. A Guide to Bacterial Culture Identification And Results Interpretation. P T. 2019 Apr; [cited 2024 Sep 16]; 44(4):192-200. PMID: 30930604; PMCID: PMC6428495.
+- Merck Manuals: Professional Version [Internet]. Kenilworth (NJ): Merck & Co., Inc.; c2024. Culture; [revised 2022 Oct; cited 2024 Sep 16]; [about 4 screens]. Available from: http://www.merckmanuals.com/professional/infectious-diseases/laboratory-diagnosis-of-infectious-disease/culture
+- Merck Manuals: Professional Version [Internet]. Kenilworth (NJ): Merck & Co., Inc.; c2024. Overview of Bacteria; [revised 2024 May; cited 2024 Sep 16]; [about 6 screens]. Available from: https://www.merckmanuals.com/professional/infectious-diseases/bacteria-and-antibacterial-medications/overview-of-bacteria
+- National Cancer Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; NCI Dictionary of Cancer Terms: Bacteria; [cited 2024 Sep 16]; [about 1 screen]. Available from: https://www.cancer.gov/publications/dictionaries/cancer-terms/def/bacteria
+- Nemours KidsHealth [Internet]. Jacksonville (FL): The Nemours Foundation; c1995-2024. Getting a Blood Test; [reviewed 2021 Sep; cited 2024 Sep 16]; [about 4 screens]. Available from: https://kidshealth.org/en/parents/blood-tests.html
+- Testing.com [Internet]. Seattle (WA).: OneCare Media; c2024. Bacterial Wound Culture; [modified 2020 Feb 19; cited 2024 Sep 16]; [about 6 screens]. Available from: https://www.testing.com/tests/bacterial-wound-culture/
+- Testing.com [Internet]. Seattle (WA).: OneCare Media; c2024. Sputum Culture, Bacteria; [modified 2020 Jan 14; cited 2024 Sep 16]; [about 12 screens]. Available from: https://www.testing.com/tests/sputum-culture-bacterial/
+- Testing.com [Internet]. Seattle (WA).: OneCare Media; c2024. Blood Culture; [modified 2022 Feb 11; cited 2024 Sep 16]; [about 11 screens]. Available from: https://www.testing.com/tests/blood-culture/
+- Testing.com [Internet]. Seattle (WA).: OneCare Media; c2024. Stool Culture; [modified 2021 Nov 9; cited 2024 Sep 16]; [about 10 screens]. Available from: https://www.testing.com/tests/stool-culture/
+- Testing.com [Internet]. Seattle (WA).: OneCare Media; c2024. Strep Throat Test; [modified 2021 Jan 27; cited 2024 Sep 16]; [about 7 screens]. Available from: https://www.testing.com/tests/strep-throat-test/
+- Testing.com [Internet]. Seattle (WA).: OneCare Media; c2024. Antibiotic Susceptibility Testing; [modified 2020 Dec 18; cited 2024 Sep 16]; [about 7 screens]. Available from: https://www.testing.com/tests/antibiotic-susceptibility-testing/
+- Testing.com [Internet]. Seattle (WA).: OneCare Media; c2024. Urine Culture Test; [modified 2022 Sep 29; cited 2024 Sep 16]; [about 7 screens]. Available from: https://www.testing.com/tests/urine-culture/
+The information on this site should not be used as a substitute for professional medical care or advice. Contact a health care provider if you have questions about your health.

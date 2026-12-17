@@ -1,0 +1,83 @@
+Xylose Testing
+Source: https://medlineplus.gov/lab-tests/xylose-testing/
+
+## Xylose Testing
+
+## What is a xylose test?
+Xylose, also known as D-xylose, is a type of sugar ( carbohydrate ) that is normally easily absorbed by your intestines. A xylose test checks the level of xylose in both your blood and urine to see how well you absorb carbohydrates.
+Usually, your body digests in stages. The proteins , fats , and carbohydrates in the food you eat are:
+- Broken down in the stomach by acid and enzymes (proteins that speed up certain chemical reactions in your body)
+- Broken down further in your small intestines by pancreatic enzymes and bile (liquid made in your liver to help digest fats)
+- Absorbed into your intestines to be used or stored
+If you don't have enough bile or pancreatic enzymes, the carbohydrates and other foods you eat can't be digested well. Lower-than-normal xylose levels can mean there is a problem with your body's ability to absorb nutrients.
+Xylose testing is no longer routinely ordered to check for malabsorption , and it may not be available everywhere. This test may be ordered as a follow-up test to other tests, such as a fecal fat test.
+Other names: xylose tolerance test, xylose absorption test, D-xylose tolerance test, D-xylose absorption test
+
+## What is it used for?
+A xylose test is most often used to:
+- Help diagnose malabsorption disorders, conditions that affect your ability to digest and absorb nutrients from food
+- Find out why a child is not gaining weight, especially if the child seems to be eating enough food
+
+## Why do I need a xylose test?
+You may need this test if you have symptoms of a malabsorption disorder, which include:
+- Chronic (long-lasting) diarrhea
+- Abdominal (belly) pain
+- Bloating (a feeling of fullness or swelling in your belly)
+- Gas
+- Weight loss for no known reason, or in children, not being able to gain weight
+
+## What happens during a xylose test?
+A xylose test involves taking timed samples of your blood and urine. You will be tested before and after drinking a solution containing eight ounces of water mixed with a small amount of xylose.
+For the blood tests:
+- A health care professional will take a blood sample from a vein in your arm, using a small needle. After the needle is inserted, a small amount of blood will be collected into a test tube or vial. You may feel a little sting when the needle goes in or out. This usually takes less than five minutes.
+- Next, you will drink the xylose solution.
+- You will be asked to rest quietly.
+- Your provider will take another blood sample two hours later. For children, it may be one hour later.
+For the urine tests , you will need to:
+- Go to the bathroom to empty your bladder before starting the urine (pee) test or drinking the xylose solution. You won't save that urine.
+- After you drink the xylose solution, you will collect all your urine for the next five hours.
+- Your provider will give you instructions on how to collect your urine during the five-hour period.
+Each of your samples will be tested for xylose. This includes the first fasting blood sample, the blood sample taken two hours later, and the five-hour urine sample.
+
+## Will I need to do anything to prepare for the test?
+You will need to fast (not eat or drink) for eight hours before the test. Children younger than nine years old should fast for four hours before the test.
+For 24 hours before the test, you must avoid foods high in a type of sugar known as pentose, which is similar to xylose. These foods include jams, pastries, and fruits.
+Some medicines may affect your test results. You may need to stop taking certain medicines before this test, so tell your provider about everything you take. But don't stop taking any medicines unless your provider tells you to.
+Your provider will let you know if you need to do any other preparations.
+
+## Are there any risks to the test?
+There is very little risk to having a blood test. You may have slight pain or bruising at the spot where the needle was put in, but most symptoms go away quickly.
+The xylose solution may make you feel nauseous.
+There is no risk to having a urine test.
+
+## What do the results mean?
+High levels of xylose are normal. It means that your intestines are absorbing the xylose. If your results are high, that may mean that your symptoms are not caused by malabsorption.
+If your results showed lower-than-normal levels of xylose in the blood or urine, it may mean you have a malabsorption disorder, such as:
+- Celiac disease , a chronic (long-lasting) digestive and immune disorder that damages your small intestine. It is triggered by foods that contain gluten. Gluten is a protein found in wheat, barley, rye, and other grains.
+- Crohn's disease , a chronic condition that causes inflammation in your digestive tract.
+- Whipple disease, a rare condition that prevents the small intestine from allowing nutrients to pass into the rest of the body.
+Lower-than-normal levels may also be caused by an infection from a parasite , such as:
+- Hookworm
+- Giardiasis
+If your xylose blood levels were normal but urine levels were low , it may be a sign of kidney disease and/or malabsorption.
+You may need more tests before your provider can make a diagnosis. To understand the results of your xylose testing, your provider may consider your symptoms, medical history, and the results of other tests.
+Talk to your provider if you have questions about your or your child's results.
+
+## Is there anything else I need to know about xylose testing?
+A xylose test takes a long time. You may want to bring a book, game, or other activity to keep yourself or your child busy while you wait.
+Learn more about laboratory tests, reference ranges, and understanding results .
+
+## References
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2024. Blood Tests; [reviewed 2022 Dec 06; cited 2024 Apr 22]; [about 16 screens]. Available from: https://my.clevelandclinic.org/health/diagnostics/24508-blood-tests
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2024. Crohn's Disease; [reviewed 2023 Dec 04; cited 2024 Apr 22]; [about 16 screens]. Available from: https://my.clevelandclinic.org/health/diseases/9357-crohns-disease
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2024.Malabsorption; [reviewed 2022 Apr 06; cited 2024 Apr 23]; [about 11 screens]. Available from: https://my.clevelandclinic.org/health/diseases/22722-malabsorption
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2024. Steatorrhea; [reviewed 2022 Aug 15; cited 2024 Apr 23]; [about 8 screens]. Available from: https://my.clevelandclinic.org/health/symptoms/24049-steatorrhea-fatty-stool
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2024.Whipple's Disease; [reviewed 2021 Jun 11; cited 2024 Apr 22]; [about 9 screens]. Available from: https://my.clevelandclinic.org/health/diseases/5958-whipples-disease
+- Hinkle J, Cheever K. Brunner & Suddarth's Handbook of Laboratory and Diagnostic Tests. 2nd Ed, Kindle. Philadelphia: Wolters Kluwer Health, Lippincott Williams & Wilkins; c2014. D-Xylose Absorption; p. 227.
+- Mayo Clinic [Internet]. Mayo Foundation for Medical Education and Research; c1998-2024. Celiac disease: Symptoms and causes; 2023 Sept 12 [cited 2024 Apr 22]; [about 7 screens]. Available from: https://www.mayoclinic.org/diseases-conditions/celiac-disease/symptoms-causes/syc-20352220
+- Merck Manual Consumer Version [Internet]. Kenilworth (NJ): Merck & Co., Inc.; c2024. Overview of Malabsorption; [updated 2023 Mar; cited 2024 Apr 22]; [about 4 screens]. Available from: https://www.merckmanuals.com/home/digestive-disorders/malabsorption/overview-of-malabsorption
+- Nemours KidsHealth [Internet]. Jacksonville (FL): The Nemours Foundation; c1995-2024. Getting a Blood Test; [reviewed 2021 Sep; cited 2024 Apr 22]; [about 4 screens]. Available from: https://kidshealth.org/en/parents/blood-tests.html
+- Quest Diagnostics [Internet]. Quest Diagnostics; c2000-2019. Test Center: d-Xylose Absorption Test, Blood, 1 Hour; [cited 2026 Jul 15]; [about 2 screens]. Available from: https://testdirectory.questdiagnostics.com/test/test-detail/1199/d-xylose-absorption-test-blood-1-hour?cc=MASTER
+- Testing.com [Internet]. Seattle (WA).: OneCare Media; c2024. Xylose Absorption Test; [modified 2019 Nov 15; cited 2024 Apr 23]; [about 6 screens]. Available from: https://www.testing.com/tests/xylose-absorption-test/
+- Zuvarox T, Belletieri C. Malabsorption Syndromes. [Updated 2023 Jul 24; cited 2024 Apr 23]. [about 13 screens]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2024 Jan-. Available from: https://www.ncbi.nlm.nih.gov/books/NBK553106/
+The information on this site should not be used as a substitute for professional medical care or advice. Contact a health care provider if you have questions about your health.

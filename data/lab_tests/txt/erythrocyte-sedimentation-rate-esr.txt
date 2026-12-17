@@ -1,0 +1,75 @@
+Erythrocyte Sedimentation Rate (ESR)
+Source: https://medlineplus.gov/lab-tests/erythrocyte-sedimentation-rate-esr/
+
+## Erythrocyte Sedimentation Rate (ESR)
+
+## What is an erythrocyte sedimentation rate (ESR)?
+Erythrocytes are red blood cells. The sedimentation rate is the time it takes for your red blood cells to settle at the bottom of a test tube. An erythrocyte sedimentation rate (ESR) is a blood test that can show if you have inflammation in your body. Inflammation is your immune system's response to injury, infection, and many other conditions, including immune system disorders , certain cancers , and blood disorders .
+To do an ESR test, a sample of your blood is sent to a lab. A health care professional places the sample in a tall, thin test tube and measures how quickly your red blood cells settle or sink to the bottom of the tube. Typically, red blood cells sink slowly. But inflammation makes red blood cells stick together in clumps. These clumps of cells are heavier than single cells, so they sink faster.
+If an ESR test shows that your red blood cells sink faster than expected, it may mean you have a medical condition causing inflammation. How quickly the red blood cells in your sample fall to the bottom of the test tube is a sign of how much inflammation you have. Faster ESR rates mean higher levels of inflammation. But an ESR test alone cannot diagnose which condition is causing the inflammation.
+Other names: ESR, SED rate sedimentation rate; Westergren sedimentation rate
+
+## What is it used for?
+An ESR test can be used with other tests to help diagnose and monitor conditions that cause inflammation. Many conditions cause inflammation, including arthritis , vasculitis , infections, and inflammatory bowel diseases ( ulcerative colitis and Crohn's disease ). An ESR may also be used to monitor an existing condition.
+
+## Why do I need an ESR?
+Your health care provider may order an ESR if you have symptoms of a condition that causes inflammation. Your symptoms will depend on the condition you may have, but they may include:
+- Headaches
+- Unexplained fever
+- Unexplained weight loss
+- Joint stiffness
+- Neck or shoulder pain
+- Loss of appetite
+- Anemia
+
+## What happens during an ESR?
+A health care professional will take a blood sample from a vein in your arm, using a small needle. After the needle is inserted, a small amount of blood will be collected into a test tube or vial. You may feel a little sting when the needle goes in or out. This usually takes less than five minutes.
+
+## Will I need to do anything to prepare for an ESR?
+You don't need any special preparations for this test. But if your provider ordered other tests on your blood sample, you may need to fast Â (not eat or drink) for several hours before the test. Your provider will let you know if there are any special instructions to follow.
+
+## Are there any risks to the test?
+There is very little risk to having an ESR. You may have slight pain or bruising at the spot where the needle was put in, but most symptoms go away quickly.
+
+## What do the results mean?
+Your provider will use your ESR test results, medical history, symptoms, and other test results to make a diagnosis. An ESR test alone cannot diagnose conditions that cause inflammation.
+A high ESR test result means your red blood cells sank faster than normal. This may be from a condition that causes inflammation, such as:
+- Giant cell arteritis , inflammation (swelling) of your arteries, usually in your scalp, neck, and arms
+- Arthritis
+- Systemic vasculitis, inflammation of your blood vessel walls, which can affect any of your organs
+- Polymyalgia rheumatica
+- Inflammatory bowel disease
+- Kidney disease
+- Infections
+- Rheumatoid arthritis and other autoimmune diseases
+- Heart disease
+- Certain cancers
+A low ESR test result means your red blood cells sank slower than normal. This may be caused by conditions such as:
+- A blood disorder, such as: Polycythemia, an increase in your red blood cells, which causes your blood to thicken Sickle cell disease (SCD) Leukocytosis, a very high white blood cell count (WBC)
+- Polycythemia, an increase in your red blood cells, which causes your blood to thicken
+- Sickle cell disease (SCD)
+- Leukocytosis, a very high white blood cell count (WBC)
+- Heart failure
+- Certain kidney and liver problems
+If your ESR results are not normal, it doesn't always mean you have a medical condition that needs treatment. Normal ESR levels will vary, depending on your age and sex. Also, pregnancy , your menstrual cycle , aging, obesity , drinking alcohol regularly, and exercise can affect ESR results. Â Certain medicines and supplements Â may also affect your results, so be sure to tell your provider about any medicines or supplements you are taking.
+Learn more about laboratory tests, reference ranges, and understanding results .
+
+## Is there anything else I need to know about an ESR?
+Because an ESR can't diagnose a specific disease, your provider may order other tests at the same time. Also, it's possible to have a condition that causes inflammation and still have a normal ESR result. A C-reactive protein (CRP) test Â is commonly done with an ESR to provide more information.
+
+## References
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2024. Blood Tests; [reviewed 2022 Dec 06; cited 2024 Oct 11]; [about 16 screens]. Available from: https://my.clevelandclinic.org/health/diagnostics/24508-blood-tests
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2024. Sed Rate (Erythrocyte Sedimentation Rate or ESR) Test; [reviewed 2024 Feb 20; cited 2024 Oct 11]; [about 12 screens]. Available from: https://my.clevelandclinic.org/health/diagnostics/17747-sed-rate-erythrocyte-sedimentation-rate-or-esr-test
+- Csernok E, Bossuyt X. Investigations in systemic vasculitis. The role of the laboratory. Best Pract Res Clin Rheumatol. 2018 Feb [cited 2024 Oct 21];32(1):52-62. doi: 10.1016/j.berh.2018.07.005. Epub 2018 Aug 16. PMID: 30526898.
+- Kellner CP. Erythrocyte Sedimentation Rate. [updated 2019 Nov 22; cited 2024 Oct 11]. In Medscape: Drugs & Diseases: Oncology [Internet]. Atlanta (GA): WebMD LLC; c1994-2024. Available from: https://emedicine.medscape.com/article/2085201-overview#showall
+- Mayo Clinic [Internet]. Mayo Foundation for Medical Education and Research; c1998-2024. Sed rate (erythrocyte sedimentation rate); [cited 2024 Oct 11]; [about 4 screens]. Available from: https://www.mayoclinic.org/tests-procedures/sed-rate/about/pac-20384797
+- MDS Manual Consumer Version [Internet]. Kenilworth (NJ): Merck & Co., Inc.; c2024. Lab Test: Erythrocyte Sedimentation Rate (ESR); [cited 2024 Oct 11]; [about 2 screens]. Available from: https://www.merckmanuals.com/home/multimedia/lab-tests/erythrocyte-sedimentation-rate-esr
+- National Cancer Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; NCI Dictionary of Cancer Terms: erythrocyte sedimentation rate; [cited 2024 Oct 11]; [about 1 screen]. Available from: https://www.cancer.gov/publications/dictionaries/cancer-terms/def/erythrocyte-sedimentation-rate
+- National Heart, Lung, and Blood Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; What is Vasculitis?; [updated 2023 May 22; cited 2024 Oct 21]; [about 3 screens]. Available from: https://www.nhlbi.nih.gov/health/vasculitis
+- Nemours KidsHealth [Internet]. Jacksonville (FL): The Nemours Foundation; c1995-2024. Blood Test: Erythrocyte Sedimentation Rate (EST); [reviewed 2023 Aug; cited 2024 Oct 11]; [about 2 screens]. Available from: https://kidshealth.org/en/parents/test-esr.html
+- Nemours KidsHealth [Internet]. Jacksonville (FL): The Nemours Foundation; c1995-2024. Getting a Blood Test; [reviewed 2021 Sep; cited 2024 Oct 11]; [about 4 screens]. Available from: https://kidshealth.org/en/parents/blood-tests.html
+- Pathology Tests Explained [Internet]. Alexandria (Australia): Australasian Association for Clinical Biochemistry and Laboratory Medicine; c2026.  Erythrocyte sedimentation rate (ESR); [reviewed 2025 May 18; cited 2026 Sep 17]; [about 6 screens]. Available from: https://ptex.au/ptests.php?q=Erythrocyte%20sedimentation%20rate%20(ESR)
+- Pillai AA, Fazal S, Mukkamalla SKR, et al. Polycythemia. [Updated 2023 May 20; cited 2024 Oct 21]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2024 Jan-. Available from: https://www.ncbi.nlm.nih.gov/books/NBK526081/
+- Testing.com [Internet]. Seattle (WA): OneCare Media; c2024. Erythrocyte Sedimentation Rate (ESR); [modified 2022 Aug 27; cited 2024 Oct 11]; [about 6 screens]. Available from: https://www.testing.com/tests/erythrocyte-sedimentation-rate-esr/
+- Tishkowski K, Gupta V. Erythrocyte Sedimentation Rate. [Updated 2023 Apr 23; cited 2024 Oct 11]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2024 Jan-. Available from: https://www.ncbi.nlm.nih.gov/books/NBK557485/
+The information on this site should not be used as a substitute for professional medical care or advice. Contact a health care provider if you have questions about your health.

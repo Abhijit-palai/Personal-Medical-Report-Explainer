@@ -1,0 +1,91 @@
+C-Peptide Test
+Source: https://medlineplus.gov/lab-tests/c-peptide-test/
+
+## C-Peptide Test
+
+## What is a C-peptide test?
+This test measures the level of C-peptide in a sample of your blood or urine (pee). C-peptide is a chain of amino acids (the building blocks of proteins) that your pancreas makes in the process of making insulin. Insulin is a hormone that your pancreas makes to help blood glucose Â (blood sugar) get into your cells, where it can be used for energy. This helps keep your blood glucose at healthy levels.
+C-peptide and insulin enter your bloodstream at the same time and in equal amounts, but C-peptide stays in your blood longer. It is also unaffected by outside sources of insulin such as the medicines involved in diabetes Â treatment. In other words, C-peptide can give an accurate picture of how much insulin your body is making naturally.
+Because of this, health care providers may rely on a C-peptide test to measure insulin levels rather than testing insulin levels directly.
+Other names: insulin C-peptide, connecting peptide insulin, proinsulin C-peptide
+
+## What is it used for?
+A C-peptide test can provide important information to help:
+- Find the cause of hypoglycemia (low blood glucose). Some types of hypoglycemia are linked to high insulin levels. By checking your C-peptide levels, your provider can tell whether this is the case. Some causes of this kind of hypoglycemia include: Liver or kidney disease . Malnutrition . Drinking too much alcohol Â without eating. A tumor in your pancreas Â (uncommon). Side effects from certain diabetes medicines , including insulin.
+- Liver or kidney disease .
+- Malnutrition .
+- Drinking too much alcohol Â without eating.
+- A tumor in your pancreas Â (uncommon).
+- Side effects from certain diabetes medicines , including insulin.
+- Manage diabetes treatment. If you have type 1 or type 2 diabetes, treatment decisions may depend on knowing how much insulin your pancreas is making. A C-peptide test can provide an accurate measurement, even if you take insulin for diabetes. That's because your C-peptide levels depend only on how much insulin your pancreas makes.
+- Monitor treatment for a tumor in your pancreas, called an insulinoma (uncommon). These tumors make too much insulin and cause low blood glucose. They are almost always benign (not cancer) and can usually be removed with surgery.
+- Find out whether you have type 1 or type 2 Â diabetes if your diagnosis is uncertain. Usually, your health care provider can diagnose which type of diabetes you have without this test. But in certain cases, your provider may need to use a C-peptide test to make their diagnosis.
+
+## Why do I need a C-peptide test?
+You may need a C-peptide test if you have been diagnosed with a pancreatic tumor (insulinoma) or hypoglycemia (low blood glucose) without a clear cause.
+Hypoglycemia is a condition in which your blood glucose is lower than what is healthy for you. If you have hypoglycemia, you may experience:
+- Shakiness
+- Sweating
+- Headache
+- Hunger or nausea
+- An irregular or fast heartbeat (called arrhythmia )
+- Dizziness
+- Fatigue
+In more extreme cases, hypoglycemia can cause confusion, coma , and seizures .
+You may also need the test if you have diabetes and:
+- Take insulin, and your provider is considering changing your treatment.
+- Have type 2 diabetes, and your provider wants to see if you need to start taking insulin.
+- Have hypoglycemia, which could be caused by taking too much diabetes medicines.
+
+## What happens during a C-peptide test?
+A C-peptide test usually uses a sample of your blood. But the test may also be done on a sample of all your urine collected over a 24-hour period.
+During a blood test , a health care professional will take a blood sample from a vein in your arm, using a small needle. After the needle is inserted, a small amount of blood will be collected into a test tube or vial. You may feel a little sting when the needle goes in or out. This usually takes less than five minutes.
+For a 24-hour urine sample test , you will be given a special container to collect your urine and instructions on how to collect and store your samples. Your provider will tell you what time to start. The test generally includes the following steps:
+- To begin, urinate in the toilet as usual. Do not collect this urine. Write down the time you urinated.
+- For the next 24 hours, collect all your urine in the container.
+- During the collection period, store the urine container in a refrigerator or in a cooler with ice.
+- 24 hours after starting the test, try to urinate if you can. This is the last urine collection for the test.
+- Return the container with your urine to your provider's office or the laboratory as instructed.
+
+## Will I need to do anything to prepare for the test?
+For a C-peptide blood test, you may need to fast Â (not eat or drink) for 8-12 hours before the test. Your provider may also want to test C-peptide after you've eaten something. This way, they can see what your C-peptide levels are when your pancreas is actively working. Ask your provider if there are any specific instructions you need to follow before either a blood or a urine test.
+
+## Are there any risks to the test?
+There is very little risk to having a blood test. You may have slight pain or bruising at the spot where the needle was put in, but most symptoms go away quickly. There are no known risks to a urine test.
+
+## What do the results mean?
+The meaning of your results depends on your age, health, the medicines you take, and the results of other tests, such as a blood glucose test . In general:
+- A high level of C-peptide usually means that your body is making too much insulin. Conditions that cause insulin levels that are high for you include: Type 2 diabetes Cushing syndrome Insulinoma, a tumor in your pancreas Kidney failure A low level of potassium Â in your blood
+- Type 2 diabetes
+- Cushing syndrome
+- Insulinoma, a tumor in your pancreas
+- Kidney failure
+- A low level of potassium Â in your blood
+- A low level of C-peptide may mean your body isn't making enough insulin. Conditions that cause insulin levels that are low for you include: Type 1 diabetes and, in some cases, type 2 diabetes Taking too much insulin to treat diabetes, which may block your pancreas from making insulin on its own A severe infection Addison disease Liver disease
+- Type 1 diabetes and, in some cases, type 2 diabetes
+- Taking too much insulin to treat diabetes, which may block your pancreas from making insulin on its own
+- A severe infection
+- Addison disease
+- Liver disease
+If you have been treated for an insulin-producing tumor in your pancreas, a decrease in your C-peptide levels means your treatment is working. An increase in your C-peptide may mean that your tumor is back.
+If you have questions about your results, talk with your provider.
+Learn more about laboratory tests, reference ranges, and understanding results .
+
+## Is there anything else I need to know about a C-peptide test?
+A C-peptide test is not used to diagnose diabetes. Other tests, such as blood glucose and urine glucose , are used to screen for and diagnose diabetes.
+
+## References
+- Centers for Disease Control and Prevention [Internet]. Atlanta: U.S. Department of Health and Human Services; About Low Blood Sugar (Hypoglycemia); [reviewed 2024 May 16; cited 2025 Jun 3]; [about 3 screens]. Available from: https://www.cdc.gov/diabetes/about/low-blood-sugar-hypoglycemia.html
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2025. Blood Tests; [reviewed 2022 Dec 06; cited 2025 Jun 03]; [about 16 screens]. Available from: https://my.clevelandclinic.org/health/diagnostics/24508-blood-tests
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2025. C-Peptide Test; [reviewed 2022 Dec 03; cited 2025 Jun 03]; [about 9 screens]. Available from: https://my.clevelandclinic.org/health/diagnostics/24242-c-peptide-test
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2025. Insulinoma; [reviewed 2024 Nov 21; cited 2025 Jun 3]; [about 12 screens]. Available from: https://my.clevelandclinic.org/health/diseases/22217-insulinoma
+- Leighton E, Sainsbury CA, Jones GC. A Practical Review of C-Peptide Testing in Diabetes. Diabetes Ther [Internet]. 2017 Jun [cited 2025 Jun 3]; 8(3): 475-87. doi: 10.1007/s13300-017-0265-4. Pub 2017 May 8. PMID: 28484968; PMCID: PMC5446389. Available from: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5446389
+- Mayo Clinic [Internet]. Mayo Foundation for Medical Education and Research; c1998-2025. Hypoglycemia; 2023 Nov 18 [cited 2025 Jun 3]; [about 13 screens]. Available from: https://www.mayoclinic.org/diseases-conditions/hypoglycemia/symptoms-causes/syc-20373685
+- National Institute of Diabetes and Digestive and Kidney Diseases [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Endocrine Diseases: Multiple Endocrine Neoplasia Type 1;[Reviewed 2020 Jul; cited 2025 Jun 3]; [about 15 screens]. Available from: https://www.niddk.nih.gov/health-information/endocrine-diseases/multiple-endocrine-neoplasia-type-1#complications
+- National Institute of Diabetes and Digestive and Kidney Diseases [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; What Is Diabetes?; Insulin Resistance and Prediabetes;[reviewed 2025 Mar; cited 2025 Jun 3 ]; [about 10 screens]. Available from: https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/prediabetes-insulin-resistance#insulinresistance
+- Nemours KidsHealth [Internet]. Jacksonville (FL): The Nemours Foundation; c1995-2025. Blood TestL C-Peptide; [reviewed 2023 Aug; cited 2025 Jun 3]; [about 4 screens]. Available from: https://kidshealth.org/en/parents/test-cpeptide.html
+- Nemours KidsHealth [Internet]. Jacksonville (FL): The Nemours Foundation; c1995-2025. Getting a Blood Test; [reviewed 2021 Sep; cited 2025 Jun 3]; [about 4 screens]. Available from: https://kidshealth.org/en/parents/blood-tests.html
+- Testing.com [Internet]. Seattle (WA).: OneCare Media; c2025. Urinalysis (UA Test); [modified 2022 Sep 28; cited 2025 Jun 3]; [about 20 screens]. Available from: https://www.testing.com/tests/urinalysis/
+- Testing.com [Internet]. Seattle (WA).: OneCare Media; c2025. C-peptide Test; [modified 2023 Jan 5; cited 2025 Jun 3]; [about 10 screens]. Available from: https://www.testing.com/tests/c-peptide/
+- Venugopal SK, Mowery ML, Jialal I. Biochemistry, C Peptide. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-. Updated 2023 Aug 1; cited 2025 Jun 3].Available from: https://www.ncbi.nlm.nih.gov/books/NBK526026/
+The information on this site should not be used as a substitute for professional medical care or advice. Contact a health care provider if you have questions about your health.

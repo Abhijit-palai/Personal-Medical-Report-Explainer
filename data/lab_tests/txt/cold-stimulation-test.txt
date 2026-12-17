@@ -1,0 +1,87 @@
+Cold Stimulation Test
+Source: https://medlineplus.gov/lab-tests/cold-stimulation-test/
+
+## Cold Stimulation Test
+
+## What is a cold stimulation test?
+A cold stimulation test involves placing your fingers in ice water and checking to see how long it takes your skin to return to a normal temperature. This test is used to find out if you have Raynaud phenomenon . Raynaud phenomenon, also known as Raynaud disease or Raynaud syndrome, is a condition that causes brief episodes or "attacks" where your blood vessels (the tubes that your blood flows through) narrow. This decreases the blood flow to certain parts of your body. The attacks usually happen after exposure to cold or stress . They mostly affect your fingers and toes. But in rare cases, the attacks can affect other areas of your body, such as your ears, nose, lips, or nipples.
+When you are exposed to cold, your body tries to slow the loss of heat and maintain its temperature. To do this, the blood vessels in the top layer of your skin constrict (narrow). This moves blood from those vessels near the surface to vessels deeper in the body. But when you have Raynaud phenomenon, the blood vessels in your hands and feet react to cold and stress by narrowing quickly. They also stay narrowed for a long period of time.
+A Raynaud attack can be triggered by very mild and limited exposure to cold, such as taking food out of the freezer or holding a cold drink. When an attack happens, your skin may feel cold and numb. Your skin may also turn white or blue due to a lack of oxygen. As blood flow returns, your skin may tingle, throb, or turn red. An attack may last a few minutes or a few hours.Â
+There are two types of Raynaud phenomenon:
+Primary Raynaud phenomenon:
+- Is the more common type and is often milder.Â
+- Has no known cause.
+- A family history of the disease and being a woman may increase your risk for this type.
+- Symptoms usually start before age 30, often during the teenage years.Â
+- Most people can manage their mild symptoms with lifestyle changes.
+Secondary Raynaud Â phenomenon:
+- Is usually caused by another health condition, such as a rheumatic disease like lupus or scleroderma , carpal tunnel syndrome , or disorders of the immune system , connective tissue , or arteries.
+- Other causes may include repeated use of vibrating machinery (such as a jackhammer), or exposure to cold or certain chemicals.
+- Medicines to treat high blood pressure , migraines , or attention deficit hyperactivity disorder (ADHD) may cause similar symptoms or make your symptoms worse.
+- Is less common than primary Raynaud but is more serious because it can damage your blood vessels.Â
+- Symptoms may include skin ulcers (open sores caused by poor blood flow) or skin infections .
+- Symptoms usually start between the ages of 35 and 40.Â
+Other names: cold challenge test
+
+## What is it used for?
+Your provider will usually diagnose Raynaud phenomenon by doing a physical exam and reviewing your symptoms and medical history. Some providers also use a cold stimulation test to help confirm your diagnosis of Raynaud phenomenon.
+
+## Why do I need a cold stimulation test?
+You may need this test if you have symptoms of Raynaud phenomenon. Its symptoms usually show up after exposure to cold or emotional stress. You may also have them after smoking cigarettes or vaping. These symptoms mostly affect fingers and toes and can include:
+- Skin that turns white or blue (although this can be harder to see if you have darker skin)
+- Skin that is numb, painful, or stinging once it starts to warm up
+- Skin that takes a long time to warm up after exposure
+
+## What happens during a cold stimulation test?
+- A small device that measures temperature will be taped to your fingers.
+- Your provider will record the temperature.
+- You will then place your hands into an ice water bath for 20 seconds.
+- You will remove your hands from the ice water.
+- Your provider will record your finger temperature every five minutes for up to 20 minutes, or until your temperature returns to the same as it was before the ice water bath.
+
+## Will I need to do anything to prepare for the test?
+You don't need any special preparations for a cold stimulation test.
+
+## Are there any risks to the test?
+You may feel some discomfort while your hands are in the ice water.
+
+## What do the results mean?
+If it takes 20 minutes or more for your finger temperature to return to normal after the ice water bath, it probably means you have Raynaud phenomenon. If your symptoms are severe and/or you are age 35 or older, you may have secondary Raynaud phenomenon.Â
+If your health care provider thinks you have secondary Raynaud phenomenon, they may order more tests to help diagnose the disorder that is causing it. These tests can include:
+- Nailfold capillaroscopy. For this test, your provider will place a drop of oil on the base of one of your fingernails. The nail area is then examined under a microscope. If abnormal arteries are seen, it can be a sign of scleroderma or other connective tissue disease.
+- Blood tests to check for immune system disorders. These include an antinuclear antibody (ANA) test , erythrocyte sedimentation rate (ESR) , and C-reactive protein .
+If you have questions about your results, talk to your provider.
+
+## Is there anything else I need to know about a cold stimulation test?
+There are steps you can take that may help you avoid or reduce the symptoms of Raynaud phenomenon, including:
+- Dressing extra warmly for cold weather. This includes wearing a hat, mittens, scarf, and heavy socks.
+- Wearing gloves when you are holding cold items.
+- Using battery- or chemical-operated hand and/or foot warmers.
+- Turning down air conditioning and wearing a sweater or jacket when in an air-conditioned space.
+- Getting regular exercise , which increases blood flow.
+- Limiting caffeine and alcohol.
+- Avoiding stress.
+- Quitting smoking (if you smoke). Nicotine in cigarettes can cause your blood vessels to narrow, increasing the chance of an episode.
+- Talking to your provider about the medicines you take, since some medicines can bring on episodes.
+These changes should be enough to manage the symptoms of primary Raynaud phenomenon. If your symptoms are causing too much discomfort, or if you have secondary Raynaud phenomenon, your provider may also prescribe medicines that can help open your blood vessels. For severe cases, your provider may recommend a procedure to destroy the nerves that trigger blood vessel narrowing in the affected areas of your body.Â
+
+## References
+- Aleksiev T, Ivanova Z, Dobrev H. Cold stimulation test in patients with plaque psoriasis. Skin Res Technol. 2023 Oct;29 [cited 2024 May 7]; [about 4 screens]. (10):e13421. doi: 10.1111/srt.13421. PMID: 37881047; PMCID: PMC10512202.
+- Arthritis Foundation [Internet]. Atlanta: Arthritis Foundation; Rheumatoid Arthritis; [cited 2024 May 6]; [about 5 screens]. Available from: https://www.arthritis.org/diseases/rheumatoid-arthritis
+- Cleveland Clinic: Health Library: Symptoms [Internet]. Cleveland (OH): Cleveland Clinic; c2024. Cold Hands; [reviewed 2023 Jul 13; cited 2024 May 6]; [about 10 screens]. Available from: https://my.clevelandclinic.org/health/symptoms/17861-cold-hands
+- Cleveland Clinic: Health Library: Symptoms [Internet]. Cleveland (OH): Cleveland Clinic; c2024. Raynaud's Syndrome; [reviewed 2022 Aug 29; cited 2024 May 7]; [about 20 screens]. Available from: https://my.clevelandclinic.org/health/diseases/9849-raynauds-phenomenon
+- Etehad Tavakol M, Fatemi A, Karbalaie A, Emrani Z, Erlandsson BE. Nailfold Capillaroscopy in Rheumatic Diseases: Which Parameters Should Be Evaluated? Biomed Res Int. 2015; 2015:974530. doi: 10.1155/2015/974530. Epub 2015 Sep 1. [cited 2024 May 7] [about 26 screens]. PMID: 26421308; PMCID: PMC4569783.
+- Familydoctor.org [Internet]. Leawood (KS): American Academy of Family Physicians; c2024. Polycythemia Vera; [updated 2021 Feb 22; cited 2024 May 6]; [about 3 screens]. Available from: https://familydoctor.org/condition/polycythemia-vera
+- Familydoctor.org [Internet]. Leawood (KS): American Academy of Family Physicians; c2024. Raynaud's Disease; [updated 2019 Jul 25; cited 2024 May 6]; [about 3 screens]. Available from: https://familydoctor.org/condition/raynauds-disease
+- Johns Hopkins Medicine [Internet]. Baltimore: The Johns Hopkins University; c2024. Health: Raynaud's Phenomenon; [cited 2024 May 6]; [about 5 screens]. Available from: https://www.hopkinsmedicine.org/health/conditions-and-diseases/raynauds-phenomenon
+- Mayo Clinic [Internet]. Mayo Foundation for Medical Education and Research; c1998-2024. Raynaud's disease; [cited 2024 May 6; [about 6 screens]. Available from: https://www.mayoclinic.org/diseases-conditions/raynauds-disease/symptoms-causes/syc-20363571
+- Merck Manual Consumer Version [Internet]. Kenilworth (NJ): Merck & Co., Inc.; c2025. ; [reviewed 2025 Jul; cited 2025 Aug 20]; [about 4 screens]. Available from: https://www.merckmanuals.com/home/heart-and-blood-vessel-disorders/peripheral-artery-disorders/raynaud-syndrome
+- National Cancer Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; NCI Dictionary of Cancer Terms: blood vessel; [cited 2024 May 7]; [about 1 screen]. Available from: https://www.cancer.gov/publications/dictionaries/cancer-terms/def/blood-vessel
+- National Heart, Lung, and Blood Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; What is Vasculitis?; [updated 2023 May 22; cited 2024 May 6]; [about 3 screens]. Available from: https://www.nhlbi.nih.gov/health/vasculitis
+- National Institute of Arthritis and Musculoskeletal and Skin Diseases [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Raynaud's Phenomenon; [reviewed 2021 May; cited 2024 May 7]; [about 4 screens]. Available from: https://www.niams.nih.gov/health-topics/raynauds-phenomenon
+- National Institute of Arthritis and Musculoskeletal and Skin Diseases [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Raynaud's Phenomenon: Diagnosis, Treatment, and Steps to Take; [reviewed 2021 May; cited 2024 May 7]; [about 6 screens]. Available from: https://www.niams.nih.gov/health-topics/raynauds-phenomenon/diagnosis-treatment-and-steps-to-take#
+- Penn Medicine [Internet]. Philadelphia: The Trustees of the University of Pennsylvania; c2024. Health and Wellness: The Cold Truth About Raynaud's; 2023 Mar 3 [cited 2024 May 6]; [about 3 screens]. Available from: https://www.pennmedicine.org/updates/blogs/health-and-wellness/2017/december/raynauds
+- Raynaud's Association [Internet]. Redding (CT): The Raynaud's Association; c2024. Frequently Asked Questions; [cited 2024 May 6]; [about 3 screens]. Available from: https://www.raynauds.org/frequently-asked-questions
+- Testing.com [Internet]. Seattle (WA).: OneCare Media; c2024. Antinuclear Antibody (ANA) Test; [modified 2022 Nov 15; cited 2024 May 6]; [about 9 screens]. Available from: https://www.testing.com/tests/antinuclear-antibody-ana/
+- Verywell Health [Internet]. New York: About, Inc.; c2024. An Overview of Raynaud's Syndrome; [updated 2024 Apr 3; cited 2024 May 6]; [about 9 screens]. Available from: https://www.verywellhealth.com/raynauds-syndrome-3233150
+The information on this site should not be used as a substitute for professional medical care or advice. Contact a health care provider if you have questions about your health.

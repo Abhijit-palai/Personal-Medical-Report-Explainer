@@ -1,0 +1,86 @@
+Barium Swallow
+Source: https://medlineplus.gov/lab-tests/barium-swallow/
+
+## Barium Swallow
+
+## What is a barium swallow?
+A barium swallow, also called an esophagogram, is an imaging test that checks for problems in your upper gastrointestinal (GI) tract. Your upper GI tract includes your:
+- Mouth
+- Back of the throat
+- Esophagus (the tube that carries food and liquids from your mouth to the stomach)
+- Stomach
+- Duodenum (first part of your small intestine)Â
+A barium swallow test involves drinking a chalky-tasting liquid that contains barium. Barium is a substance that coats your internal organs and tissues, so they can be seen more clearly on an x-ray. This can allow your health care provider to find problems and abnormal areas in your GI tract.
+The test uses a special type of x-ray called fluoroscopy . Fluoroscopy shows internal organs moving in real time as a live video.Â It allows your provider to see how you swallow and how some of your other internal organs look. Fluoroscopy may be used to diagnose certain health conditions or to guide treatment procedures such as surgeries.
+Other names: esophagogram, esophagram, upper GI series, swallowing study, esophagography, modified barium swallow study, video fluoroscopy swallow study.
+
+## What is it used for?
+A barium swallow is used to see what happens when you swallow and to help diagnose conditions that affect the throat , esophagus , stomach , and first part the small intestine. These conditions can include:
+- Ulcers
+- GERD (gastroesophageal reflux disease), a condition in which contents of the stomach leak backward into the esophagus
+- Hiatal hernia , a condition in which part of your stomach pushes into the diaphragmÂ (the muscle between your stomach and chest). A hiatal hernia can cause GERD.
+- Structural problems in the GI tract, such as polyps (abnormal growths) and diverticula (pouches in the intestinal wall)
+- Tumors
+
+## Why do I need a barium swallow?
+Your provider may order this test to check how well an upper GI organ works. You may need this test if you have symptoms of an upper GI disorder, such as:
+- Trouble swallowing
+- Abdominal (belly) pain
+- Vomiting
+- Bloating
+
+## What happens during a barium swallow?
+A barium swallow is most often done by a radiologist or radiology technician. A radiologist is a doctor who specializes in using imaging tests to diagnose and treat diseases and injuries.
+A barium swallow usually includes the following steps:
+- You may need to remove your clothing. If so, you will be given a hospital gown.
+- You may be given a lead shield or apron to wear over your pelvic area. This protects the area from unnecessary radiation.
+- You will stand, sit, or lie down on an x-ray table. You may be asked to change positions during the test.
+- The radiologist may take x-rays of your chest and belly first.
+- You will swallow a drink that contains barium. The drink is thick and chalky. It's usually flavored with chocolate or strawberry to make it easier to swallow.
+- While you swallow, the radiologist will watch images of the barium traveling down your throat to your upper GI tract.
+- You may be asked to hold your breath at certain times.
+- The images will be recorded so they can be reviewed later.
+The procedure may take from 30 to 60 minutes.
+
+## Will I need to do anything to prepare for the test?
+Your provider will let you know if there are any special instructions to follow. You will probably be asked to fast (not eat or drink) after midnight on the night before the test. You may be asked to avoid anything that might coat your throat, such as smoking, chewing gum, or sucking on hard candy.
+You may need to stop taking certain medicines before this test, so tell your provider about everything you take. But don't stop taking any medicines unless your provider tells you to.
+
+## Are there any risks to the test?
+You should not have this test if you are pregnant or think you may be pregnant. Radiation can be harmful to a developing baby .
+For others, there is little risk to having this test. The radiation dose is very low and not considered harmful for most people. But talk to your provider about all the x-rays you've had recently. The risks from radiation exposure may be linked to the number of x-ray treatments you've had over time.
+Tell your provider if you have any known allergies to the barium used in the test.
+Your poop may look white for several days after the test as you pass the barium. You may have constipation Â if all of the barium doesn't pass out of your body after the procedure. Drinking lots of fluids and eating high-fiber foods may help. But if you continue to have constipation, contact your provider.
+
+## What do the results mean?
+A normal result means that no abnormalities in size, shape, and movement were found in your upper GI tract.
+If your results were not normal , it may mean you have one of the following conditions:
+- Hiatal hernia
+- Ulcers
+- Tumors
+- Polyps
+- Diverticula, a condition in which small sacs form in the inner wall of the intestine
+- Esophageal stricture, a narrowing of the esophagus that can make it hard to swallow
+If you have questions about your results, talk to your provider. Your provider may consider your symptoms, medical history, and the results of other tests to understand the results of your barium swallow.
+Learn more about laboratory tests, reference ranges, and understanding results .
+
+## Is there anything else I need to know about a barium swallow?
+Your results may also show signs of esophageal cancer . If your provider thinks you may have it, they may do a procedure called an esophagoscopy. During an esophagoscopy, a thin, flexible tube is inserted through your mouth or nose and down into your esophagus. The tube has a video camera so a provider can view the area. The tube may also have a tool attached that can be used to remove tissue samples for testing ( biopsy ).
+
+## References
+- ACR: American College of Radiology [Internet]. Reston (VA): American College of Radiology; What Is a Radiologist?; [cited 2024 Apr 04]; [about 1 screen]. Available from: https://www.acr.org/Practice-Management-Quality-Informatics/Practice-Toolkit/Patient-Resources/About-Radiology
+- American Cancer Society [Internet]. Atlanta: American Cancer Society Inc.; c2024. Tests for Esophageal Cancer; [updated 2020 Mar 20; cited 2024 Apr 04]; [about 2 screens]. Available from: https://www.cancer.org/cancer/types/esophagus-cancer/detection-diagnosis-staging/how-diagnosed.html
+- Chen A, Tafti D, Tuma F. Barium Swallow. [Updated 2023 Jul 24; cited 2024 Apr 04]; [about 4 screens]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2024 Jan-. Available from: https://www.ncbi.nlm.nih.gov/books/NBK493176/
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2024. Esophagram; [reviewed 2022 Apr 13; cited 2024 Apr 04]; [about 5 screens]. Available from: https://my.clevelandclinic.org/health/diagnostics/22766-esophagram
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2024. Fluoroscopy; [reviewed 2021 Nov 02; cited 2024 Apr 04]; [about 7 screens]. Available from: https://my.clevelandclinic.org/health/diagnostics/21992-fluoroscopy
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2024. Upper GI Series; [reviewed 2022 Feb 14; cited 2024 Apr 04]; [about 7 screens]. Available from: https://my.clevelandclinic.org/health/diagnostics/22451-upper-gi-series
+- Hinkle J, Cheever K. Brunner & Suddarth's Handbook of Laboratory and Diagnostic Tests. 2nd Ed, Kindle. Philadelphia: Wolters Kluwer Health, Lippincott Williams & Wilkins; c2014. Barium Swallow; p. 79.
+- Johns Hopkins Medicine [Internet]. Baltimore: The Johns Hopkins University; c2024. Health: Barium Swallow; [cited 2024 Apr 04]; [about 3 screens]. Available from: https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/barium-swallow
+- Mayo Clinic [Internet]. Mayo Foundation for Medical Education and Research; c1998-2024. Esophageal cancer; [cited 2024 Apr 4]; [about 9 screens]. Available from: https://www.mayoclinic.org/diseases-conditions/esophageal-cancer/diagnosis-treatment/drc-20356090
+- Mayo Clinic [Internet]. Mayo Foundation for Medical Education and Research; c1998-2024. Gastroesophageal reflux disease (GERD); [cited 2024 Apr 4]; [about 6 screens]. Available from: https://www.mayoclinic.org/diseases-conditions/gerd/symptoms-causes/syc-20361940
+- Mayo Clinic [Internet]. Mayo Foundation for Medical Education and Research; c1998-2024. Hiatal hernia; [cited 2024 Apr 4]; [about 5 screens]. Available from: https://www.mayoclinic.org/diseases-conditions/hiatal-hernia/symptoms-causes/syc-20373379
+- Merck Manual Consumer Version [Internet]. Kenilworth (NJ): Merck & Co., Inc.; c2024. X-Ray Studies of the Digestive Tract; [reviewed 2023 Mar; cited 2024 Apr 04]; [about 2 screens]. Available from: https://www.merckmanuals.com/home/digestive-disorders/diagnosis-of-digestive-disorders/x-ray-studies-of-the-digestive-tract
+- National Cancer Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; NCI Dictionary of Cancer Terms: barium swallow; [cited 2024 Apr 04]; [about 1 screen]. Available from: https://www.cancer.gov/publications/dictionaries/cancer-terms/def/barium-swallow
+- RadiologyInfo.org [Internet]. Radiological Society of North America, Inc.; c2024. Esophageal Cancer; [cited 2024 Apr 04]; [about 3 screens]. Available from: https://www.radiologyinfo.org/en/info.cfm?pg=esophageal-cancer
+- RadiologyInfo.org [Internet]. Radiological Society of North America, Inc.; c2024. X-ray (Radiography) - Upper GI Tract; [cited 2024 Apr 04]; [about 3 screens]. Available from: https://www.radiologyinfo.org/en/info.cfm?pg=uppergi
+The information on this site should not be used as a substitute for professional medical care or advice. Contact a health care provider if you have questions about your health.

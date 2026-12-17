@@ -1,0 +1,89 @@
+PDL1 (Immunotherapy) Tests
+Source: https://medlineplus.gov/lab-tests/pdl1-immunotherapy-tests/
+
+## PDL1 (Immunotherapy) Tests
+
+## What is a PD-L1 Test?
+A PD-L1 test uses a sample of cancerous tumor tissue to measure how much of a protein called programmed-death ligand 1 (PD-L1) is found on the cancer cells. Normally, PD-L1 is found on certain healthy cells. It helps keep your immune system Â from attacking healthy tissue by acting as a kind of "brake" on your immune system cells (called T-cells). However, in some cancers, PD-L1 keeps your immune system from attacking cancerous cells.
+If you have one of these kinds of cancers and high levels of PD-L1, your provider can treat your cancer with immunotherapy Â (a treatment option that helps your immune system fight cancer). In cancers with high PD-L1 levels, health care providers use a type of immunotherapy called "immune checkpoint inhibitors." These medicines stop PD-L1 from binding to your T-cells. In other words, they "release the brakes," allowing your immune system to target and kill cancer cells.
+Other names: programmed death-ligand 1, PDLI, PDL-1 by immunohistochemistry (IHC)
+
+## What is it used for?
+PD-L1 testing is mainly used to help your provider decide on treatment options for certain cancers. However, there are different types of PD-L1 tests. The test your provider orders will depend on:
+- The type of cancer you have.
+- The specific immunotherapy medicine that your provider is considering for you.
+- The testing method used by your laboratory.
+With the results from these tests, your provider can then not only decide whether immunotherapy will work, but how best to use immunotherapy. They may, for example, decide between:
+- Monotherapy. This means using only immunotherapy to treat your cancer.
+- Combination therapy. This means using both immunotherapy and chemotherapy . Combination therapy is most often used for advanced cancer.
+Though immunotherapy can help stop or slow the growth of many types of cancer that have PD-L1, it isn't always the best option. This is because it can cause serious side effects in some people, and not everyone benefits from it.
+
+## Why do I need a PD-L1 test?
+You may need a PD-L1 test if you've been diagnosed with certain types of cancer that commonly cause high PD-L1 levels. These cancers include:
+- Non-small cell lung cancer
+- Melanoma
+- Hodgkin lymphoma
+- Bladder cancer
+- Kidney cancer
+- Breast cancer
+- Head and neck cancer (squamous cell carcinoma)
+- Cancer of the esophagus (squamous cell carcinoma)
+- Stomach cancer (adenocarcinoma)
+- Cervical cancer
+Your provider may also order a PD-L1 test to monitor your treatment progress.
+
+## What happens during a PD-L1 test?
+PD-L1 tests are done on a tissue sample from a tumor. If you're having surgery to remove a tumor, a sample will be taken for testing.
+If you aren't having the tumor removed, you may have a biopsy , which is a procedure to remove a small amount of tissue for testing. If you already had a biopsy to diagnose your cancer, the same tissue sample may be used to test for PD-L1.
+There are many ways to do a biopsy. The type of biopsy you have depends on the type of cancer you have and where the tumor is located. In general, a biopsy may be done using:
+- A hollow needle inserted through your skin. Imaging tests, such as an ultrasound , may be used to guide the needle: Â  Â A fine needle aspiration biopsy uses a very thin needle to remove a sample of cells and/or fluid. A core needle biopsy uses a larger needle to remove a sample.
+- A fine needle aspiration biopsy uses a very thin needle to remove a sample of cells and/or fluid.
+- A core needle biopsy uses a larger needle to remove a sample.
+- Surgery. Surgery may be done to remove a sample of tissue (an incisional biopsy). In certain cases, the entire tumor will be removed (an excisional biopsy).
+- Endoscopic biopsy. A flexible tube with a camera (scope) is inserted through an opening in your body or through a small cut to view and collect tissue samples. Examples of scope procedures include bronchoscopy , laparoscopy , colposcopy , and cystoscopy (to examine the inside of the bladder). Â
+
+## Will I need to do anything to prepare for the test?
+Preparations for your test depend on how your tissue sample will be taken. You may need to stop taking certain medicines, such as blood thinners Â like aspirin, before this test. So, tell your provider about all the medicines and supplements you take. Don't stop or start taking anything unless your provider tells you to.
+Before you get any procedure, you should tell your provider about any recent surgeries or known allergies. You should also tell them if you're pregnant.
+If you're having general anesthesia, you will probably need to fast Â (not eat or drink) for several hours before surgery. If you have general anesthesia or medicine to relax, you may be groggy after the procedure, so plan to have someone take you home.Â
+Ask your provider how to prepare for your test.
+
+## Are there any risks to the test?
+The risks depend on how your tissue sample is collected.
+- With a needle biopsy, you may have slight bruising, soreness, or bleeding at the site.
+- With a surgical biopsy, you may have mild pain, a small scar, or a risk of infection at the incision site.
+These side effects are usually mild and temporary. Your health care team will explain any risks and how to care for the biopsy area.
+
+## What do the results mean?
+Your test results will show whether you have enough PD-L1 protein in your tumor for you to benefit from a specific immunotherapy medicine. Some immunotherapy medicines will not be helpful if a small percentage of your cancer cells have PD-L1.
+If your test results show that:
+- Your tumor cells have enough PD-L1 for you to use immunotherapy medicine, you may be able to start that medicine. Common examples include pembrolizumab, nivolumab, and atezolizumab. This may be called a "positive" test result.
+- Your tumor cells don't have enough PD-L1, then immunotherapy likely won't help you. This may be called a "negative" test result. Your provider will consider other types of cancer treatment that will be more effective.
+Your test results may also have different scoring systems and values. For example, you may see:
+- Combined Positive Score (CPS), which measures PD-L1 on both tumor cells and T-cells.
+- Tumor Propositional Score (TPS), which measures the percentage of tumor cells that have high amounts of PD-L1.
+These scoring systems and values can vary depending on what type of PD-L1 test your provider used. Because of these differences, you should talk to your provider about what your results mean. Your provider may also use other tests to help decide on the best treatment for you.
+Learn more about laboratory tests, reference ranges, and understanding results .
+
+## Is there anything else I need to know about a PD-L1 test?
+Immunotherapy is a quickly changing area of medicine. For some immunotherapy medicines, PD-L1 testing is required to see if you are a good match for that treatment. For other medicines, however, testing is recommended but not required before treatment.
+New research may change how tests are used to choose treatments. So, check with your provider to find out how PD-L1 testing may affect your treatment plan.
+
+## References
+- American Cancer Society [Internet]. Atlanta: American Cancer Society Inc.; c2025. How Is a Biopsy Done?; [updated 2023 Aug 1; cited 2025 Oct 21]; [about 7 screens]. Available from: https://www.cancer.org/treatment/understanding-your-diagnosis/tests/testing-biopsy-and-cytology-specimens-for-cancer/biopsy-types.html
+- American Cancer Society [Internet]. Atlanta: American Cancer Society Inc.; c2025. Immune Checkpoint Inhibitors and Their Side Effects; [updated 2025 Jul 7; cited 2025 Oct 21]; [about 6 screens]. Available from: https://www.cancer.org/treatment/treatments-and-side-effects/treatment-types/immunotherapy/immune-checkpoint-inhibitors.html
+- American Cancer Society [Internet]. Atlanta: American Cancer Society Inc.; c2025. Targeted Therapy; [updated 2025 Jun 2; cited 2025 Oct 21]; [about 9 screens]. Available from: https://www.cancer.org/treatment/treatments-and-side-effects/treatment-types/targeted-therapy/what-is.html
+- American Lung Association [Internet]. Chicago: American Lung Association; c2025. PD-L1, PD1, TMB and Lung Cancer; [updated 2025 Jan 22; cited 2025 Oct 21]; [about 4 screens]. Available from: https://www.lung.org/lung-health-diseases/lung-disease-lookup/lung-cancer/symptoms-diagnosis/biomarker-testing/pdl1-pd1-tmb
+- Dana-Farber Cancer Institute [Internet]. Boston: Dana-Farber Cancer Institute; c2025. What is PDL-1?; 2017 May 22 [updated 2019 Jul 8; cited 2025 Oct 21]; [about 5 screens]. Available from: https://blog.dana-farber.org/insight/2017/05/what-is-a-pd-l1-test
+- Jiang X, Wang J, Deng X, Xiong F, Ge J, Xiang B, Wu X, Ma J, Zhou M, Li X, Li Y, Li G, Xiong W, Guo C, Zeng Z. Role of the tumor microenvironment in PD-L1/PD-1-mediated tumor immune escape. Mol Cancer [Internet]. 2019 Jan 15 [cited 2025 Oct 21];18(1):10. Available from: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6332843
+- Johns Hopkins Medicine [Internet]. Baltimore: The Johns Hopkins University, The Johns Hopkins Hospital, and Johns Hopkins Health System; c2025. The Promise of Immunotherapy: Bringing Immunotherapy to Patients with Breast Cancer; [cited 2025 Oct 21]; [about 3 screens]. Available from: https://www.hopkinsmedicine.org/news/articles/2020/11/the-promise-of-immunotherapy
+- Mayo Clinic: Mayo Medical Laboratories [Internet]. Mayo Foundation for Medical Education and Research; c1995-2025. Test ID: SP263 Programmed Death-Ligand 1 (PD-L1) (SP263), Semi-Quantitative Immunohistochemistry, Manual: Clinical and Interpretive; [cited 2025 Oct 21]; [about 2 screens]. Available from: https://www.mayocliniclabs.com/test-catalog/overview/603755#Clinical-and-Interpretive
+- Merck Manual Consumer Version [Internet]. Kenilworth (NJ): Merck & Co., Inc.; c2025. Combination Cancer Therapy [reviewed 2024 Jul; cited 2025 Oct 22]; [about 2 screens]. Available from: https://www.merckmanuals.com/home/cancer/prevention-and-treatment-of-cancer/combination-cancer-therapy
+- National Cancer Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; NCI Dictionary of Cancer Terms: immunotherapy; [cited 2025 Oct 21]; [about 2 screens]. Available from: https://www.cancer.gov/publications/dictionaries/cancer-terms/def/immunotherapy
+- National Cancer Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Immune Checkpoint Inhibitors; [reviewed 2022 Apr 7; cited 2025 Oct 21]; [about 3 screens]. Available from: https://www.cancer.gov/about-cancer/treatment/types/immunotherapy/checkpoint-inhibitors
+- National Cancer Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Tumor Markers; [updated 2023 Dec 7; cited 2025 Oct 21]; [about 4 screens]. Available from: https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis/tumor-markers-fact-sheet
+- Radiology Info.org [Internet]. Radiological Society of North America, Inc.; c2025. General Biopsy; [reviewed 2024 Apr 1; cited 2025 Oct 21]; [about 9 screens]. Available from: https://www.radiologyinfo.org/en/info/biopgen#overview
+- Testing.com [Internet]. Seattle (WA): OneCare Media; c2022. PD-L1; [modified 2020 Apr1; cited 2025 Oct 21]; [about 11 screens]. Available from: https://www.testing.com/tests/pd-l1/
+- Testing.com [Internet]. Seattle (WA): OneCare Media; c2022. What are genetic tests for targeted cancer therapy?; [modified 2021 Mar 13; cited 2025 Oct 21]; [about 17 screens]. Available from: https://www.testing.com/tests/genetic-tests-targeted-cancer-therapy/
+- Vranic S, Gatalica Z. PD-L1 testing by immunohistochemistry in immuno-oncology. Biomol Biomed. 2023 Feb 1 [cited 2025 Oct 23];23(1):15-25. doi: 10.17305/bjbms.2022.7953. PMID: 35964287; PMCID: PMC9901897. Available from: https://pmc.ncbi.nlm.nih.gov/articles/PMC9901897/
+The information on this site should not be used as a substitute for professional medical care or advice. Contact a health care provider if you have questions about your health.

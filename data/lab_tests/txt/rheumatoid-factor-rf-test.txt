@@ -1,0 +1,75 @@
+Rheumatoid Factor (RF) Test
+Source: https://medlineplus.gov/lab-tests/rheumatoid-factor-rf-test/
+
+## Rheumatoid Factor (RF) Test
+
+## What is a rheumatoid factor (RF) test?
+A rheumatoid factor (RF) test checks a sample of your blood for rheumatoid factor, a protein made by the immune system .
+Normally, your immune system makes proteins called antibodies to attack germs Â that could make you sick. Rheumatoid factor, however, does not attack germs. It attacks healthy cells, usually immunoglobulin G (IgG), one of the most common antibodies made to fight germs. Your immune system makes rheumatoid factor by mistake or when it's overactive fighting an infection.
+Many people have small amounts of RF in their blood and are healthy. Even high amounts aren't always a sign of a health condition. But if you have certain symptoms and higher levels of rheumatoid factors, you may have an autoimmune disorder Â or another health condition related to high RF levels.
+Other names: RF Blood Test
+
+## What is it used for?
+RF testing is mostly used with other tests to help diagnose rheumatoid arthritis. Rheumatoid arthritis Â (RA) is a type of autoimmune disorder that damages your joints and causes pain, swelling, and stiffness. It is a chronic (long-lasting) condition that can also affect your organs and cause other symptoms.
+An RF test can also be used to check for other autoimmune disorders, certain infections , and certain types of cancer .
+
+## Why do I need an RF test?
+You may need an RF test if you have symptoms of rheumatoid arthritis. These may include:
+- Joint pain or stiffness when moving. This is usually worse in the morning or after inactivity. RA usually affects both joints. If one of your hands or knees is affected, so is the other.
+- Joint tenderness, redness, and warmth.
+- Joint swelling that may make activities hard. These could include things such as combing your hair, buttoning your clothes, or bending your knees.
+- Fatigue, fever , and a loss of appetite.
+- Hard bumps (rheumatoid nodules) under your skin near the joints.
+You may also need an RF test if your health care provider wants to check for other conditions that can cause high RF levels. These may include:
+- Other autoimmune disorders, including: SjÃ¶gren's disease Lupus Scleroderma Juvenile idiopathic arthritis in children and teens
+- SjÃ¶gren's disease
+- Lupus
+- Scleroderma
+- Juvenile idiopathic arthritis in children and teens
+- Chronic infections, including: Hepatitis C (liver) Tuberculosis (mostly affects the lungs) Endocarditis (heart)
+- Hepatitis C (liver)
+- Tuberculosis (mostly affects the lungs)
+- Endocarditis (heart)
+- Certain types of cancer, including leukemia
+People with rheumatoid arthritis often develop anemia , so if you have anemia, your provider may want to give you an RF test. It is rare to get tested for high RF levels if you don't have symptoms of any of the above conditions.
+
+## What happens during an RF test?
+A health care professional will take a blood sample from a vein in your arm, using a small needle. After the needle is inserted, a small amount of blood will be collected into a test tube or vial. You may feel a little sting when the needle goes in or out. This usually takes less than five minutes.
+At-home tests for rheumatoid factor are available. The test kit provides everything you need to collect a sample of blood by pricking your finger. You'll mail your sample to a lab for testing. If you do a home test, remember to share your results with your provider.
+
+## Will I need to do anything to prepare for the test?
+You don't need any special preparations for an RF test.
+
+## Are there any risks to the test?
+There is very little risk to having a blood test. You may have slight pain or bruising at the spot where the needle was put in, but most symptoms go away quickly.
+
+## What do the results mean?
+The results of an RF test alone cannot diagnose a condition. However, your provider can use these results, along with your medical history and the results of other tests, to determine if you have rheumatoid arthritis or any other condition that causes high RF levels. Generally, your results will be either positive or negative.
+A negative (normal) result means that you have little or no rheumatoid factor in your blood. But that doesn't rule out rheumatoid arthritis or another health problem. If you have symptoms of rheumatoid arthritis, but your RF test results are normal, your provider may order more tests to make a diagnosis.
+A positive (abnormal) result means that a higher level of rheumatoid factor was found in your blood. Your provider will also consider other test results along with your symptoms and medical history to find out if you have:
+- Rheumatoid arthritis or another autoimmune disease
+- A chronic infection
+- Certain cancers
+Sometimes, rather than a negative or positive result, your results may tell you how much RF was in the sample. Your results may also give a normal range for RF for that laboratory.
+Generally, the higher your RF levels, the more likely it is that you have a condition linked to rheumatoid factors. However, people with rheumatoid arthritis can have little or no rheumatoid factor. Similarly, people without rheumatoid arthritis can have a lot of RF in their blood. Your provider may refer you to a rheumatologist (a provider who specializes in autoimmune disorders, including RF) to get more testing if your results are inconclusive.
+Learn more about laboratory tests, reference ranges, and understanding results .
+
+## Is there anything else I need to know about an RF test?
+An RF test is not used to diagnose osteoarthritis . Although rheumatoid arthritis and osteoarthritis both affect the joints, they are very different diseases. Osteoarthritis is not an autoimmune disease and does not involve rheumatoid factor.
+
+## References
+- Arthritis Foundation [Internet]. Atlanta: Arthritis Foundation; Rheumatoid Arthritis; [updated 2021 Oct 15; cited 2025 May 22]; [about 4 screens]. Available from: https://www.arthritis.org/diseases/rheumatoid-arthritis
+- Arthritis Foundation [Internet]. Atlanta: Arthritis Foundation; Osteoarthritis; [cited 2025 May 22]; [about 6 screens]. Available from: https://www.arthritis.org/diseases/osteoarthritis
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2025. Blood Tests; [reviewed 2022 Dec 06; cited 2025 May 22]; [about 16 screens]. Available from: https://my.clevelandclinic.org/health/diagnostics/24508-blood-tests
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2025. Rheumatoid Factor; [reviewed 2024 Jan 18; cited 2025 May 22]; [about 8 screens]. Available from: https://my.clevelandclinic.org/health/diagnostics/rheumatoid-factor
+- Johns Hopkins Medicine [Internet]. The Johns Hopkins University, The Johns Hopkins Hospital, and Johns Hopkins Health System; c2025. Health Library: Rheumatoid Arthritis; [cited 2025 May 22]; [about 5 screens]. Available from: https://www.hopkinsmedicine.org/health/conditions-and-diseases/arthritis/rheumatoid-arthritis
+- Labcorp [Internet]. Burlington (NC): Laboratory Corporation of America(r) Holdings; c2025. Rheumatoid Factor (RF); [cited 2025 May 22]; [about 3 screens]. Available from: https://www.labcorp.com/tests/006502/rheumatoid-factor-rf
+- Mayo Clinic [Internet]. Mayo Foundation for Medical Education and Research; c1998-2025. Rheumatoid Factor; [updated 2023, Aug 26; cited 2025 May 22]; [about 8 screens]. Available from: https://www.mayoclinic.org/tests-procedures/rheumatoid-factor/about/pac-20384800
+- National Cancer Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; NCI Dictionary of Cancer Terms: autoantibody; [cited 2025 May 22]; [about 1 screen]. Available from: https://www.cancer.gov/publications/dictionaries/cancer-terms/def/autoantibody
+- National Institute of Arthritis and Musculoskeletal and Skin Diseases [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Rheumatoid Arthritis; [updated 2022 Nov; cited 2025 May 22]; [about 5 screens]. Available from: https://www.niams.nih.gov/health-topics/rheumatoid-arthritis
+- Nemours KidsHealth [Internet]. Jacksonville (FL): The Nemours Foundation; c1995-2025. Getting a Blood Test; [reviewed 2021 Sep; cited 2025 May 22]; [about 4 screens]. Available from: https://kidshealth.org/en/parents/blood-tests.html
+- Testing.com [Internet]. Seattle (WA).: OneCare Media; c2025. Arthritis Testing; [modified 2021 Nov 9; cited 2025 May 22]; [about 18 screens]. Available from: https://www.testing.com/arthritis-testing/
+- Testing.com [Internet]. Seattle (WA).: OneCare Media; c2025. Rheumatoid Arthritis Testing; [modified 2021 Nov 9; cited 2025 May 22]; [about 12 screens]. Available from: https://www.testing.com/rheumatoid-arthritis-testing/
+- Testing.com [Internet]. Seattle (WA).: OneCare Media; c2025. Rheumatoid Factor (RF); [updated 2022 Dec 6; cited 2025 May 22]; [about 15 screens]. Available from: https://www.testing.com/tests/rheumatoid-factor-rf/
+- Tiwari V, Jandu JS, Bergman MJ. Rheumatoid Factor. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-. [Updated 2023 Jul 24; cited 2025 May 22]; [about 4 screens]. Available from: https://www.ncbi.nlm.nih.gov/books/NBK532898/
+The information on this site should not be used as a substitute for professional medical care or advice. Contact a health care provider if you have questions about your health.

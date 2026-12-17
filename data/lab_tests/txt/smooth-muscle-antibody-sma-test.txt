@@ -1,0 +1,85 @@
+Smooth Muscle Antibody (SMA) Test
+Source: https://medlineplus.gov/lab-tests/smooth-muscle-antibody-sma-test/
+
+## Smooth Muscle Antibody (SMA) Test
+
+## What is a smooth muscle antibody (SMA) test?
+This test looks for smooth muscle antibodies (SMAs) in a sample of your blood. High levels of SMAs are usually a sign of a chronic (long-lasting) liver condition called autoimmune hepatitis .
+Autoimmune hepatitis is a type of autoimmune disease . Normally, your immune system makes antibodies to attack foreign substances that could make you sick, such as viruses and bacteria.  But in autoimmune diseases, your immune system makes certain types of antibodies - called autoantibodies - that attack your body's own healthy cells and organs by mistake.
+SMAs are autoantibodies that mainly attack the liver. They are sometimes called anti-smooth muscle antibodies (ASMAs). They get their name because they attack certain proteins that are found in smooth muscle (the muscle that lines the inside of hollow organs, such as your intestines, stomach, and blood vessels). But these proteins are also found in large amounts in liver cells.
+When SMAs attack your liver, they cause liver swelling and damage. Without treatment, autoimmune hepatitis can lead to serious liver problems, including cirrhosis and liver failure.
+Treatment often includes medicines that decrease the activity of your immune system. Early diagnosis and treatment can lower the chances of developing cirrhosis and other liver conditions linked to autoimmune hepatitis.
+Other names: anti-smooth muscle antibody, ASMA, actin antibody, ACTA, F-actin antibody
+
+## What is it used for?
+An SMA test is mainly used with other tests to help find out if autoimmune hepatitis could be the cause of liver damage.
+There are two types of autoimmune hepatitis. Each type involves different autoantibodies, So, an SMA can also help find out which type of autoimmune hepatitis a person may have:
+- Type 1 involves SMAs. It's the most common type of autoimmune hepatitis in both adults and children. Like most autoimmune diseases, it's more common in women.
+- Type 2 involves anti-liver kidney microsomal type 1 antibodies (anti-LKM-1) and/or anti-liver cytosol type 1 antibodies (anti-LC1). Type 2 autoimmune hepatitis isn't common. It mostly develops during childhood and mainly affects girls.
+SMA tests may be done with tests that check for other autoantibodies, including:
+- ANAs (antinuclear antibodies) . ANAs attack the nucleus (center) of healthy cells. A high level of ANAs in your blood means you're more likely to have an autoimmune disease. But the test can't diagnose any specific type of autoimmune diseases.
+- LKM-1 antibodies. These are autoantibodies that attack a protein that's mainly found in liver cells. LKM-1 antibodies are a sign of Type 2 autoimmune hepatitis.
+
+## Why do I need an SMA test?
+You may need an SMA test if you have symptoms of autoimmune hepatitis. The test is usually ordered after the results of liver function tests show that your liver may be damaged.
+Symptoms of autoimmune hepatitis may include:
+- Fatigue
+- Jaundice (a condition that causes your skin and eyes to turn yellow)
+- Abdominal pain in the upper part of your belly
+- Joint pain
+- Nausea
+- Skin conditions, including rashes , psoriasis , acne , or vitiligo (white patches on your skin)
+- Loss of appetite
+- Dark-colored urine (pee)
+- Light colored stool (poop)
+In the early stages, autoimmune hepatitis may not cause symptoms. But you may need an SMA test if you had abnormal results on a routine blood test, such as a comprehensive metabolic panel (CMP) . A CMP measures several substances made by your liver. Abnormal amounts of these substances are usually a sign of liver inflammation and/or damage.
+
+## What happens during an SMA test?
+A health care professional will take a blood sample from a vein in your arm, using a small needle. After the needle is inserted, a small amount of blood will be collected into a test tube or vial. You may feel a little sting when the needle goes in or out. This usually takes less than five minutes.
+
+## Will I need to do anything to prepare for the test?
+You don't need any special preparations for an SMA test.
+
+## Are there any risks to the test?
+There is very little risk to having a blood test. You may have slight pain or bruising at the spot where the needle was put in, but most symptoms go away quickly.
+
+## What do the results mean?
+Diagnosing autoimmune hepatitis can be difficult. The process may involve tests to rule out other diseases that can affect your liver. To understand what your SMA test results mean, your provider will consider the results of other tests you've had. Your provider can explain what these results say about your health.
+In general:
+A positive SMA test result means SMAs were found in your blood sample:
+- High levels of SMAs often mean you have type 1 autoimmune hepatitis. But this test can't diagnose the disease. If you have high levels of both SMAs and ANAs, your provider may suggest a biopsy to remove a small sample of liver tissue for testing. The results of a biopsy can confirm whether you have autoimmune hepatitis.
+- SMAs that are somewhat high may be a sign of other conditions, including: Primary biliary cholangitis, an autoimmune disease that damages the bile ducts (tubes) in your liver Infectious mononucleosis Hepatitis C Certain types of cancer
+- Primary biliary cholangitis, an autoimmune disease that damages the bile ducts (tubes) in your liver
+- Infectious mononucleosis
+- Hepatitis C
+- Certain types of cancer
+A negative SMA test result means SMAs were not found in your blood sample. You're unlikely to have type 1 autoimmune hepatitis. But if you had a test that showed you have anti-LKM-1 antibodies, you may have type 2 autoimmune hepatitis. You may need a biopsy to confirm the diagnosis.
+In general, if SMA, ANA, and anti-LKM-1 testing doesn't find any autoantibodies in your blood, it usually means you don't have autoimmune hepatitis. But it doesn't rule it out completely. It's possible for autoimmune hepatitis to be caused by other autoantibodies that are not commonly tested.
+If you have questions about your results, talk with your provider.
+Learn more about laboratory tests, reference ranges, and understanding results .
+
+## Is there anything else I need to know about an SMA test?
+In certain cases, a provider may order a test that checks for a specific type of SMA. This type of SMA attacks F-actin. F-actin is a protein found in the liver and other body tissues. Tests that check for F-actin antibodies may help find more cases of autoimmune hepatitis than general SMA tests, but F-actin antibody tests are not available in all labs.
+
+## References
+- American Liver Foundation. [Internet]. New York: American Liver Foundation; c2023. Autoimmune Hepatitis (AIH); [cited 2023 Mar 16]; [about 3 screens]. Available from: https://liverfoundation.org/liver-diseases/autoimmune-liver-diseases/autoimmune-hepatitis-aih/#information-for-the-newly-diagnosed
+- ARUP Consult [Internet]. Salt Lake City: ARUP Laboratories; c2023. Autoimmune Hepatitis; [updated 2023 May; cited 2023 May 16]; [about 24 screens]. Available from: https://arupconsult.com/content/autoimmune-hepatitis
+- Cleveland Clinic: Health Library [Internet]. Cleveland (OH): Cleveland Clinic; c2023. Diseases & Conditions: Autoimmune Hepatitis; [reviewed 2023 Mar 13; cited 2023 May 16]; [about 14 screens]. Available from: https://my.clevelandclinic.org/health/diseases/17867-autoimmune-hepatitis#diagnosis-and-tests
+- Linzay CD, Sharma B, Pandit S. Autoimmune Hepatitis. [Updated 2022 Aug 22; cited 2023 May 16]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2023 Jan-. Available from: https://www.ncbi.nlm.nih.gov/books/NBK459186/#_article-18026_s8_
+- Mayo Clinic [Internet]. Mayo Foundation for Medical Education and Research; c1998-2023. Autoimmune hepatitis: Symptoms and causes; [cited 2023 May 18]; [about 7 screens]. Available from: https://www.mayoclinic.org/diseases-conditions/autoimmune-hepatitis/symptoms-causes/syc-20352153
+- Mayo Clinic: Mayo Medical Laboratories [Internet]. Mayo Foundation for Medical Education and Research; c1995-2023. Test ID: SMAS: Smooth Muscle Antibody Screen, Serum; [cited 2023 May 16]; [about 3 screens]. Available from: https://www.mayocliniclabs.com/test-catalog/Overview/603317#Clinical-and-Interpretive
+- National Cancer Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; NCI Dictionary of Cancer Terms: biopsy; [cited 2023 May 18]; [about 1 screen]. Available from: https://www.cancer.gov/publications/dictionaries/cancer-terms/def/biopsy
+- National Cancer Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; SEER Training Modules: Muscle Types; [cited 2023 May 16]; [about 1 screens]. Available from: https://training.seer.cancer.gov/anatomy/muscular/types.html
+- National Institute of Arthritis and Musculoskeletal and Skin Diseases [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Autoimmune Diseases; [cited 2023 May 18]; [about 1 screen]. Available from: https://www.niams.nih.gov/health-topics/autoimmune-diseases
+- National Institute of Diabetes and Digestive and Kidney Diseases [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Definition and Facts for Autoimmune Hepatitis; [reviewed 2023 Mar; cited 2023 May 18]; [about 4 screens]. Available from: https://www.niddk.nih.gov/health-information/liver-disease/autoimmune-hepatitis/definition-facts
+- National Institute of Diabetes and Digestive and Kidney Diseases [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Diagnosis of Autoimmune Hepatitis; [reviewed 2023 Mar; cited 2023 May 18]; [about 4 screens]. Available from: https://www.niddk.nih.gov/health-information/liver-disease/autoimmune-hepatitis/diagnosis
+- National Institute of Diabetes and Digestive and Kidney Diseases [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Symptoms and Causes of Autoimmune Hepatitis; [reviewed 2023 Mar; cited 2023 May 18]; [about 4 screens]. Available from: https://www.niddk.nih.gov/health-information/liver-disease/autoimmune-hepatitis/symptoms-causes
+- Testing.com [Internet]. Seattle (WA): OneCare Media; c2023. Antinuclear Antibody (ANA) Test; [modified 2022 Nov 15; cited 2023 May 18]; [about 11 screens]. Available from: https://www.testing.com/tests/antinuclear-antibody-ana/
+- Testing.com [Internet]. Seattle (WA): OneCare Media; c2023. Autoantibodies Test; [modified 2021 Nov 9; cited 2023 May 18]; [about 6 screens]. Available from: https://www.testing.com/tests/autoantibodies/
+- Testing.com [Internet]. Seattle (WA).: OneCare Media; c2023. Anti-LMK-1; [modified 2021 Jun 28; cited 2023 May 15]; [about 9 screens]. Available from: https://www.testing.com/tests/anti-lkm-1/
+- Testing.com [Internet]. Seattle (WA): OneCare Media; c2023. Smooth Muscle Antibody (SMA) and F-actin Antibody; [modified 2020 Jan 14; cited 2023 May 18]; [about 7 screens]. Available from: https://www.testing.com/tests/smooth-muscle-antibody-sma-and-f-actin-antibody/
+- UF Health: University of Florida Health [Internet]. Gainesville (FL): University of Florida Health; c2023. Anti-smooth muscle antibody: Overview; [reviewed 2021 Jan 31; cited 2023 May 18]; [about 2 screens]. Available from: https://ufhealth.org/anti-smooth-muscle-antibody
+- UF Health: University of Florida Health [Internet]. Gainesville (FL): University of Florida Health; c2023. Autoimmune hepatitis: Overview; [; cited 2023 May 18]; [about 3 screens]. Available from: https://ufhealth.org/autoimmune-hepatitis
+- University of Rochester Medical Center [Internet]. Rochester (NY): University of Rochester Medical Center; c2023. Health Encyclopedia: Autoimmune Hepatitis; [cited 2023 May 18]; [about 7 screens]. Available from: https://www.urmc.rochester.edu/encyclopedia/content.aspx?contenttypeid=85&contentid=P00657
+- Zeman MV, Hirschfield GM. Autoantibodies and liver disease: Uses and abuses. Can J Gastroenterol [Internet]. 2010 Apr [cited 2023 May 18]; 24(4):225-31. Available from: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2864616
+The information on this site should not be used as a substitute for professional medical care or advice. Contact a health care provider if you have questions about your health.

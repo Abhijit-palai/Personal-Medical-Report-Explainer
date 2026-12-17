@@ -1,0 +1,77 @@
+Anion Gap Blood Test
+Source: https://medlineplus.gov/lab-tests/anion-gap-blood-test/
+
+## Anion Gap Blood Test
+
+## What is an Anion Gap Blood Test?
+An anion gap blood test gives a measurement of the acid-base balance (pH balance) in your blood. This lets you know whether your blood is too acidic or not acidic enough. The test also checks for an electrolyte imbalance in your blood. To do the measurement, an anion gap test uses the results of an electrolyte panel Â or other blood tests that measure your electrolytes.Â
+Electrolytes are minerals that have an electrical charge when they are dissolved in water or body fluids. You get them from the foods you eat and the fluids you drink. You have electrolytes in your blood, urine, tissues, and other body fluids. They help control the acid-base balance of your blood. A few of your body's electrolytes that are often measured in your blood include sodium , chloride , potassium , and bicarbonate.Â
+Some electrolytes have a positive electric charge. Others have a negative electric charge. The anion gap measures the differenceâor gapâbetween the negatively charged and positively charged electrolytes in your blood. If the anion gap is too high, your blood is more acidic than normal. If the anion gap is too low, your blood isn't acidic enough. Both high and low results may be signs of a serious disorder that needs attention.
+Other names: Serum anion gap
+
+## What is it used for?
+The anion gap blood test shows whether your electrolytes are out of balance or if your blood is too acidic or not acidic enough. Too much acid in the blood is called acidosis . Too little acid in your blood is called alkalosis . Both conditions can be serious.Â
+
+## Why do I need an anion gap blood test?
+Your health care provider may order an anion gap blood test if you have symptoms of acidosis or alkalosis. Symptoms may vary depending on the underlying disease or condition.
+Symptoms of acidosis may include:
+- Shortness of breath
+- Vomiting
+- Confusion
+- Fatigue
+- Tachycardia (very fast heartbeat)
+Symptoms of alkalosis may include:
+- Arrhythmia (a problem with the rate or rhythm of your heartbeat)
+- Irritability
+- Hand tremor
+- Muscle twitching
+- Nausea, vomiting
+- Numbness or tingling in the face, hands, or feet
+
+## What happens during an anion gap blood test?
+The anion gap test is a calculation that's done with the results of an electrolyte panel, which is a blood test.
+During a blood test, a health care professional will take a blood sample from a vein in your arm, using a small needle.  After the needle is inserted, a small amount of blood will be collected into a test tube. You may feel a little sting when the needle goes in or out. This usually takes less than five minutes.
+
+## Will I need to do anything to prepare for the test?
+No special preparation is necessary for an anion gap blood test. If your provider has ordered more tests on your blood sample, you may need to fast (not eat or drink) for several hours before the test. Your provider will let you know if there are any special instructions.
+
+## Are there any risks to the test?
+There is very little risk to having this test. You may feel slight pain or bruising at the spot where the needle was put in, but most symptoms go away quickly.
+
+## What do the results mean?
+Normal results may vary by lab. Your anion gap results may be based on the results of an electrolyte panel, a basic metabolic panel (BMP) , a comprehensive metabolic panel (CMP) , or a renal function panel (RFP).
+Several types of medical conditions can cause abnormal anion gap test results. Your provider will use the results of this test, your medical history, and other tests to make a diagnosis.
+A high anion gap test result may mean that you may have acidosis, which may be caused by:
+- Dehydration
+- Diarrhea
+- Too much exercise
+- Kidney diseases
+- Diabetes or diabetic ketoacidosis
+- Salicylate poisoning , for example from too much aspirin
+- Antifreeze poisoningÂ
+A low anion gap test result may mean you have alkalosis. But this result is so rare that your provider will usually have you tested again to make sure the results are accurate.
+The most common cause of a low anion gap is a low level of albumin , a protein in the blood. Low albumin may be a sign of not eating enough protein , kidney problems, liver disease , heart disease , or some types of cancer.
+Learn more about laboratory tests, reference ranges, and understanding results .
+
+## Is there anything else I need to know about an anion gap blood test?
+The anion gap blood test provides information about the acid-base balance of your blood. This tells you about the health of many of your body functions. But there is a wide range of normal results and many possible causes of abnormal results. So, talk with your provider about what your test results mean and whether you need additional testing to make a diagnosis.
+
+## References
+- Brubaker RH, Vashisht R, Meseeha M. High Anion Gap Metabolic Acidosis. [Updated 2023 Aug 7; cited 2024 Jul 26]; [about 5 screens]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2024 Jan-. Available from: https://www.ncbi.nlm.nih.gov/books/NBK448090/
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2024. Anion Gap Blood Test; [last reviewed 2021 Nov 09; cited 2024 Jul 26]; [about 13 screens]. Available from: https://my.clevelandclinic.org/health/diagnostics/22041-anion-gap-blood-test
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2024. Blood Tests; [reviewed 2022 Dec 06; cited 2024 Jul 26]; [about 16 screens]. Available from: https://my.clevelandclinic.org/health/diagnostics/24508-blood-tests
+- Cleveland Clinic: Health Library: Diseases & Conditions [Internet]. Cleveland (OH): Cleveland Clinic; c2024. Metabolic Acidosis; [reviewed 2022 Nov 23; cited 2024 Jul 26]; [about 13 screens]. Available from: https://my.clevelandclinic.org/health/diseases/24492-metabolic-acidosis
+- Cleveland Clinic: Health Library: Diseases & Conditions [Internet]. Cleveland (OH): Cleveland Clinic; c2024. Metabolic Alkalosis; [reviewed 2021 May 10; cited 2024 Jul 26]; [about 9 screens]. Available from: https://my.clevelandclinic.org/health/diseases/21529-metabolic-alkalosis
+- Gounden V, Vashisht R, Jialal I. Hypoalbuminemia. [Updated 2023 Aug 28; cited 2024 Jul 26]; [about 5 screens]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2024 Jan-. Available from: https://www.ncbi.nlm.nih.gov/books/NBK526080/
+- Kraut JA, Madias NE. Serum Anion Gap: Its Uses and Limitations in Clinical Medicine. Clinical Journal of the American Society of Nephrology [Internet]. 2007 Jan [cited 2024 Jul 26]; 2 (1):162-74. Available from: https://pubmed.ncbi.nlm.nih.gov/17699401/
+- Kraut JA, Nagami GT. The serum anion gap in the evaluation of acid-base disorders: What are its limitations and can its effectiveness be improved?; Clinical Journal of the American Society of Nephrology [Internet]. 2013 Nov [cited 2024 Jul 26]; 8 (11):2018-24. Available from: https://www.ncbi.nlm.nih.gov/pubmed/23833313
+- Lolekha PH, Vanavanan S, Lolekha S. Update on value of the anion gap in clinical diagnosis and laboratory evaluation. Clinica Chimica Acta [Internet]. 2001 May [cited 2024 Jul 26]; 307(1-2):33-6. Available from: https://www.ncbi.nlm.nih.gov/pubmed/11369334
+- Merck Manuals [Internet]. Kenilworth (NJ): Merck & Co., Inc.; c2024. Consumer Version: Acidosis; [reviewed 2023 Jul; cited 2024 Jul 26]; [about 3 screens]. Available from: https://www.merckmanuals.com/home/hormonal-and-metabolic-disorders/acid-base-balance/acidosis
+- Merck Manuals [Internet]. Kenilworth (NJ): Merck & Co., Inc.; c2024. Consumer Version: Overview of Acid-Base Balance; [reviewed 2023 Jul; cited 2024 Jul 26]; [about 3 screens]. Available from: https://www.merckmanuals.com/home/hormonal-and-metabolic-disorders/acid-base-balance/overview-of-acid-base-balance
+- Merck Manuals: Professional Version [Internet]. Kenilworth (NJ): Merck & Co., Inc.; c2024. Acid-Base Disorders; [reviewed 2023 Jul; cited 2024 Jul 26]; [about 7 screens]. Available from: http://www.merckmanuals.com/professional/endocrine-and-metabolic-disorders/acid-base-regulation-and-disorders/acid-base-disorders
+- Nemours KidsHealth [Internet]. Jacksonville (FL): The Nemours Foundation; c1995-2024. Getting a Blood Test; [reviewed 2021 Sep; cited 2024 Jul 26]; [about 4 screens]. Available from: https://kidshealth.org/en/parents/blood-tests.html
+- Pandey DG, Sharma S. Biochemistry, Anion Gap. [Updated 2023 Jul 10; 2024 Jul 26]; [about 4 screens]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2024 Jan-. Available from: https://www.ncbi.nlm.nih.gov/books/NBK539757/
+- Testing.com [Internet]. Seattle (WA): OneCare Media; c2024. Electrolytes and Anion Gap; [modified 2022 Nov 29; cited 2024 Jul 26]; [about 8 screens]. Available from: Â https://www.testing.com/tests/electrolytes-and-anion-gap/
+- The Metabolic Journal [Internet]. The Metabolic Journal; What a High or Low Anion Gap Means on Your Blood Test; [updated 2026 Sep 27; cited 2026 Nov 11]; [about 10 screens]. Available from: https://themetabolicjournal.com/labs/anion-gap
+- Wilczynski C. Anion Gap. [updated 2019 Nov 15; cited 2024 Jul 26]. In Medscape: Drugs & Diseases: Laboratory Medicine [Internet]. Atlanta (GA): WebMD LLC; c1994-2024. Available from: https://emedicine.medscape.com/article/2087291-overview#showall
+The information on this site should not be used as a substitute for professional medical care or advice. Contact a health care provider if you have questions about your health.

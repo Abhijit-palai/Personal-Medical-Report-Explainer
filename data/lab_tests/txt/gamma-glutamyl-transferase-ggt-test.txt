@@ -1,0 +1,79 @@
+Gamma-glutamyl Transferase (GGT) Test
+Source: https://medlineplus.gov/lab-tests/gamma-glutamyl-transferase-ggt-test/
+
+## Gamma-glutamyl Transferase (GGT) Test
+
+## What is a gamma-glutamyl transferase (GGT) test?
+A gamma-glutamyl transferase (GGT) test measures the amount of GGT in your blood GGT is an enzyme. Enzymes are proteins that speed up certain chemical reactions in your body. Thousands of enzymes play an important role in all of your body functions. The GGT enzyme is found throughout your body, but it is mainly found in your liver.
+If your liver or bile duct is damaged, GGT may leak into your bloodstream. So high levels of GGT in your blood may be a sign of liver disease or damage to the bile ducts . Bile ducts are tubes that carry bile in and out of the liver. Bile is a fluid made by the liver that is important for digestion.
+A GGT test can't diagnose the specific cause of liver disease. The test can only indicate that your liver is being damaged. This test is usually done with or after other liver function tests , most often an alkaline phosphatase (ALP) test . ALP is another type of liver enzyme. While both your GGT and ALP may be elevated in diseases that affect your bile ducts and liver, only ALP will be elevated in bone disease. This helps your health care provider to understand if your issue may be due to a bone disorder instead of your liver.
+Other names: gamma-glutamyl transpeptidase, GGTP, Gamma-GT, GTP
+
+## What is it used for?
+A GGT test is most often used to:
+- Help diagnose liver disease
+- Figure out if liver damage is due to liver disease or a bone disorder
+- Check for blockages in the bile ducts
+- Screen for or monitor alcohol use disorder Â (AUD). Drinking alcohol increases GGT levels. Most people with AUD have high GGT levels.
+
+## Why do I need a GGT test?
+You may need a GGT test if you have symptoms of liver disease. They may include:
+- Fatigue
+- Weakness
+- Jaundice , a condition that causes your skin and eyes to turn yellow
+- Loss of appetite
+- Abdominal (belly) pain or swelling
+- Nausea and vomiting
+- Severe itching
+Your provider may use this test to monitor your alcohol use if you're being treated for AUD. You may also need this test if you have abnormal results on an ALP test and/or other liver function tests.
+
+## What happens during a GGT test?
+A health care professional will take a blood sample from a vein in your arm, using a small needle. After the needle is inserted, a small amount of blood will be collected into a test tube or vial. You may feel a little sting when the needle goes in or out. This usually takes less than five minutes.
+
+## Will I need to do anything to prepare for the test?
+Talk to your provider to see if there are any specific instructions, since. the results of your GGT test may be affected by:
+- Certain medicines or supplements
+- Drinking alcohol
+- Smoking cigarettes
+GGT levels go down after meals. Your provider may also ask you to fast Â for a certain amount of time before testing.
+
+## Are there any risks to a GGT test?
+There is very little risk to having a blood test. You may have slight pain or bruising at the spot where the needle was put in, but most symptoms go away quickly.
+
+## What do the results mean?
+If your results show higher-than-normal levels of GGT , it may be a sign of liver damage. The damage may be due to one of the following conditions:
+- Hepatitis .
+- Cirrhosis .
+- Alcohol use disorder (AUD).
+- Pancreatitis .
+- Diabetes .
+- Heart failure .
+- Side effects of a medicine . Certain medicines can cause liver damage in some people.
+The results can't tell you which condition is causing your liver damage, but they can help show how much damage there is. Usually, the higher the level of GGT, the more liver damage you have.
+If your results show low or normal levels of GGT , you probably don't have liver disease.
+Your results may also be compared with the results of an ALP test. ALP tests help diagnose bone disorders. Together, your results may show one of the following:
+- High levels of ALP and high levels of GGT mean your symptoms are likely due to a liver disorder and not a bone disorder.
+- High levels of ALP and low or normal GGT levels mean it's more likely you have a bone disorder.
+If you have questions about your results, talk to your provider. Your provider will consider your symptoms, medical history, and the results of other blood tests to understand the results of your GGT test.
+Learn more about laboratory tests, reference ranges, and understanding results .
+
+## Is there anything else I need to know about a GGT test?
+In addition to an ALP test, your provider may order liver function tests with or after the GGT test. These may include:
+- Alanine aminotransferase, or ALT
+- Aspartate aminotransferase, or AST
+- Lactic dehydrogenase, or LDH
+
+## References
+- American Liver Foundation. [Internet]. New York: American Liver Foundation; c2024. Diagnosing Liver Disease - Liver Biopsy and Liver Function Tests; [updated 2024 Jan 12; cited 2024 Feb 28]; [about 7 screens]. Available from: https://liverfoundation.org/for-patients/about-the-liver/diagnosing-liver-disease/#1503683241165-6d0a5a72-83a9
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2024. Blood Tests; [reviewed 2022 Dec 06; cited 2024 Feb 28]; [about 16 screens]. Available from: https://my.clevelandclinic.org/health/diagnostics/24508-blood-tests
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2024. Gamma-Glutamyl Transferase (GGT) Test; [reviewed 2021 Nov 09; cited 2024 Mar 18]; [about 11 screens]. Available from: https://my.clevelandclinic.org/health/diagnostics/22055-gamma-glutamyl-transferase-ggt-test
+- Hinkle J, Cheever K. Brunner & Suddarth's Handbook of Laboratory and Diagnostic Tests. 2nd Ed, Kindle. Philadelphia: Wolters Kluwer Health, Lippincott Williams & Wilkins; c2014. Gamma Glutamyl Transferase; p. 314.
+- Kunutsor SK. Gamma-glutamyltransferase-friend or foe within? Liver Int. 2016 Dec;36(12) [cited 2024 Mar 18]. [about 18 screens].:1723-1734. doi: 10.1111/liv.13221. Epub 2016 Aug 31. PMID: 27512925.
+- Labcorp [Internet]. Burlington (NC): Laboratory Corporation of America(r) Holdings; c2023. Patient Test Information: Î³-Glutamyl Transferase (GGT); [cited 2024 Mar 18]; [about 5 screens]. Available from: https://www.labcorp.com/tests/001958/glutamyl-transferase-ggt
+- Mayo Clinic Laboratories [Internet]. Mayo Foundation for Medical Education and Research; c1995-2024. Test ID: GGT: Gamma-Glutamyltransferase, Serum: Clinical and Interpretive; [cited 2024 Feb 283]; [about 4 screens]. Available from: https://www.mayocliniclabs.com/test-catalog/overview/8677#Clinical-and-Interpretive
+- Nemours KidsHealth [Internet]. Jacksonville (FL): The Nemours Foundation; c1995-2024. Getting a Blood Test; [reviewed 2021 Sep; cited 2024 Feb 28]; [about 4 screens]. Available from: https://kidshealth.org/en/parents/blood-tests.html
+- Nemours KidsHealth [Internet]. Jacksonville (FL): The Nemours Foundation; c1995-2024.Blood Test: Gamma-Glutamyl Transpeptidase (GGT); [reviewed 2022 Nov; cited 2024 Mar 18]; [about 2 screens]. Available from: https://kidshealth.org/en/parents/test-ggt.html
+- Pathology Tests Explained [Internet]. Alexandria (Australia): Australasian Association for Clinical Biochemistry and Laboratory Medicine; c2023. Gamma glutamyltransferase (GGT); [reviewed 2023 June 23; cited 2024 Mar 18]; [about 3 screens]. Available from: https://pathologytestsexplained.org.au/ptests-pro.php?q=Gamma%20glutamyltransferase%20(GGT)
+- Testing.com [Internet]. Seattle (WA): OneCare Media; c2024. GGT Blood Test (Gamma-Glutamyl Transferase/Transpeptidase); [updated 2022 Sep 29; cited 2024 Feb 28]; [about 9 screens]. Available from: https://www.testing.com/tests/gamma-glutamyl-transferase-ggt/
+- Xing M, Gao M, Li J, Han P, Mei L, Zhao L. Characteristics of peripheral blood Gamma-glutamyl transferase in different liver diseases. Medicine (Baltimore). 2022 Jan 7;[cited 2024 Mar 18] [about 17 screens]. 101(1):e28443. doi: 10.1097/MD.0000000000028443. PMID: 35029891; PMCID: PMC8735790.
+The information on this site should not be used as a substitute for professional medical care or advice. Contact a health care provider if you have questions about your health.

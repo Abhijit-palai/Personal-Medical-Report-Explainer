@@ -1,0 +1,88 @@
+Coagulation Factor Tests
+Source: https://medlineplus.gov/lab-tests/coagulation-factor-tests/
+
+## Coagulation Factor Tests
+
+## What are coagulation factor tests?
+Coagulation factors are proteins in your blood. They help form blood clots to stop bleeding Â when you have an injury. These proteins are also called clotting factors. You have several different types of clotting factors that are all important for making blood clots.
+Coagulation factor tests are blood tests that check one or more of your clotting factors to see if you:
+- Have too much or too little of a clotting factor
+- Are missing a clotting factor
+- Have a clotting factor that isn't working right
+Your liver makes most of your clotting factors. But normally, clotting factors are turned off, so you don't form abnormal blood clots. When you have an injury that causes bleeding, blood cells called platelets become stickier, so they can stick to each other to make a clot and stop the bleeding.
+The platelets release molecules into your blood that begin to turn on the clotting factors. The clotting factors work together in a chain reaction to form a blood clot that will stay firmly in place.
+Problems with any one of your clotting factors may mean that:
+- Your blood clots too easily, even without an injury. This condition may lead to clots that block your blood flow and cause serious conditions, such as heart attack , stroke , or clots in the lungs .
+- Your blood doesn't clot enough after an injury or surgery. If this happens, you are likely to have a bleeding disorder . Bleeding disorders can lead to serious blood loss after an injury.
+Clotting factors have names, such as fibrinogen and prothrombin. Each clotting factor also has a Roman numeral name, such as "clotting factor II."
+Other names: blood clotting factors, factor assays, factor assay by number (Factor I, Factor II, Factor VIII, etc.) or by name (fibrinogen, prothrombin, hemophilia A, hemophilia B, etc.), coagulation panel
+
+## What is it used for?
+A coagulation factor test is used to find out if you have a problem with any of your clotting factors that may cause too little or too much blood clotting.
+Coagulation factor tests are also used to check on people who have a known problem with clotting factors or who take medicine called blood thinners Â to lower the risk of blood clots.
+You may have tests for one or more factors at a time.
+
+## Why do I need a coagulation factor test?
+You may need this test if you have:
+- An abnormal result on a blood test that checks how long it takes your blood to clot. These tests include a p rothrombin time test and INR (PT/INR) and/or a partial thromboplastin time (PTT) test .
+- A family health history of problems with clotting factors. Some conditions that affect clotting factors, such as hemophilia (a rare bleeding disorder where the blood doesn't clot properly), are inherited . That means that your parents passed the gene for the disease to you. These conditions are not common.
+- A health condition that may affect clotting factors in your blood: Conditions that may cause a bleeding disorder include: Severe liver disease A lack of vitamin K , a vitamin that makes proteins for healthy bones and tissues Blood transfusions , a procedure where blood is transferred from a donor to you Cancer Immune disorders Conditions that may cause a problem with blood clots include: Autoimmune diseases , such as lupus , where your immune system attacks healthy cells and tissues Cancer Obesity Certain infections, such as sepsis Â and COVID-19 Not moving for long periods of time, such as after surgery Lack of vitamins B6, B12, and folate , vitamins that help the process your body uses to get or make energy from the food you eat
+- Severe liver disease
+- A lack of vitamin K , a vitamin that makes proteins for healthy bones and tissues
+- Blood transfusions , a procedure where blood is transferred from a donor to you
+- Cancer
+- Immune disorders
+- Autoimmune diseases , such as lupus , where your immune system attacks healthy cells and tissues
+- Cancer
+- Obesity
+- Certain infections, such as sepsis Â and COVID-19
+- Not moving for long periods of time, such as after surgery
+- Lack of vitamins B6, B12, and folate , vitamins that help the process your body uses to get or make energy from the food you eat
+- Symptoms that may be from a problem with clotting factors: Symptoms of bleeding disorders may include: Heavy bleeding that doesn't stop with pressure after an injury, dental procedure, or surgery Frequent nosebleeds that start on their own Blood in urine (pee) or stool (poop) Frequent, large bruises or tiny red or brown spots under the skin Redness, swelling, pain, or stiffness from bleeding into muscles or joints Heavy menstrual periods Symptoms of too much blood clotting may include: Swelling, redness, warmth, and pain in your arms or legs which may be from a clot Trouble breathing from a clot that's traveled to your lung Nausea
+- Heavy bleeding that doesn't stop with pressure after an injury, dental procedure, or surgery
+- Frequent nosebleeds that start on their own
+- Blood in urine (pee) or stool (poop)
+- Frequent, large bruises or tiny red or brown spots under the skin
+- Redness, swelling, pain, or stiffness from bleeding into muscles or joints
+- Heavy menstrual periods
+- Swelling, redness, warmth, and pain in your arms or legs which may be from a clot
+- Trouble breathing from a clot that's traveled to your lung
+- Nausea
+
+## What happens during a coagulation factor test?
+A health care professional will take a blood sample from a vein in your arm, using a small needle. After the needle is inserted, a small amount of blood will be collected into a test tube or vial. You may feel a little sting when the needle goes in or out. This usually takes less than five minutes.
+
+## Will I need to do anything to prepare for the test?
+You don't need any special preparations for a coagulation factor test.
+
+## Are there any risks to the test?
+There is very little risk to having a blood test. You may have slight pain or bruising at the spot where the needle was put in, but most symptoms go away quickly.
+
+## What do the results mean?
+Your provider may need to order other tests to find the cause of a problem with your clotting factors.
+Lower than normal levels of one or more clotting factors or a missing clotting factor may mean you have a bleeding disorder. Depending on which clotting factors were tested, your results may show the type of bleeding disorder you have and how serious it is.
+- Bleeding disorders that you inherit usually involve only one clotting factor. There is no cure for inherited bleeding disorders, but treatment can help manage your condition.
+- Bleeding disorders caused by other conditions usually involve low levels of two or more clotting factors. Treatment depends on the cause of your bleeding disorder.
+Higher than normal levels of one or more clotting factors may mean you have a disorder that makes your blood clot more than it should. Your provider may recommend medicine and heart-healthy lifestyle changes to help prevent clots. You may also need to avoid hormone therapy for menopause and birth control pills Â with estrogen, because they may increase the risk of blood clots.
+Talk with your provider to find out what your tests results mean and what treatment is best for you.
+Learn more about laboratory tests, reference ranges, and understanding results .
+
+## References
+- American Heart Association [Internet]. Dallas: American Heart Association Inc.; c2025. What is Excessive Blood Clotting (Hypercoagulation)?; [reviewed 2023 Nov 13; cited 2025 Feb 14]; [about 3 screens]. Available from: https://www.heart.org/en/health-topics/venous-thromboembolism/what-is-excessive-blood-clotting-hypercoagulation
+- Centers for Disease Control and Prevention [Internet]. Atlanta: U.S. Department of Health and Human Services; About Hemophilia; [updated 2024 May 15; cited 2025 Feb 14]; [about 3 screens]. Available from: https://www.cdc.gov/hemophilia/about/
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2025. Blood Tests; [reviewed 2022 Dec 06; cited 2025 Feb 14]; [about 15 screens]. Available from: https://my.clevelandclinic.org/health/diagnostics/24508-blood-tests
+- Cleveland Clinic: Health Library: Diseased & Conditions [Internet]. Cleveland (OH): Cleveland Clinic; c2025. Blood Clotting Disorders (Hypercoagulable States); [reviewed 2022 Jul 01; cited 2025 Feb 14]; [about 15 screens]. Available from: https://my.clevelandclinic.org/health/diseases/16788-blood-clotting-disorders-hypercoagulable-states
+- Johns Hopkins Medicine [Internet]. Johns Hopkins Medicine; c2025. Coagulation Disorders; [cited 2025 Feb 14]; [about 1 screen]. Available from: https://www.hopkinsmedicine.org/health/conditions-and-diseases/coagulation-disorders
+- Lab Tests Online UK [Internet]. London (UK).: The Association for Clinical Biochemistry & Laboratory Medicine; Coagulation Factors [modified 2023; Aug 10; cited 2025 Feb 14]; [about 8 screens]. Available from: https://labtestsonline.org.uk/tests/coagulation-factors
+- Merck Manual Consumer Version [Internet]. Kenilworth (NJ): Merck & Co., Inc.; c2025. Overview of Blood Clotting Disorders; [reviewed/revised 2023 Sep; cited 2025 Feb 14]; [about 2 screens]. Available from: https://www.merckmanuals.com/home/blood-disorders/bleeding-due-to-clotting-disorders/overview-of-blood-clotting-disorders
+- National Heart, Lung, and Blood Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Blood Clotting Disorders: Treatment and Management; [updated 2022 Mar 24; cited 2025 Feb 14]; [about 2 screens]. Available from: https://www.nhlbi.nih.gov/health/clotting-disorders/treatment
+- National Heart, Lung, and Blood Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; How Does Blood Clot?; [updated 2024 Mar 24; cited 2025 Feb 18]; [about 3 screens]. Available from: https://www.nhlbi.nih.gov/health/clotting-disorders/how-blood-clots
+- National Heart, Lung, and Blood Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; What Are Bleeding Disorders; [updated 2023 Aug 03; cited 2025 Feb 14]; [about 2 screens]. Available from: https://www.nhlbi.nih.gov/health/bleeding-disorders
+- National Hemophilia Foundation [Internet]. New York: National Hemophilia Foundation; c2025. Other Factor Deficiencies; [cited 2025 Feb 14]; [about 2 screens]. Available from: https://www.hemophilia.org/bleeding-disorders-a-z/types/other-factor-deficiencies
+- National Hemophilia Foundation [Internet]. New York: National Hemophilia Foundation; c2025. What is a Bleeding Disorder?; [cited 2025 Feb 14]; [about 1 screen]. Available from: https://www.hemophilia.org/bleeding-disorders-a-z/overview/what-is-a-bleeding-disorder
+- Nemours KidsHealth [Internet]. Jacksonville (FL): The Nemours Foundation; c1995-2025. Getting a Blood Test; [reviewed 2021 Sep; cited 2025 Feb 14]; [about 4 screens]. Available from: https://kidshealth.org/en/parents/blood-tests.html
+- Pathology Tests Explained [Internet]. Alexandria (Australia): Australasian Association for Clinical Biochemistry and Laboratory Medicine; c2025. Bleeding disorders; [updated 2023 Jun 1; cited 2025 Feb 18]; [about 12 screens]. Available from: https://pathologytestsexplained.org.au/ptests.php?q=Bleeding+disorders
+- Pathology Tests Explained [Internet]. Alexandria (Australia): Australasian Association for Clinical Biochemistry and Laboratory Medicine; c2026. Coagulation (blood clotting) factors; [updated 2025 Mar 16; cited 2026 Sep 15]; [about 7 screens]. Available from: https://ptex.au/ptests.php?q=Coagulation%20(blood%20clotting)%20factors
+- Senst B, Tadi P, Goyal A, et al. Hypercoagulability. [Updated 2022 Aug 22; cited 2025 Feb 14]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-. Available from: https://www.ncbi.nlm.nih.gov/books/NBK538251/
+- Zaidi SRH, Rout P. Interpretation of blood clotting studies and values (PT, PTT, aPTT, INR, anti-factor Xa, D-dimer). [Updated 2024 Jun 08; cited 2025 Feb 14]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-. Available from: https://www.ncbi.nlm.nih.gov/books/NBK604215/
+The information on this site should not be used as a substitute for professional medical care or advice. Contact a health care provider if you have questions about your health.

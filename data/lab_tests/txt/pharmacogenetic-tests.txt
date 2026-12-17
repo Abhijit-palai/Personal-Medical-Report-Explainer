@@ -1,0 +1,77 @@
+Pharmacogenetic Tests
+Source: https://medlineplus.gov/lab-tests/pharmacogenetic-tests/
+
+## Pharmacogenetic Tests
+
+## What is pharmacogenetic testing?
+Pharmacogenetics (also called pharmacogenomics ) is the study of how your genes affect the way your body responds to certain medicines . Genes are parts of DNA Â in your cells that you inherit from your parents. You inherit two copies of each gene, one from each parent. Genes carry information that controls what you look like and how your body works.
+Some genes also affect how your body uses and breaks down medicines. For example, certain changes (or variants ) in these genes may make it harder for your body to absorb a certain medicine or dosage. Because your body can't absorb it, the medicine won't work as expected.
+These genetic differences can be the reason why some people may benefit from a certain medicine while others may not benefit at all. They may also be the reason why only some people have serious side effects .
+Therefore, before treating you, your health care provider may want to see if you have any gene variants that may affect your response to certain medicines. To do this, they will use pharmacogenetic testing, which looks for these gene changes in a sample of your blood, saliva (spit), or cells swabbed from your cheek.
+Other names: pharmacogenomics, pharmacogenomic testing
+
+## What is it used for?
+Because not everyone responds to medicine the same way, providers consider a variety of factors before deciding which medicine to prescribe. These factors include:
+- Your personal medical history.
+- Your family medical history.
+- Your lifestyle and environment.
+- What other medicines and supplements you're taking.
+This approach is called precision medicine, and it also includes pharmacogenetic testing. Providers use pharmacogenetic testing to look for genes related to specific health conditions and medicines. So, if you are being treated for high cholesterol , your provider may test for a specific gene variant that can affect your response to some cholesterol-lowering medicines.
+Once your provider is aware of these various factors, they can:
+- Find out whether a certain medicine could be effective for you.
+- Find out how much of the medicine you need.
+- Predict whether you will have a serious side effect from a medicine.
+
+## Why do I need pharmacogenetic testing?
+Pharmacogenetic tests are not available for all medicines or used for all health conditions. Providers most often rely on pharmacogenetic testing when considering the following health conditions:
+- High cholesterol. If you have certain variants of the SLCO1B1 gene, you're more likely to have muscle pain and weakness when taking some statins such as atorvastatin and fluvastatin.
+- Depression . If you have certain variants of the CYP2D6 or CYP2C19 gene, you're more likely to have trouble breaking down some antidepressants such as sertraline and venlafaxine.
+- Blood clot prevention. If you have certain genetic variants, you're more likely to need lower doses of the anticoagulant medicine warfarin.
+- HIV . If you have a certain variation of the HLA-B gene, you're more likely to have a severe skin reaction to Abacavir. A certain variant of the CYP2B6 gene can affect your nervous system if you take efavirenz.
+- Multiple sclerosis . If you have certain variants of the TPMT or NUDT15 gene, you're more likely to have suppressed immune system responses if you take azathioprine.
+When treating breast cancer , colon cancer , or acute lymphoblastic leukemia (ALL), your provider may use pharmacogenetic testing to make specific treatment decisions. For example:
+- Trastuzumab only works for people with a kind of breast cancer that makes too much of the HER2 protein.
+- Typical doses of mercaptopurine used to treat ALL can cause severe side effects if you have a certain variant of the TPMT gene.
+- Irinotecan treatment for colon cancer can cause severe diarrhea and increased infection risk if you have a certain variant of the UGT1A1 gene.
+You may also need a pharmacogenetic test if you are recovering from an organ transplant or taking a medicine that's not working and/or causing serious side effects.
+Pharmacogenetics is a growing field of medicine. This means that, in the future, genetic testing may be used more frequently to make treatment decisions.
+
+## What happens during a pharmacogenetic test?
+Testing is usually done on blood, saliva (spit), or a sample of cells swabbed from the inside of your cheek.
+For a blood test , a health care professional will take a blood sample from a vein in your arm, using a small needle. After the needle is inserted, a small amount of blood will be collected into a test tube or vial. You may feel a little sting when the needle goes in or out. This usually takes less than five minutes.
+For a saliva test , you will be instructed how to provide your sample. Usually, you will either spit into a small tube, or your saliva will be collected with a special swab or pad.
+For a cheek swab , a health care professional will gently rub the inside of your cheek with a special swab.
+At-home test kits are available for certain pharmacogenetic tests. With a home test, you collect a saliva sample to send to a lab for testing. In general, these tests should not be used for making treatment decisions because they may not be accurate. Talk with your provider if you're considering an at-home test.
+
+## Will I need to do anything to prepare for the test?
+You usually don't need any special preparations for a blood test. If you are getting a saliva test, you should not eat, drink, smoke, or chew gum for 30 minutes before the test. If you have a cheek swab, you may be asked to rinse your mouth first.
+
+## Are there any risks to the test?
+There is very little risk to having a blood test. You may have slight pain or bruising at the spot where the needle was put in, but most symptoms go away quickly.
+There is no risk to having a saliva test or a cheek swab.
+
+## What do the results mean?
+Your test results will describe any changes in the gene that was tested. Changes in these genes can show how certain medicines are likely to affect you. But they cannot tell you anything about your health condition.
+Your provider will use the results of your pharmacogenetic test along with other information about your condition to recommend treatment or to make changes in your treatment. If your test results show that a certain medicine isn't right for you, your provider will consider other treatments that may help you. Talk with your provider to find out how your test results may change your treatment options.
+Learn more about laboratory tests, reference ranges, and understanding results .
+
+## Is there anything else I need to know about pharmacogenetic testing?
+Pharmacogenetic testing is not the same thing as genetic testing . Â Genetic tests that are done for health reasons can help diagnose diseases. They may also provide information about your risk for certain diseases. Pharmacogenetic testing cannot diagnose any conditions or tell you about your risk for developing them.
+
+## References
+- Centers for Disease Control and Prevention [Internet]. Atlanta: U.S. Department of Health and Human Services; Pharmacogenomics; [reviewed 2024 Nov 13; cited 2026 Aug 3]; [about 5 screens]. Available from: https://www.cdc.gov/genomics-and-health/pharmacogenomics/index.html
+- Centers for Disease Control and Prevention [Internet]. Atlanta: U.S. Department of Health and Human Services; Precision Health: Predict and Prevent Disease; [reviewed 2024 Nov 13; cited 2026 Aug 3]; [about 2 screens]. Available from: https://www.cdc.gov/genomics-and-health/precision-health-predict/index.html
+- Centers for Disease Control and Prevention [Internet]. Atlanta: U.S. Department of Health and Human Services; Precision Health: Treat and Manage Disease; [reviewed 2024 Nov 13; cited 2026 Aug 3]; [about 2 screens]. Available from: https://www.cdc.gov/genomics-and-health/precision-health-treat/index.html
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; 2025. Blood Tests; [reviewed 2022 Dec 6; cited 2025 Jul 18]; [about 16 screens]. Available from: https://my.clevelandclinic.org/health/diagnostics/24508-blood-tests
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; 2025. Tamoxifen; [reviewed 2023 Jan 20; cited 2025 Jul 22]; [about 11 screens]. Available from: https://my.clevelandclinic.org/health/treatments/9785-tamoxifen
+- FDA: US Food and Drug Administration [Internet]. Silver Spring (MD): U.S. Department of Health and Human Services; Table of Pharmacogenomic Associations; [current as of 2022 Oct 26; cited 2025 Jul 18]; [about 16 screens]. Available from: https://www.fda.gov/medical-devices/precision-medicine/table-pharmacogenetic-associations
+- FDA: US Food and Drug Administration [Internet]. Silver Spring (MD): U.S. Department of Health and Human Services; Table of Pharmacogenomic Biomarkers in Drug Labeling; [current as of 2024 Sep 23; cited 2025 Jul 18]; [about 54 screens]. Available from: https://www.fda.gov/drugs/science-and-research-drugs/table-pharmacogenomic-biomarkers-drug-labeling
+- Hefti E, Blanco J. Documenting Pharmacogenomic Testing with Current Procedure Terminology (CPT) Codes, A Review of Past and Present Practices. J AHIMA [Internet]. 2016 Jan [cited 2025 Jul 18]; 87(1): 56-9. [about 9 screens]. Available from: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4998735
+- Mayo Clinic: Center for Individualized Medicine [Internet]. Mayo Foundation for Medical Education and Research; c1998-2025. Pharmacogenomics in Patient Care; [cited 2025 Jul 18]; [about 4 screens]. Available from: https://www.mayo.edu/research/centers-programs/center-individualized-medicine/patient-care/pharmacogenomics
+- Mayo Clinic: Mayo Medical Laboratories [Internet]. Mayo Foundation for Medical Education and Research; c1995-2025. Test ID: PGXFP: Focused Pharmacogenomics Panel: Specimen; [cited 2025 Jul 18]; [about 2 screens]. Available from: https://www.mayocliniclabs.com/test-catalog/overview/610057#Specimen
+- National Cancer Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; NCI Dictionary of Cancer Terms: gene; [cited 2025 Jul 18]; [about 1 screen]. Available from: https://www.cancer.gov/publications/dictionaries/cancer-terms/def/gene
+- Nemours KidsHealth [Internet]. Jacksonville (FL): The Nemours Foundation; c1995-2025. Getting a Blood Test; [reviewed 2021 Sep; cited 2025 Jul 18]; [about 4 screens]. Available from: https://kidshealth.org/en/parents/blood-tests.html
+- NIH National Human Genome Research Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Pharmacogenomics Fact Sheet; [updated 2024 Dec 24; cited 2025 Jul 18]; [about 8 screen]. Available from: https://www.genome.gov/about-genomics/educational-resources/fact-sheets/pharmacogenomics
+- NIH National Human Genome Research Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Direct-to-Consumer-Genetic-Testing FAQ: For Healthcare Professionals; [updated 2023 Jun 14; cited 2025 Jul 18]; [about 27 screens]. Available from: https://www.genome.gov/For-Health-Professionals/Provider-Genomics-Education-Resources/Healthcare-Provider-Direct-to-Consumer-Genetic-Testing-FAQ#pharmacogenomic
+- Testing.com [Internet]. Seattle (WA): OneCare Media; c2025. Genetic Testing: Benefits, Risks and the Future; [modified 2023 Nov 1; cited 2025 Jul 18]; [about 10 screens]. Available from: https://www.testing.com/genetic-testing-benefits-risks-and-future/
+The information on this site should not be used as a substitute for professional medical care or advice. Contact a health care provider if you have questions about your health.

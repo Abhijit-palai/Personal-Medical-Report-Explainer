@@ -1,0 +1,75 @@
+Lipase Tests
+Source: https://medlineplus.gov/lab-tests/lipase-tests/
+
+## Lipase Tests
+
+## What is a lipase test?
+A lipase test measures the level of lipase in your blood. Lipase helps your body digest fats . It's a type of digestive enzyme. An enzyme is a protein that speeds up certain chemical reactions in your body. Most of your lipase is made in your pancreas, an organ located behind the lower part of your stomach. Lipase is also made in your salivary (spit) glands and in your stomach.
+It's normal to have a small amount of lipase in your blood. But if the cells of your pancreas are damaged, they will release larger amounts of lipase. So, high levels of lipase in your blood may mean you have pancreatitis , (an inflamed, swollen pancreas) or another type of pancreatic disease . A lipase tests can help diagnose these conditions and others.
+Other names: serum lipase, lipase, LPS
+
+## What is it used for?
+A lipase test may be used to:
+- Help diagnose diseases of the pancreas, especially acute (sudden) pancreatitis
+- Check to see if treatment for pancreatic diseases is working
+- Help diagnose and monitor chronic diseases that affect the pancreas, including: Cystic fibrosis Crohn's disease Celiac disease
+- Cystic fibrosis
+- Crohn's disease
+- Celiac disease
+- Help diagnose injury or blockage of the intestines
+- Help diagnose peritonitis Â (inflammation of the peritoneum, the tissue that lines the abdominal wall)
+- Help diagnose pancreatic cysts
+
+## Why do I need a lipase test?
+You may need a lipase test if you have symptoms that may be caused by a problem with your pancreas. These include:
+- Pain in your abdomen (belly) that may spread to your lower back
+- Nausea and vomiting
+- Diarrhea
+- Swollen or tender belly
+- Fever
+- Fast heartbeat
+- Jaundice , or yellowing of the skin and eyes
+
+## What happens during a lipase test?
+Lipase is measured with a blood test. During a blood test, a health care professional will take a blood sample from a vein in your arm, using a small needle. After the needle is inserted, a small amount of blood will be collected into a test tube or vial. You may feel a little sting when the needle goes in or out. This usually takes less than five minutes.
+
+## Will I need to do anything to prepare for the test?
+You may need to fast Â (not eat or drink) for 8-12 hours before a lipase blood test.
+Certain medicines and supplements can affect your test results. Your provider will let you know if you need to stop taking any medicines before your test. But don't stop taking any medicines unless your provider tells you to.
+
+## Are there any risks to the test?
+There is very little risk to having a blood test. You may have slight pain or bruising at the spot where the needle was put in, but most symptoms go away quickly.
+
+## What do the results mean?
+A very high level of lipase is usually a sign of acute pancreatitis.
+Higher than normal levels of lipase may be caused by:
+- Diseases of the pancreas, including a blocked duct (tube), or pancreatic cancer
+- Chronic kidney disease
+- Peptic ulcer
+- Gallbladder disease
+- Intestinal problems, such as a blocked intestine
+- Diabetes
+- Salivary (spit) gland disorders , such as infection or cancer
+- Alcohol use disorder (AUD)
+Low levels of lipase may be a sign of permanent damage to cells in your pancreas that make lipase. This may happen in certain chronic (long-lasting) diseases, such as cystic fibrosis and chronic pancreatitis.
+If your lipase levels are not normal, it doesn't always mean you have a medical condition that needs treatment. Many medicines, including codeine, diuretics ("water pills"), certain cholesterol medicines , and birth control Â pills can affect your lipase levels.
+If you have questions about your lipase test results, talk with your health care provider.
+Learn more about laboratory tests, reference ranges, and understanding results .
+
+## Is there anything else I need to know about a lipase test?
+A lipase test is commonly used to diagnose pancreatitis. Pancreatitis can be acute or chronic. Acute pancreatitis is a sudden, short-term condition that can usually be cured with treatment. Chronic pancreatitis is a long-lasting condition that gets worse over time. But it can be managed with medicine and lifestyle changes, such as by not drinking alcohol or smoking and being at a healthy weight . In certain cases, your provider may recommend surgery if other treatments don't help enough.
+
+## References
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2025. Blood Tests; [reviewed 2022 Dec 06; cited 2025 Apr 1]; [about 16 screens]. Available from: https://my.clevelandclinic.org/health/diagnostics/24508-blood-tests
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2025. Lipase Blood Test; [reviewed 2024 Jul 16; cited 2025 Apr 1]; [about 8 screens]. Available from: https://my.clevelandclinic.org/health/diagnostics/lipase-blood-test
+- Johns Hopkins Medicine [Internet]. Johns Hopkins Medicine; c2025. Health Library: Chronic Pancreatitis; [cited 2025 Apr 1]; [about 4 screens]. Available from: https://www.hopkinsmedicine.org/health/conditions-and-diseases/chronic-pancreatitis
+- LabCorp [Internet]. Burlington (NC): Laboratory Corporation of America(r) Holdings; c2025. Lipase; [cited 2025 Apr 1]; [about 5 screens]. Available from: https://www.labcorp.com/tests/001404/lipase
+- Mayo Clinic: Mayo Medical Laboratories [Internet]. Mayo Foundation for Medical Education and Research; c1995-2025. Test ID: FLIPR: Lipase, Random Urine: Specimen; [cited 2025 Apr 1]; [about 2 screens]. Available from: https://www.mayocliniclabs.com/test-catalog/overview/90347#Specimen
+- National Cancer Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; NCI Dictionary of Cancer Terms: pancreas; [cited 2025 Apr 1]; [about 1 screen]. Available from: https://www.cancer.gov/publications/dictionaries/cancer-terms/def/pancreas
+- National Institute of Diabetes and Digestive and Kidney Diseases [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Definitions & Facts for Pancreatitis;[reviewed 2017 Nov; cited 2025 Apr 1]; [about 4 screens]. Available from: https://www.niddk.nih.gov/health-information/digestive-diseases/pancreatitis/definition-facts
+- National Institute of Diabetes and Digestive and Kidney Diseases [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Treatment for Pancreatitis; [updated 2017 Nov; cited 2025 Apr 1]; [about 4 screens]. Available from: https://www.niddk.nih.gov/health-information/digestive-diseases/pancreatitis/treatment
+- Nemours KidsHealth [Internet]. Jacksonville (FL): The Nemours Foundation; c1995-2025. Getting a Blood Test; [reviewed 2021 Sep; cited 2025 Apr 1]; [about 4 screens]. Available from: https://kidshealth.org/en/parents/blood-tests.html
+- Pathology Tests Explained [Internet]. Alexandria (Australia): Australasian Association for Clinical Biochemistry and Laboratory Medicine; c2025. Lipase; [reviewed 2023 Jun 1; cited 2025 Apr 1]; [about 4 screens]. Available from: https://pathologytestsexplained.org.au/ptests-pro.php?q=Lipase
+- Pirahanchi Y, Sharma S. Biochemistry, Lipase. [Updated 2023 Jun 26; cited 2025 Apr 1]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-. Available from: https://www.ncbi.nlm.nih.gov/books/NBK537346/
+- Testing.com [Internet]. Seattle (WA): OneCare Media; c2025. Lipase; [modified 2022 Dec 6; cited 2025 Apr 1]; [about 8 screens]. Available from: https://www.testing.com/tests/lipase/
+The information on this site should not be used as a substitute for professional medical care or advice. Contact a health care provider if you have questions about your health.

@@ -1,0 +1,75 @@
+MPV Blood Test
+Source: https://medlineplus.gov/lab-tests/mpv-blood-test/
+
+## MPV Blood Test
+
+## What is an MPV Blood Test?
+MPV stands for mean platelet volume. Platelets (also called thrombocytes) are small blood cells that stick together to make blood clots that stop or slow bleeding when you have a cut or injury.  Platelets are made in your bone marrow.
+An MPV blood test measures the mean (average) size of your platelets. Looking at the size of platelets provides information about how well they're working. This test can help diagnose bleeding disorders and diseases of the bone marrow .
+Other names: Mean Platelet Volume
+
+## What is it used for?
+An MPV blood test is used to help diagnose or monitor many blood-related conditions. It may also help diagnose other health conditions or find out how serious they may be. A test called a platelet count, which measures the total number of platelets in your blood, is often done with an MVP test.
+
+## Why do I need an MPV blood test?
+Your health care provider may order an MPV blood test as part of a complete blood count (CBC).This is a test that measures many different parts of your blood, including platelets. It is often part of a routine checkup .
+You may also need an MPV test if you have symptoms of a blood disorder that may involve having too many or too few platelets. These symptoms can include:
+- Bleeding that takes a long time to stop, even from minor cuts
+- Nosebleeds
+- Bleeding from brushing your teeth
+- Small red or purplish spots on the skin
+- Bruising easily
+- Abnormal vaginal bleeding (especially heavy menstrual periods )
+- Feeling weak or dizzy
+- Lasting headache Â and dizziness
+- Pain and burning in the feet and hands
+
+## What happens during an MPV blood test?
+During the test, a health care professional will take a blood sample from a vein in your arm, using a small needle. After the needle is inserted, a small amount of blood will be collected into a test tube or vial. You may feel a little sting when the needle goes in or out. This usually takes less than five minutes.
+
+## Will I need to do anything to prepare for the test?
+You don't need any special preparations for an MPV blood test. If your provider has ordered more tests on your blood sample, you may need to fast (not eat or drink) for several hours before the test. Your provider will let you know if there are any special instructions.
+
+## Are there any risks to the test?
+There is very little risk to having a blood test. You may have slight pain or bruising at the spot where the needle was put in, but most symptoms go away quickly.
+
+## What do the results mean?
+An MPV test alone can't diagnose a health condition. Your provider will use your MPV results, platelet counts, and other test results to get a more complete picture of your health.
+Newly made platelets are larger than older platelets. So looking at the average size of your platelets can provide information about whether your bone marrow is making a lot of new platelets.
+With a high MPV test result , your platelets are larger than usual. This may mean that your older (smaller) platelets are being destroyed at an increased rate and your bone marrow is making many new platelets. That can be a sign of:
+- Thrombocytopenia, not having enough platelets
+- Myeloproliferative diseases, blood cancers in which the bone marrow makes too many platelets or other blood cells
+- Preeclampsia , a complication that usually starts after the 20th week of pregnancy and causes high blood pressure
+- Heart disease
+- Diabetes
+- Hemolytic anemia
+With a low MPV test result , your platelets are smaller than usual. This may mean your bone marrow isnât making enough new platelets. That can be a sign of:
+- Certain cancers
+- Side effects from certain medicines
+- Aplastic anemia
+- Autoimmune diseases
+- Bacterial or viral infections
+- Genetic conditions
+- Alcohol use disorder (AUD)
+To learn what your results mean, talk with your provider.
+Learn more about laboratory tests, reference ranges, and understanding results .
+
+## Is there anything else I need to know about an MPV blood test?
+Many things can affect the results of your MPV blood test. Your age, sex, race and ethnicity, lifestyle (diet, smoking, drinking alcohol, physical activity), and genes can affect both your MPV and platelet counts.
+
+## References
+- Anandani G, Goswami P, Bhankhodia V, Dave R. Mean platelet volume: A versatile biomarker in clinical diagnostics and prognostics. Bioinformation. 2025 Apr 30 [cited 2026 Nov 25];21(4):783-788. doi: 10.6026/973206300210783. PMID: 40636189; PMCID: PMC12236523. Available from: https://pmc.ncbi.nlm.nih.gov/articles/PMC12236523/
+- Bessman JD, Gilmer PR, Gardner FH. Use of mean platelet volume improves detection of platelet disorders. Blood Cells [Internet]. 1985 [cited 2024 Aug 15]; 11(1):127-35. Available from: https://www.ncbi.nlm.nih.gov/pubmed/4074887
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2024. Blood Tests; [reviewed 2022 Dec 06; cited 2024 Aug 15]; [about 16 screens]. Available from: https://my.clevelandclinic.org/health/diagnostics/24508-blood-tests
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2024. MPV Blood Test; [reviewed 2022 Jul 19; cited 2024 Aug 15]; [about 9 screens]. Available from: https://my.clevelandclinic.org/health/diagnostics/23572-mpv-blood-test
+- Cleveland Clinic: Health Library: Diseases & Conditions [Internet]. Cleveland (OH): Cleveland Clinic; c2024. Thrombocytosis; [reviewed 2022 Sept 12; cited 2024 Aug 15]; [about 10 screens]. Available from: https://my.clevelandclinic.org/health/diseases/13350-thrombocytosis
+- Jinna S, Khandhar PB. Thrombocytopenia. [Updated 2023 Jul 4; cited 2024 Aug 15]; [about 7 screens]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2024 Jan-. Available from: https://www.ncbi.nlm.nih.gov/books/NBK542208/
+- Korniluk A, Koper-Lenkiewicz O, Kaminska J, Kemona H, Dymicka-Piekarska V. Mean Platelet Volume (MPV): New Perspectives for an Old Marker in the Course and Prognosis of Inflammatory Conditions. Mediators of Inflammation [Internet]. 2019 Apr 17 [cited 2024 Aug 15]; (Article ID 9213074). Available from: https://onlinelibrary.wiley.com/doi/10.1155/2019/9213074
+- Mayo Clinic [Internet]. Mayo Foundation for Medical Education and Research; c1998-2024. Thrombocytosis; [cited 2024 Aug 15]; [about 5 screens]. Available from: https://www.mayoclinic.org/diseases-conditions/thrombocytosis/symptoms-causes/syc-20378315
+- National Heart, Lung, and Blood Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Thrombocytopenia; [updated 2022 Mar 24; cited 2024 Aug 15]; [about 6 screens]. Available from: https://www.nhlbi.nih.gov/health/health-topics/topics/thcp
+- National Heart, Lung, and Blood Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Thrombocythemia and Thrombocytosis; [updated 2022 Mar 24; cited 2024 Aug 15]; [about 6 screens]. Available from: https://www.nhlbi.nih.gov/health-topics/thrombocythemia-and-thrombocytosi
+- Nemours KidsHealth [Internet]. Jacksonville (FL): The Nemours Foundation; c1995-2024. Getting a Blood Test; [reviewed 2021 Sep; cited 2024 Aug 15]; [about 4 screens]. Available from: https://kidshealth.org/en/parents/blood-tests.html
+- Slavka G, Perkmann T, Haslacher H, Greisenegger S, Marsik C, Wagner OF, Endler G. Mean Platelet Volume May Represent a Predictive Parameter for Overall Vascular Mortality and Ischemic Heart Disease. Arterioscler Thromb Vasc Biol. [Internet]. 2011 Feb 17 [cited 2024 Aug 15]; 31(5):1215-8. Available from: https://www.ncbi.nlm.nih.gov/pubmed/21330610
+- Testing.com [Internet]. Seattle (WA).: OneCare Media; c2024. CBC Blood Test (Complete Blood Count); [modified 2022 Sept 28; cited 2024 Aug 15]; [about 11 screens]. Available from: https://www.testing.com/tests/complete-blood-count-cbc/
+- Testing.com [Internet]. Seattle (WA): OneCare Media; c2024. Platelet Count (PLT) Blood Test; [modified 2023 Dec 19; cited 2024 Aug 15]; [about 12 screens]. Available from: https://www.testing.com/tests/platelet-count/
+The information on this site should not be used as a substitute for professional medical care or advice. Contact a health care provider if you have questions about your health.

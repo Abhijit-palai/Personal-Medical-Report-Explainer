@@ -1,0 +1,70 @@
+Natriuretic Peptide Tests (BNP, NT-proBNP)
+Source: https://medlineplus.gov/lab-tests/natriuretic-peptide-tests-bnp-nt-probnp/
+
+## Natriuretic Peptide Tests (BNP, NT-proBNP)
+
+## What are natriuretic peptide tests (BNP, NT-proBNP)?
+Natriuretic peptide tests measure the amount of natriuretic peptides in a sample of your blood. Natriuretic peptides are proteins that your heart makes when its walls stretch from extra pressure or fluid caused by heart failure. Normally, there are small amounts of BNP and NT-proBNP in your bloodstream. However, when your heart works harder than usual to pump blood throughout your body, it releases higher levels of these peptides. This can be a sign of heart failure (also called congestive heart failure).
+There are two types that natriuretic peptide tests can measure. Your health care provider will decide which of these two to test:
+- Brain natriuretic peptide (BNP) , which is a type of hormone (a chemical messenger in your bloodstream that controls the actions of certain cells or organs). Your heart releases BNP when it's working harder than usual to pump blood so that it can widen your blood vessels and tell your kidneys to get rid of water and salt through urine (pee). This helps reduce the workload on your heart by lowering blood pressure and reducing the amount of blood your heart has to pump. BNP only has âbrainâ in its name because that's where researchers first discovered it. However, BNP is mostly produced in the heart.
+- N-terminal pro b-type natriuretic peptide (NT-proBNP) , which is a protein your heart often releases whenever it releases BNP. Like BNP, your heart makes larger amounts of NT-proBNP when it has to work harder to pump blood.
+Other names: brain natriuretic peptide, NT-pro B-type natriuretic peptide test, B-type natriuretic peptide, N terminal proBNP
+
+## What are they used for?
+A BNP test or an NT-proBNP test is mainly used to help diagnose or rule out heart failure if you are having symptoms. Shortness of breath is the most common symptom of heart failure, but other conditions can cause the same type of breathing problems.
+For people who have already been diagnosed with heart failure, natriuretic peptide tests may be used to:
+- Find out how serious their heart condition is
+- Predict the chances that their condition will get worse
+- Check if an increase in symptoms means that heart failure has gotten worse
+- See if diuretics, ACE inhibitors, and other treatments for heart failure are working
+In certain cases, the test may also be used to monitor your heart health if you:
+- Have had a heart attack
+- Have a heart condition that suddenly reduces the flow of blood to the heart, such as unstable angina
+
+## Why do I need a natriuretic peptide test?
+You may need a BNP test or an NT-proBNP test if you have symptoms that could mean you have heart failure. These include:
+- Feeling short of breath
+- Swelling in your abdomen (belly), feet, legs, and/or veins in your neck
+- Fatigue and/or general weakness
+- Coughing
+- Inability to sleep lying flat
+- Needing to urinate (pee) a lot, especially at night
+- Loss of appetite and nausea
+
+## What happens during a natriuretic peptide test?
+For a BNP test or an NT-proBNP test, a health care professional will take a blood sample from a vein in your arm, using a small needle. After the needle is inserted, a small amount of blood will be collected into a test tube or vial. You may feel a little sting when the needle goes in or out. This usually takes less than five minutes.
+If you're being tested in a hospital, you may have a fingerstick test. Your finger will be pricked with a small needle and a few drops of blood will be gathered for testing. This method provides quicker results than using blood from a vein.
+
+## Will I need to do anything to prepare for the test?
+You don't usually need any special preparations for a BNP test or an NT-proBNP test. You may need to stop taking certain medicines and supplements, such as biotin supplements, before this test. So, tell your provider about everything you take. But don't stop taking any medicines unless your provider tells you to.Â
+
+## Are there any risks to the test?
+There is very little risk to having a blood test. You may have slight pain or bruising at the spot where the needle was put in, but most symptoms go away quickly.
+
+## What do the results mean?
+The meaning of your test results will depend on your age, sex, medical history, family history, and the results of other tests. For example, someone over the age of 75 may have a different healthy level of BNP than someone who is 30.
+On its own, a natriuretic test can't diagnose the cause of your symptoms. But in general, if you have symptoms that could be caused by heart failure:
+- BNP or NT-proBNP levels that are within a healthy range usually mean that you don't have heart failure. Your provider may order other tests to find out what's causing your symptoms.
+- BNP or NT-proBNP levels that are above a healthy range mean that you could have heart failure. Your provider will probably order other heart health tests to help make a final diagnosis.
+If you have obesity , your weight may make your natriuretic levels appear to be lower than they really are. This can affect the accuracy of your results. If you have obesity and your provider suspects heart failure, you may have other heart health tests even if your BNP or NT-proBNP levels are within a healthy range.
+In most cases, the higher the level of your test results, the more serious your heart failure may be. However, other health conditions can also increase BNP and NT-proBNP levels. That's why your medical history is important for understanding whether high test results mean you have heart failure.
+Other conditions that can cause high levels of BNP and NT-proBNP include:
+- Kidney failure
+- Other types of heart disease , including conditions that affect your heart valves or heart muscle
+- Certain lung disorders , including a blood clot in your lung ( pulmonary embolism) and high blood pressure in your lungs ( pulmonary hypertension)
+If you have questions about your results, talk with your provider.
+Learn more about laboratory tests, reference ranges, and understanding results .
+
+## References
+- American Heart Association [Internet]. Dallas (TX): American Heart Association Inc.; c2026. Diagnosing Heart Failure [reviewed 2025 May30; cited 2026 Nov 2]; [about 11 screens]. Available from: https://www.heart.org/en/health-topics/heart-failure/diagnosing-heart-failure
+- Cleveland Clinic [Internet]. Cleveland (OH): Cleveland Clinic; c2026. B-Type Natriuretic Peptide (BNP) Test; [reviewed 2025 Sep 12; cited 2026 Nov 2]; [about 3 screens]. Available from: https://my.clevelandclinic.org/health/diagnostics/16814-nt-prob-type-natriuretic-peptide-bnp
+- Labcorp [Internet]. Burlington (NC): Laboratory Corporation of AmericaÂ® Holdings; c2026. Patient Test Information: B-Type Natriuretic Peptide (BNP); [cited 2026 Nov 2]; [about 5 screens]. Available from:Â https://www.labcorp.com/tests/140889/b-type-natriuretic-peptide-bnp
+- Mayo Clinic [Internet]. Mayo Foundation for Medical Education and Research; c1998â2026. Blood tests for heart disease; [cited 2023 Dec 9]; [about 14 screens]. Available from: https://www.mayoclinic.org/diseases-conditions/heart-disease/in-depth/heart-disease/art-20049357
+- Mayo Clinic: Mayo Medical Laboratories [Internet]. Mayo Foundation for Medical Education and Research; c1995â2026. Test ID: BNP: B-Type Natriuretic Peptide, Plasma; [cited 2026 Nov 2]; [about 4 screens]. Available from:Â https://www.mayocliniclabs.com/test-catalog/overview/83873/b-type-natriuretic-peptide-plasma#clinical-and-interpretive
+- National Heart, Lung, and Blood Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Heart Failure: Symptoms; [updated 2022 Mar 24; cited 2026 Nov 2]; [about 3 screens]. Available from: https://www.nhlbi.nih.gov/health/heart-failure/symptoms
+- Nishikimi T, Nakagawa Y. B-Type Natriuretic Peptide (BNP) Revisited-Is BNP Still a Biomarker for Heart Failure in the Angiotensin Receptor/Neprilysin Inhibitor Era? Biology (Basel). 2022 Jul 9 [cited 2026 Nov 2];11(7):1034. doi: 10.3390/biology11071034. PMID: 36101415; PMCID: PMC9312360. Available from: https://pmc.ncbi.nlm.nih.gov/articles/PMC9312360/
+- Novack ML, Zubair M. Natriuretic Peptide B Type Test. [Updated 2025 Aug 2; cited 2026 Nov 2]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2026 Jan-. Available from: https://www.ncbi.nlm.nih.gov/books/NBK556136/#!po=62.5000
+- Testing.com [Internet]. Seattle (WA): OneCare Media; c2026. Brain Natriuretic Peptide Test (BNP and NT-proBNP); [modified 2026 Oct 8; cited 2026 Nov 2]; [about 13 screens]. Available from: https://www.testing.com/tests/bnp-and-nt-probnp/
+- Testing.com [Internet]. Seattle (WA): OneCare Media; c2026. Cardiac Risk Assessment; [modified 2021 Nov 9; cited 2026 Nov 2]; [about 15 screens]. Available from: https://www.testing.com/tests/cardiac-risk-assessment/
+- Tsutsui H, Albert NM, Coats AJS, Anker SD, Bayes-Genis A, Butler J, Chioncel O, Defilippi CR, Drazner MH, Felker GM, Filippatos G, Fiuzat M, Ide T, Januzzi JL Jr, Kinugawa K, Kuwahara K, Matsue Y, Mentz RJ, Metra M, Pandey A, Rosano G, Saito Y, Sakata Y, Sato N, Seferovic PM, Teerlink J, Yamamoto K, Yoshimura M. Natriuretic Peptides: Role in the Diagnosis and Management of Heart Failure: A Scientific Statement From the Heart Failure Association of the European Society of Cardiology, Heart Failure Society of America and Japanese Heart Failure Society. J Card Fail. 2023 May;29(5):787-804. doi: 10.1016/j.cardfail.2023.02.009. Epub 2023 Apr 17. PMID: 37117140. Available from: https://pubmed.ncbi.nlm.nih.gov/37117140/
+The information on this site should not be used as a substitute for professional medical care or advice. Contact a health care provider if you have questions about your health.

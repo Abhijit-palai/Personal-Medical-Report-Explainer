@@ -1,0 +1,97 @@
+Esophageal pH Test
+Source: https://medlineplus.gov/lab-tests/esophageal-ph-test/
+
+## Esophageal pH Test
+
+## What is an esophageal pH test?
+An esophageal pH test measures how often stomach acid enters your esophagus (the muscular tube that carries food and liquids from your mouth to your stomach). It also measures how long the acid stays there. The test involves placing a catheter (a thin tube) or a special device called a pH probe into your esophagus. The catheter or device will measure your acid level (known as pH level) for 24 to 96 hours.
+The test can show if you have acid reflux or GERD (gastroesophageal reflux disease):
+- Acid reflux , also called gastroesophageal reflux (GER), happens when stomach acid flows back into the esophagus. You might notice acid reflux after eating a big meal or if you lie down after dinner. When the acid touches the esophagus, it can cause a burning feeling in your chest or neck. This is known as heartburn .Â
+- GERD is a more serious and long-lasting form of reflux. It causes repeated symptoms and can lead to complications over time.Â
+Â While acid reflux and GERD are not life-threatening, the symptoms can be very uncomfortable and affect your quality of life. Also, if not treated, GERD can damage the esophagus and lead to more serious health problems.Â
+Other names: esophageal pH monitoring 24-hour esophageal pH test, esophageal reflux monitoring, esophageal acidity test, pH monitoring, pH probe study, 48-hour Bravo esophageal pH test
+
+## What is it used for?
+An esophageal pH test is most often used to diagnose acid reflux or GERD. It may also be used to see if treatment for GERD is effective.
+
+## Why do I need an esophageal pH test?
+You may need this test if you have symptoms of acid reflux. These include:
+- Heartburn
+- Swallowed food coming back into your mouth (regurgitation)
+- Trouble swallowing
+- Feeling like thereâs a lump in your throat
+- Sore throat
+- Cough
+- Frequent burping
+
+## What happens during an esophageal pH test?
+An esophageal pH test may be done using a thin tube called a catheter or with a wireless pH probe (a small, capsule-like device).
+During a catheter test:
+- Your health care provider will insert a small, thin tube through your mouth or nose. You may be asked to take drinks of water to swallow the tube down to your esophagus. The tube has a sensor that measures your acid level.
+- The other end of the tube will be connected to a small monitor that you wear around your waist or over your shoulder.
+- The monitor will measure your acid levels for 24 hours.
+- You will keep a diary of your symptoms and the food you eat during these 24 hours.
+- The next day, you will see your provider, who will remove the tube and monitor. You'll also give your provider the diary of your symptoms and food eaten.
+During a wireless test, also known as a pH probe study:
+- Your provider will attach a pH probe to the lining of your esophagus during an upper endoscopy, a procedure that is done using an endoscope. An endoscope is a thin, tube-like instrument with a light and camera.
+- You will get a medicine to block the pain and make you feel relaxed and sleepy during the procedure.
+- The probe will measure acid levels for 48 to 96 hours.
+- The probe will send the information to a device you wear on your wrist or belt.
+- You will need to keep a diary of your symptoms and the food you eat for 48 to 96 hours.
+- In 4 to 10 days, the probe will leave your body through a bowel movement .
+- After the probe stops transmitting (after 48-96 hours), you will give the diary to your provider.
+
+## Will I need to do anything to prepare for the test?
+- You should not eat or drink (fast) for four to six hours before the procedure.
+- You may be asked to stop taking certain medicines, such as antacids, for 24 hours or for as long as two weeks before your test. Your provider will let you know which medicines to avoid and for how long.
+- Tell your provider if you have a pacemaker or an implantable heart defibrillator .
+- Tell your provider if you have had problems with your esophagus before or if you have a history of bleeding problems.
+
+## Are there any risks to the test?
+During a catheter test, you may feel some mild discomfort in your nose and throat, but it usually doesn't last long. You may also feel like gagging when the tube is inserted. Rarely, the test can cause a nosebleed.
+During a wireless test, you may have a sore throat from the endoscope. In very rare cases, the test may cause a tear in the lining of the esophagus.
+
+## What do the results mean?
+If your results show high acid levels, it may be a sign of one of the following conditions:
+- Acid reflux
+- GERD
+- Esophagitis, a condition that cause swelling and/or inflammation of the esophagus. It can cause difficulty swallowing.
+- Stricture, a narrowing of the esophagus that can make it hard to swallow and cause breathing problems
+- Barrett's esophagus, a condition in which the lining of the esophagus is damaged by stomach acid. It can raise the risk of developing cancer of the esophagus .
+Esophagitis, strictures, and Barrett's esophagus can happen if GERD is left untreated or if treatment is not effective.
+If you have questions about your results, talk to your provider.
+
+## Is there anything else I need to know about an esophageal pH test?
+If you've been diagnosed with acid reflux or GERD, you may be able to reduce or eliminate your symptoms with diet and lifestyle changes. Diet changes include limiting:
+- Fatty foods
+- Spicy foods
+- Citrus fruits and juices
+- Tomatoes and tomato products
+- Alcohol
+Lifestyle changes include:
+- Eating smaller amounts
+- Quitting smoking
+- Waiting a few hours after eating before you lie down
+- Losing weight if needed
+Over-the-counter medicines , such as antacids, may also be helpful.
+If your symptoms don't improve or are more serious, your provider may recommend treatments to reduce or block acid production. These may include over-the-counter and/or prescription medicines. Sometimes surgery is recommended for people with more severe and/or long-lasting symptoms.
+
+## References
+- American Gastroenterological Association [Internet]. Bethesda (MD): American Gastroenterological Association; c2024. Gastroesophageal Reflux Disease [GERD]; [cited 2024 May 3]; [about 9 screens]. Available from: https://gastro.org/practice-guidance/gi-patient-center/topic/gastroesophageal-reflux-disease-gerd
+- Butt I, Kasmin F. Esophageal pH Monitoring. [Updated 2023 Feb 6; cited 2024 May 3]; [about 5 screens]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2024 Jan-. Available from: https://www.ncbi.nlm.nih.gov/books/NBK553089/
+- Cleveland Clinic: Health Library: Diseases & Conditions [Internet]. Cleveland (OH): Cleveland Clinic; c2024.Esophagus: Acid Reflux & GERD; [reviewed 2023 Sept 23; cited 2024 May 3]; [about 16 screens]. Available from: https://my.clevelandclinic.org/health/diseases/17019-acid-reflux-gerd
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2024.Esophagus: 48-Hour Bravo Esophageal pH Test; [reviewed 2021 Apr 2; cited 2024 May 3]; [about 10 screens]. Available from: https://my.clevelandclinic.org/health/diagnostics/12042-esophagus-48-hour-bravo-esophageal-ph-test
+- Cleveland Clinic: Health Library: Treatments & Procedures [Internet]. Cleveland (OH): Cleveland Clinic; c2024. Upper Endoscopy; [reviewed 2021 Jul 28; cited 2024 May 3]; [about 7 screens]. Available from: https://my.clevelandclinic.org/health/treatments/4957-upper-endoscopy-procedure
+- Cleveland Clinic: Health essentials [Internet]. Cleveland (OH): Cleveland Clinic; c1995-2024. Health Essentials: What's the Difference Between Heartburn, Acid Reflux and GERD; 2019 Nov 26 [cited 2024 May 3]; [about 3 screens]. Available from: https://health.clevelandclinic.org/whats-the-difference-between-heartburn-acid-reflux-and-gerd
+- Familydoctor.org [Internet]. Leawood (KS): American Academy of Family Physicians; c2024. Reflux/Acid Reflux (GERD); [updated 2022 Apr 15; cited 2024 May 3]; [about 3 screens]. Available from: https://familydoctor.org/condition/refluxacid-reflux
+- Lawenko RM, Lee YY. Evaluation of Gastroesophageal Reflux Disease Using the Bravo Capsule pH System. J Neurogastroenterol Motil. 2016 Jan 31; [cited 2024 May 3]; 22(1):25-30. doi: 10.5056/jnm15151. PMID: 26717929; PMCID: PMC4699719.
+- Mayo Clinic [Internet]. Mayo Foundation for Medical Education and Research; c1998-2021. Acid reflux and GERD: The same thing?; [cited 2024 May 3]; [about 2 screens]. Available from: https://www.mayoclinic.org/diseases-conditions/heartburn/expert-answers/heartburn-gerd/faq-20057894
+- Merck Manual Consumer Version [Internet]. Kenilworth (NJ): Merck & Co. Inc.; c2024. Quick Facts: Acid-Related and Reflux-Related Tests; [updated 2022 May; cited 2024 May 3]; [about 3 screens]. Available from: https://www.merckmanuals.com/home/quick-facts-digestive-disorders/diagnosis-of-digestive-disorders/acid-related-and-reflux-related-tests
+- Merck Manual Consumer Version [Internet]. Kenilworth (NJ): Merck & Co. Inc.; c2024.Gastroesophageal Reflux Disease (GERD); [updated 2024 Feb; cited 2024 May 3]; [about 6 screens]. Available from: https://www.merckmanuals.com/home/digestive-disorders/esophageal-and-swallowing-disorders/gastroesophageal-reflux-disease-gerd
+- National Cancer Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; NCI Dictionary of Cancer Terms: endoscope; [cited 2024 May 3]; [about 1 screen]. Available from: https://www.cancer.gov/publications/dictionaries/cancer-terms/def/endoscope
+- National Institute of Diabetes and Digestive and Kidney Diseases [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Definition & Facts for GER & GERD; [reviewed 2020 July; cited 2024 May 4]; [about 4 screens]. Available from: https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/definition-facts
+- National Institute of Diabetes and Digestive and Kidney Diseases [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Diagnosis of GER & GERD; [reviewed 2020 July; cited 2024 May 3]; [about 2 screens]. Available from: https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/diagnosis
+- National Institute of Diabetes and Digestive and Kidney Diseases [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Treatment for GER & GERD; [reviewed 2020 July; cited 2024 May 3]; [about 3 screens]. Available from: https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/treatment
+- National Institute of Diabetes and Digestive and Kidney Diseases [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Upper GI Endoscopy; [cited 2024 May 3]; [about 4 screens]. Available from: https://www.niddk.nih.gov/health-information/diagnostic-tests/upper-gi-endoscopy
+- Verywell Health [Internet]. New York: About, Inc.; c2024. What to Expect From the pH Test for Acid Reflux; 2023 Jul 7 [cited 2024 May 3]; [about 5 screens]. Available from: https://www.verywellhealth.com/acid-reflux-ph-test-1742254
+The information on this site should not be used as a substitute for professional medical care or advice. Contact a health care provider if you have questions about your health.

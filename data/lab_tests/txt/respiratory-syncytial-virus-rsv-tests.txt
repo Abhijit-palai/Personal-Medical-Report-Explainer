@@ -1,0 +1,81 @@
+Respiratory Syncytial Virus (RSV) Tests
+Source: https://medlineplus.gov/lab-tests/respiratory-syncytial-virus-rsv-tests/
+
+## Respiratory Syncytial Virus (RSV) Tests
+
+## What is an RSV test?
+RSV stands for respiratory syncytial virus. It is a viral infection that affects the respiratory tract. Your respiratory tract includes your lungs, nose, and throat. RSV testing checks a fluid sample from your nose to see if the virus is in your body and causing symptoms of a respiratory infection.
+RSV is very contagious, which means it spreads easily from person to person. It's also very common and goes away after 1-2 weeks without the need for testing or specific treatment. Most children get RSV by the age of two.
+RSV usually causes mild symptoms that are like a cold (such as a cough, runny nose, and congestion). But the virus may lead to serious breathing problems , especially in certain groups of people, including:
+- Infants, especially those 6 months and younger
+- Older adults, especially those 65 years and older
+- People with heart or lung diseases
+- People with weakened immune systems
+Two types of tests are commonly used to diagnose RSV infections:
+- Rapid RSV antigen tests are the most common test for RSV. They check a fluid sample from your nose for certain proteins from the virus called antigens. RSV antigens trigger your immune system to attack the virus. Rapid antigen tests can provide results in an hour or less.
+- Molecular tests called RT-PCR (polymerase chain reaction) tests look for genetic material from the virus in your sample. These tests can find smaller amounts of the virus than antigen tests (which means that they are more sensitive and are better at being able to tell if the virus is in your body). So, RT-PCR tests may be used for older children and adults who tend to have less of the virus in their noses than infants and younger children. Samples are usually sent to a lab for testing. In certain cases, your health care provider may order a molecular test called a respiratory pathogens panel . This test checks for RSV and other respiratory viruses like those that cause the flu and COVID-19.
+Other names: respiratory syncytial antibody test, RSV rapid detection
+
+## What is it used for?
+An RSV test is used to see if RSV is the cause of moderate to severe cold symptoms in infants, older adults, and people with weakened immune systems. People with mild symptoms may be tested as part of public health efforts to track the spread of the virus.
+The test is usually done during the "RSV season," the time of year when RSV outbreaks are more common. In the United States, RSV season usually starts in mid-fall and ends in early spring, but the season may vary in different parts of the country.
+
+## Why do I need an RSV test?
+Healthy adults and older children usually don't need RSV testing. Most RSV infections only cause mild symptoms such as a runny nose, sneezing, and headaches. But an infant, younger child, or an adult over age 65 may need an RSV test if they have symptoms of moderate or serious infection. These include:
+- Fever
+- Wheezing
+- Serious cough
+- Breathing faster than normal or trouble breathing
+- Blue skin color
+In infants less than six months old, the only symptoms of RSV may be:
+- Acting irritable
+- Moving less than usual
+- Lacking appetite
+- Pausing while breathing
+
+## What happens during an RSV test?
+Tests to diagnose RSV are done on a sample of fluid from your nose. There are different ways to collect the sample:
+- Nasal aspirate or wash. This is the most common way to collect a sample for RSV testing. To do a nasal aspirate, a health care professional will insert a saline solution (salt water) into your nose and remove it with gentle suction.
+- Nasal swab test. This method is not preferred because it's not good at collecting enough of the virus to be able to test for it. A health care professional will use a special swab to take a sample from your nose.
+RSV test samples should be taken during the first few days after symptoms begin. That's because the amount of the virus in your nose decreases over time, which may make test results less accurate.
+At-home test kits are available to buy without a prescription. The test checks for RSV, flu , and COVID-19 Â using one sample. The kit includes a nasal swab to collect the sample to send to a lab for testing. Talk with your provider about using an at-home test.
+Blood tests aren't usually used to diagnose RSV, but they can show if a recent illness was an RSV infection. So public health officials may use blood tests to measure the size of an RSV outbreak in the community.
+
+## Will I need to do anything to prepare for the test?
+You don't need any special preparations for an RSV test.
+
+## Are there any risks to the test?
+There is very little risk to RSV testing.
+- A nasal aspirate or wash may feel uncomfortable. These effects are temporary.
+- A swab test may cause a gagging feeling or brief discomfort when your nose is swabbed.
+
+## What do the results mean?
+A negative result means that no signs of the virus were found in your sample. This may mean that another illness is causing your symptoms.
+But a negative test result does not rule out RSV. It's possible that there was not enough of the virus in the sample for the test to find it.
+A positive result means that you likely have an RSV infection.
+Infants, young children and older adults may need treatment in the hospital if they are having trouble breathing or have lost too much fluid and become dehydrated . Treatment may include oxygen and intravenous (IV) fluids. In the most serious cases, a breathing machine called a ventilator Â may be needed, but this is uncommon.
+Learn more about laboratory tests, reference ranges, and understanding results .
+
+## Is there anything else I need to know about an RSV test?
+If you have RSV symptoms, but are otherwise in good health, your provider probably won't order RSV testing. Most healthy adults and children with RSV will get better in 1-2 weeks. Your provider may recommend over-the-counter medicines Â and drinking plenty of fluids to relieve your symptoms. Talk with your child's provider before giving your child any medicines.
+RSV can infect anyone, but a few ways to prevent getting or spreading the infection include to:
+- Practice good hygiene by washing your hands thoroughly and often, keeping kitchen and bathroom countertops Â clean, and washing toys regularly.
+- Cover your mouth and nose when you sneeze and don't share drinking glasses.
+- Talk to your provider about whether your infant or young child should take medicine to protect against RSV. Nirsevimab and palivizumab are two medicines that have antibodies Â (proteins specifically made to attack bacteria or a virus) against RSV.
+- Consider an RSV vaccination (as recommended by your provider) if you are pregnant, an older adult (age 75 years and older), or age 60-74 with a weaker immune system.
+
+## References
+- Centers for Disease Control and Prevention [Internet]. Atlanta: U.S. Department of Health and Human Services; Respiratory Syncytial Virus Infection (RSV): Clinical Overview of RSV; [updated 2024 Aug 30; cited 2025 Feb 27]; [about 2 screens]. Available from: https://www.cdc.gov/rsv/hcp/clinical-overview/
+- Centers for Disease Control and Prevention [Internet]. Atlanta: U.S. Department of Health and Human Services; Respiratory Syncytial Virus Infection (RSV): Diagnostic Testing for RSV; [updated 2024 Aug 30; cited 2025 Feb 27]; [about 1 screen]. Available from: https://www.cdc.gov/rsv/hcp/clinical-overview/diagnostic-testing.html
+- Centers for Disease Control and Prevention [Internet]. Atlanta: U.S. Department of Health and Human Services; Respiratory Syncytial Virus Infection (RSV): Symptoms and Care of RSV; [updated 2024 Aug 30; cited 2025 Feb 27]; [about 1 screen]. Available from: https://www.cdc.gov/rsv/symptoms/
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2025. Blood Tests; [reviewed 2022 Dec 06; cited 2025 Feb 27]; [about 16 screens]. Available from: https://my.clevelandclinic.org/health/diagnostics/24508-blood-tests
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2025. RSV (Respiratory Syncytial Virus); [reviewed 2023 Nov 15; cited 2025 Feb 27]; [about 12 screens]. Available from: https://my.clevelandclinic.org/health/diseases/rsv-respiratory-syncytial-virus
+- HealthyChildren.org [Internet]. Elk Grove Village (IL): American Academy of Pediatrics; c2025. RSV: When It's More Than Just a Cold; [updated 2024 Oct 25; cited 2025 Feb 27]; [about 5 screens]. Available from: https://www.healthychildren.org/English/health-issues/conditions/chest-lungs/Pages/RSV-When-Its-More-Than-Just-a-Cold.aspx
+- Mayo Clinic [Internet]. Mayo Foundation for Medical Education and Research; c2025. Respiratory Syncytial Virus (RSV): Diagnosis and Treatment; [reviewed 2023 Oct 4; cited 2025 Feb 27]; [about 6 screens]. Available from: https://www.mayoclinic.org/diseases-conditions/respiratory-syncytial-virus/diagnosis-treatment/drc-20353104
+- Mayo Clinic [Internet]. Mayo Foundation for Medical Education and Research; c2025. Respiratory Syncytial Virus (RSV): Symptoms & Causes; [reviewed 2023 Oct 4; cited 2025 Feb 27]; [about 8 screens]. Available from: https://www.mayoclinic.org/diseases-conditions/respiratory-syncytial-virus/symptoms-causes/syc-20353098
+- Merck Manual Consumer Version [Internet]. Kenilworth (NJ): Merck & Co. Inc.; c2025. Respiratory Syncytial Virus (RSV) Infection and Human Metapneumovirus Infection; [modified 2025 Jan; cited 2025 Feb 27]; [about 4 screens]. Available from: https://www.merckmanuals.com/home/children-s-health-issues/respiratory-disorders-in-infants-and-children/respiratory-syncytial-virus-rsv-infection-and-human-metapneumovirus-infection
+- National Cancer Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; NCI Dictionary of Cancer Terms: respiratory tract; [cited 2025 Feb 27]; [about 1 screen]. Available from: https://www.cancer.gov/publications/dictionaries/cancer-terms?cdrid=44490
+- Nemours KidsHealth [Internet]. Jacksonville (FL): The Nemours Foundation; c1995-2025. Getting a Blood Test; [reviewed 2021 Sep; cited 2025 Feb 27]; [about 4 screens]. Available from: https://kidshealth.org/en/parents/blood-tests.html
+- Pathology Tests Explained [Internet]. Alexandria (Australia): Australasian Association for Clinical Biochemistry and Laboratory Medicine; c2025. Respiratory syncytial virus (RSV); [reviewed 2024 Nov 26; cited 2025 Feb 27]; [about 6 screens]. Available from: https://pathologytestsexplained.org.au/ptests.php?q=Respiratory+syncytial+virus+%28RSV%29+
+- Testing.com [Internet]. Seattle (WA): OneCare Media; c2025. Respiratory Syncytial Virus (RSV) Testing; [modified 2020 Oct 2; cited 2025 Feb 27]; [about 10 screens]. Available from: https://www.testing.com/tests/respiratory-syncytial-virus-rsv-testing/
+The information on this site should not be used as a substitute for professional medical care or advice. Contact a health care provider if you have questions about your health.

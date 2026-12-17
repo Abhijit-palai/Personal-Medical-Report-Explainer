@@ -1,0 +1,89 @@
+Cerebrospinal Fluid (CSF) Analysis
+Source: https://medlineplus.gov/lab-tests/cerebrospinal-fluid-csf-analysis/
+
+## Cerebrospinal Fluid (CSF) Analysis
+
+## What is a cerebrospinal fluid (CSF) analysis?
+A cerebrospinal fluid (CSF) analysis tests a sample of your CSF for diseases that affect the brain and spinal cord, which make up your central nervous system. Your central nervous system controls and coordinates everything you do, including your ability to move, breathe, see, think, and more.
+CSF is a clear, colorless, watery fluid that flows in and around your brain and spinal cord. CSF acts like a cushion that helps protect them from sudden impact or injury. It also removes waste products from the brain and helps your central nervous system work properly.
+The CSF normally has substances like water, vitamins, and nutrients in it and is free of cells, proteins, and toxins (a type of poison). Certain diseases of the brain and spinal cord and other conditions that affect the central nervous system can cause a change in the amount of CSF you have or what substances are in your CSF. A CSF analysis is a group of tests that use a sample of your CSF to help diagnose these types of diseases.
+Other names: Spinal Fluid Analysis, CSF Analysis
+
+## What is it used for?
+A CSF analysis is used to measure different substances in your CSF. It may include tests to diagnose:
+- Infectious diseases of the brain and spinal cord , including meningitis (inflammation of the brain and spinal cord) and encephalitis Â (inflammation of the brain). CSF tests for infections look at white blood cells, bacteria, and other substances in the CSF.
+- Autoimmune disorders , such as Guillain-BarrÃ© Syndrome (a rare disorder where the immune system attacks the nerves that connect the brain and spinal cord to the body) and multiple sclerosis Â (MS; a nervous system disease of the brain and spinal cord). CSF tests for these disorders look for high levels of certain proteins in the CSF.
+- Bleeding in the brain.
+- Brain tumors , including from cancers in other parts of the body that may spread to the central nervous system.
+- Alzheimer's disease , the most common form of dementia , which includes memory loss, confusion, and changes in behavior.
+
+## Why do I need a CSF analysis?
+Your health care provider may order a CSF analysis if you have:
+- Symptoms of an infection or bleeding in the brain or spinal cord
+- Symptoms of an autoimmune disorder, such as multiple sclerosis (MS)
+- Had a brain injury Â or an injury to your spinal cord
+- Have cancer that may have spread to your central nervous system
+- Symptoms that may be from another central nervous system condition, such as headaches
+Symptoms of a brain or spinal cord infection include:
+- Fever
+- Severe headache
+- Seizures
+- Stiff neck
+- Nausea and vomiting
+- Sensitivity to light
+- Double vision
+- Changes in behavior
+- Confusion
+Symptoms of MS often vary and come and go, or they may steadily get worse. They may include:
+- Blurred or double vision
+- Tingling, numbness, or pain in the arms, legs, body, or face
+- Painful muscle spasms
+- Weak muscles, often in the hands and legs
+- Dizziness , balance problems , or clumsy movement when walking
+- Bladder control problems
+- Fatigue
+- Problems thinking or learning new things
+
+## What happens during a CSF analysis?
+To get a sample of CSF, a provider will do a procedure called a spinal tap, also known as a lumbar puncture. A spinal tap is usually done in a hospital. During the procedure:
+- You will lie on your side or sit on an exam table.
+- A provider will clean your back to disinfect it and inject an anesthetic into your skin, so you won't feel pain during the procedure. Your provider may put a numbing cream on your back before this injection.
+- When the area on your back is completely numb, your provider will insert a thin, hollow needle between two vertebrae in your lower spine. Vertebrae are the small backbones that make up your spine.
+- Your provider will withdraw a small amount of CSF for testing. This will take about five minutes.
+- You'll need to stay very still while the fluid is being withdrawn.
+- Your provider may ask you to lie on your back for an hour or two after the procedure. This may prevent you from getting a headache afterward.
+
+## Will I need to do anything to prepare for the test?
+You don't need any special preparations for a CSF analysis, but you may be asked to empty your bladder (pee) and bowels (poop) before the test.
+
+## Are there any risks to the test?
+There is very little risk to having a spinal tap. You may feel a little pinch or pressure when the needle is inserted. After the test, you may feel some pain or tenderness in your back at the site where the needle was inserted.
+You may also have some bleeding at the site or get a headache. The headache may last for several hours or up to a week or more, but your provider may suggest treatment to help relieve the pain.
+
+## What do the results mean?
+A CSF analysis may include a variety of different tests on your sample. So, the measurements on your test results will depend on which tests were done. Your provider can explain what your results mean.
+In general, your CSF analysis results may show that you have an infection, an autoimmune disorder, such as multiple sclerosis (MS), or another disease or injury of the brain or spinal cord. Your provider will likely order more tests to confirm your diagnosis.
+Learn more about laboratory tests, reference ranges, and understanding results .
+
+## Is there anything else I need to know about a CSF analysis?
+Some infections, such as meningitis caused by bacteria, are life-threatening emergencies. If your provider suspects you have bacterial meningitis or another serious infection, you may need to start medicine before you have a final diagnosis.
+
+## References
+- Allina Health [Internet]. Allina Health. Cerebrospinal fluid IgG measurement, quantitative; [reviewed 2018 Jul 04; cited 2025 Feb 06]; [about 3 screens]. Available from: https://account.allinahealth.org/library/content/49/150438
+- Allina Health [Internet]. Allina Health. CSF albumin/plasma albumin ratio measurement; [reviewed 2018 Jul 04; cited 2025 Feb 06]; [about 3 screens]. Available from: https://account.allinahealth.org/library/content/49/150212
+- Johns Hopkins Medicine [Internet]. Johns Hopkins Medicine; c2025. Health Library: Lumbar Puncture; [cited 2025 Feb 06]; [about 6 screens]. Available from: https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/lumbar-puncture
+- Mayo Clinic [Internet]. Mayo Foundation for Medical Education and Research; c1998-2025. Lumbar puncture (spinal tap); [2024 May 04; cited 2025 Feb 06]; [about 8 screens]. Available from: https://www.mayoclinic.org/tests-procedures/lumbar-puncture/about/pac-20394631
+- Mayo Clinic: Mayo Medical Laboratories [Internet]. Mayo Foundation for Medical Education and Research; c1995-2025. Test ID: SFIN: Cerebrospinal Fluid (CSF) IgG Index; [cited 2025 Feb 06]; [about 2 screens]. Available from: https://www.mayocliniclabs.com/test-catalog/overview/2762#Clinical-and-Interpretive
+- Merck Manual Consumer Version [Internet]. Kenilworth (NJ): Merck & Co. Inc.; c2025. Spinal Cord; [reviewed 2024 Jan; cited 2025 Feb 06]; [about 4 screens]. Available from: https://www.merckmanuals.com/home/brain-spinal-cord-and-nerve-disorders/biology-of-the-nervous-system/spinal-cord
+- Merck Manual Consumer Version [Internet]. Kenilworth (NJ): Merck & Co. Inc.; c2025. Tests for Brain, Spinal Cord, and Nerve Disorders; [reviewed 2023 Aug; cited 2025 Feb 06]; [about 12 screens]. Available from: https://www.merckmanuals.com/home/brain-spinal-cord-and-nerve-disorders/diagnosis-of-brain-spinal-cord-and-nerve-disorders/tests-for-brain-spinal-cord-and-nerve-disorders
+- National Institute of Neurological Disorders and Stroke [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Encephalitis; [reviewed 2024 Nov 26; cited 2025 Feb 06]; [about 7 screens]. Available from: https://www.ninds.nih.gov/health-information/disorders/encephalitis
+- National Institute of Neurological Disorders and Stroke [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Guillain-BarrÃ© Syndrome; [reviewed 2025 Jan 31; cited 2025 Feb 06]; [about 4 screens]. Available from: https://www.ninds.nih.gov/health-information/disorders/guillain-barre-syndrome
+- National Institute of Neurological Disorders and Stroke [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Meningitis; [reviewed 2024 Jul 19; cited 2025 Feb 06]; [about 4 screens]. Available from: https://www.ninds.nih.gov/health-information/disorders/meningitis
+- National Institute of Neurological Disorders and Stroke [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Multiple Sclerosis; [reviewed 2025 Jan 31; cited 2025 Feb 06]; [about 6 screens]. Available from: https://www.ninds.nih.gov/health-information/disorders/multiple-sclerosis#3215_3
+- National Multiple Sclerosis Society [Internet]. National Multiple Sclerosis Society; c1995-2024. Cerebrospinal Fluid (CSF) and Multiple Sclerosis; [cited 2025 Feb 06]; [about 3 screens]. Available from: https://www.nationalmssociety.org/understanding-ms/what-is-ms/how-ms-is-diagnosed/cerebrospinal-fluid
+- Pathology Tests Explained [Internet]. Alexandria (Australia): Australasian Association for Clinical Biochemistry and Laboratory Medicine; c2025. Cerebrospinal Fluid Examination; [updated 2023 Jun 1; cited 2025 Feb 06]; [about 9 screens]. Available from: https://pathologytestsexplained.org.au/ptests-pro.php?q=Cerebrospinal+fluid+examination
+- Rammohan KW. Cerebrospinal fluid in multiple sclerosis. Ann Indian Acad Neurol [Internet]. 2009 Oct-Dec [cited 2025 Feb 06]; 12(4):246-253. Available from: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2824952
+- Seehusen DA, Reeves MM, Fomin DA. Cerebrospinal Fluid Analysis. Am Fam Physician [Internet] 2003 Sep 15 [cited 2025 Feb 06]; 68(6):1103-1109. Available from: https://www.aafp.org/afp/2003/0915/p1103.html
+- Telano LN, Baker S. Physiology, Cerebral Spinal Fluid. [Updated 2023 Jul 04; cited 2025 Feb 14]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-. Available from: https://www.ncbi.nlm.nih.gov/books/NBK519007/
+- Testing.com [Internet]. Seattle (WA): OneCare Media; c2025. Cerebrospinal Fluid (CSF) Testing; [modified 2021 Nov 9; cited 2025 Feb 06]; [about 13 screens]. Available from: https://www.testing.com/tests/cerebrospinal-fluid-csf-testing/
+The information on this site should not be used as a substitute for professional medical care or advice. Contact a health care provider if you have questions about your health.

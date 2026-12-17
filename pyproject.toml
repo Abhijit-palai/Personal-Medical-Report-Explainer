@@ -1,0 +1,15 @@
+[project]
+name = "personal-medical-report-explainer"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.9.5",
+    "langchain-google-genai>=4.6.0",
+    "langchain-text-splitters>=1.2.0",
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+]

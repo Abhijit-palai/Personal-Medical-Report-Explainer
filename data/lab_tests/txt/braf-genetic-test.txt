@@ -1,0 +1,94 @@
+BRAF Genetic Test
+Source: https://medlineplus.gov/lab-tests/braf-genetic-test/
+
+## BRAF Genetic Test
+
+## What is a BRAF genetic test?
+A BRAF genetic test uses a sample of tumor tissue, bone marrow, or blood to look for changes in a gene called BRAF . These changes are often found in certain types of cancer , especially melanoma Â (the most serious form of skin cancer). Changes in your genes are also called gene variants or mutations.
+Genes are parts of DNA in your cells that you inherit from your parents. You inherit two copies of each gene, one from each parent. Genes carry information that controls what you look like and how your body works. They also provide instructions for your cells to make proteins, which your body needs to work correctly.
+The BRAF gene provides instructions for making a protein that helps tell your cells when to grow and divide to make new cells. Certain changes in this gene may make the BRAF protein too active. These abnormal BRAF proteins trigger too much cell growth. As a result, cells that have the changed BRAF gene may grow out of control and become cancer.
+In most cases, you're not born with BRAF gene changes. Instead, they develop during your lifetime. These are called acquired gene changes . They can happen if cells make a mistake when dividing to make new cells or if your DNA is damaged from exposure to substances that cause cancer. If a BRAF gene change is acquired, it will only show up in certain types of cells. You can't pass these changes down to your children.
+In some rare cases, however, BRAF gene changes are inherited . This means that you were born with this gene change and that it's present in all your cells. Some inherited BRAF changes can cause rare genetic conditions and increase your risk of cancer. An inherited BRAF gene change can be passed from a parent to a child.
+BRAF genetic tests look for signs that you have BRAF gene changes. The type of test you have depends on the reason for testing and the type of cancer.
+Other names: BRAF gene mutation analysis, BRAF V600 mutation testing
+
+## What is it used for?
+BRAF genetic testing may be used to see if cancer cells have certain changes in the BRAF gene. Health care providers can use the results of the test to:
+- Help diagnose specific cancer types including melanoma and cancers of the colon , thyroid , lung , ovaries , and some cancers of the blood
+- Find out whether a targeted therapy may be an option for you
+- Predict how quickly your cancer may grow
+Targeted therapy uses medicines or other substances that mainly attack specific cancer cells and cause less harm to normal cells. Some targeted therapies work by blocking or slowing down BRAF or other abnormal proteins that make cancer grow. These treatments are used only for certain cancers and certain BRAF changes.
+Providers may also use genetic testing to check for inherited changes in the BRAF gene.  Your provider may consider this kind of testing if your personal or family health history suggests that you may have a high risk for cancer or one of the rare conditions associated with BRAF changes. Your risk of cancer from inherited gene changes may be high if:
+- You or a family member have had cancer at an unusually young age
+- You have several close family members who have the same type of cancer
+- You or a family member have two or more types of cancer
+
+## Why do I need a BRAF genetic test?
+You may need a BRAF genetic test if you:
+- Have a type of cancer with changes in the BRAF gene.
+- Have cancer that comes back after treatment or that stops responding to treatment. This is because cancer cells can change over time. Additional testing may help your provider see whether your cancer has developed genetic changes that could affect your treatment options.
+- Have a personal or family health history that increases your risk of cancer involving inherited changes in your BRAF gene.
+- Have a family health history of a genetic condition caused by BRAF gene changes.
+If you're considering a BRAF genetic test to look for an inherited gene change, a genetic counselor Â can help you consider the pros and cons of this test.
+
+## What happens during a BRAF genetic test?
+If you're having a BRAF genetic test because you have cancer, the test will depend on what type of cancer you have.
+For solid tumors, the test often uses a sample of cells from the tumor. The sample may be taken during surgery or with a biopsy . A biopsy is the procedure of removing and examining tissue, cells, or fluids from the body. There are several ways to do a biopsy. The type you have depends on the type of cancer you have and where the tumor is located. In general, a biopsy may be done using:
+- A hollow needle inserted through your skin. Imaging tests, such as ultrasound Â orÂ CT Â may be used to guide the needle. A fine needle aspiration biopsy uses a very thin needle to remove a sample of cells or fluid A core needle biopsy uses a larger needle to remove a sample An incisional biopsy involves minor surgery to remove a sample of tissue
+- A fine needle aspiration biopsy uses a very thin needle to remove a sample of cells or fluid
+- A core needle biopsy uses a larger needle to remove a sample
+- An incisional biopsy involves minor surgery to remove a sample of tissue
+Your provider may instead order a blood test if:
+- Surgery or biopsy isn't possible
+- You have blood cancer
+- You're having a BRAF genetic test to check for inherited gene changes
+Blood tests look for DNA that the tumor has shed in your bloodstream. This is called a âliquid biopsy.â To do a blood test , a health care professional will use a small needle to take a blood sample from a vein in your arm.
+If you have blood cancer , your provider may also perform a bone marrow test . Marrow is soft, spongy tissue found inside of bones. For this test, a provider usually takes a sample from the back of the hip bone. You will be given an injection (shot) of medicine to numb the area. You may also be given medicine to help you relax or sleep.
+A bone marrow test has two parts that are usually done one after the other:
+- For a bone marrow aspiration , the provider pushes a thin needle into the bone and removes a sample of bone marrow fluid with a syringe attached to the needle.
+- For a bone marrow biopsy , the provider inserts a hollow needle into the bone and twists the needle to take out a small piece of bone marrow tissue. You may feel some pressure or brief pain while the sample is being taken.
+
+## Will I need to do anything to prepare for the test?
+If you're having a blood test , you usually don't need any special preparations.
+If you need a biopsy or bone marrow test , how you prepare depends on the type of procedure you're having. Your provider will tell you if you need to do anything before the procedure.
+
+## Are there any risks to the test?
+The risks of a BRAF genetic test depend on how your sample is collected. Talk with your provider about your risks.
+- In general, with a biopsy , you may have soreness, pain, or bleeding where the tissue was removed.
+- A blood test has very little risk. You may have slight pain or bruising at the spot where the needle was put in, but most symptoms go away quickly.
+- After a bone marrow test , you may feel stiff or sore where the sample was taken. This usually goes away in a few days. Serious symptoms are very rare, but may include swelling, bleeding at the site, or fever .
+
+## What do the results mean?
+If you have cancer and your test results show:
+- You have a change in your BRAF gene , your provider may prescribe targeted therapy medicines. Depending on the specific change and the type of your cancer, these medicines may target the changed BRAF proteins that are making your cancer grow. You may also need other treatments.
+- You don't have a change in your BRAF gene , your provider will prescribe another type of treatment for your cancer, such as radiation therapy or chemotherapy . If you had a negative blood test, your provider may need to order more tests to confirm that your cancer does not have a BRAF gene change.
+If you don't have cancer and your results show you have a change in your BRAF gene, it does not mean you'll get cancer. But, depending on the change, you may have a higher risk of developing cancer.
+If you have an inherited change in your BRAF gene , talk with your provider or a genetic counselor to learn about the risks of passing the change to your children.
+Learn more about laboratory tests, reference ranges, and understanding results .
+
+## References
+- American Cancer Society [Internet]. Atlanta: American Cancer Society Inc.; c2026. BRAF and Lung Cancer; [updated 2026 Aug 19; cited 2026 Sep 15]; [about 8 screens]. Available from: https://www.lung.org/lung-health-diseases/lung-disease-lookup/lung-cancer/symptoms-diagnosis/biomarker-testing/braf
+- American Cancer Society [Internet]. Atlanta: American Cancer Society Inc.; c2026. Melanoma Skin Cancer; [updated 2026 Aug 12; cited 2026 Sep 15]; [about 11 screens]. Available from: https://www.cancer.org/cancer/melanoma-skin-cancer.html
+- American Cancer Society [Internet]. Atlanta: American Cancer Society Inc.; c2026. Oncogenes, Tumor Suppressor Genes, and DNA Repair Genes; [updated 2026 May 12; cited 2026 Sep 15]; [about 7 screens]. Available from: https://www.cancer.org/healthy/cancer-causes/genetics/genes-and-cancer/oncogenes-tumor-suppressor-genes.html
+- American Cancer Society [Internet]. Atlanta: American Cancer Society Inc.; c2026. Targeted Therapy Drugs for Melanoma Skin Cancer; [updated 2026 Aug 12; cited 2026 Sep 15]; [about 5 screens]. Available from: https://www.cancer.org/cancer/melanoma-skin-cancer/treating/targeted-therapy.html
+- American Cancer Society [Internet]. Atlanta: American Cancer Society Inc.; c2026. Genetic Testing for Cancer Risk; [updated 2026 May 12; cited 2026 Sep 15]; [about 13 screens]. Available from: https://www.cancer.org/cancer/risk-prevention/genetics/genetic-testing-for-cancer-risk.html
+- American Cancer Society [Internet]. Atlanta: American Cancer Society Inc.; c2026. Targeted Therapy; [updated 2025 Jun 2; cited 2026 Sep 15]; [about 9 screens]. Available from: https://www.cancer.org/cancer/treatment-types/targeted-therapy.html
+- Castellani G, Buccarelli M, Arasi MB, Rossi S, Pisanu ME, Bellenghi M, Lintas C, Tabolacci C. BRAF Mutations in Melanoma: Biological Aspects, Therapeutic Implications, and Circulating Biomarkers. Cancers (Basel). 2023 Aug 8 [cited 2026 Sep 15];15(16):4026. doi: 10.3390/cancers15164026. PMID: 37627054; PMCID: PMC10452867. Available from: https://pmc.ncbi.nlm.nih.gov/articles/PMC10452867/
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2026. Liquid Biopsy; [reviewed 2022 Aug 11; cited 2026 Sep 14]; [about 3 screens]. Available from:Â https://my.clevelandclinic.org/health/diagnostics/23992-liquid-biopsy
+- Johns Hopkins Medicine [Internet]. The Johns Hopkins University, The Johns Hopkins Hospital, and Johns Hopkins Health System; c2026. BRAF Mutation and Cancer; [cited 2026 Sep 15]; [about 5 screens]. Available from: https://www.hopkinsmedicine.org/health/conditions-and-diseases/braf-mutation-and-cancer
+- LabCorp [Internet]. Burlington (NC): Laboratory Corporation of AmericaÂ® Holdings; Testing at Every State of Cancer Care; c2026. BRAF Gene Mutation Analysis; [cited 2026 Sep 15]; [about 4 screens]. Available from: https://oncology.labcorp.com/tests/481030/braf-gene-mutation-analysis
+- Mayo Clinic: Mayo Medical Laboratories [Internet]. Mayo Foundation for Medical Education and Research; c1995â2026. Test ID: BRAFD: BRAF V600E/V600K Somatic Mutation Analysis, Tumor: Clinical & Interpretive; [cited 2026 Sep 15]; [about 2 screens]. Available from: https://www.mayocliniclabs.com/test-catalog/overview/608305#Clinical-and-Interpretive
+- MedlinePlus [Internet]. Bethesda (MD): National Library of Medicine (US); BRAF gene; [cited 2026 Sep 15]; [about 9 screens]. Available from: https://medlineplus.gov/genetics/gene/braf/
+- MedlinePlus [Internet]. Bethesda (MD): National Library of Medicine (US); What is a gene variant and how do variants occur?; [cited 2026 Sep 15]; [about 3 screens]. Available from: https://medlineplus.gov/genetics/understanding/mutationsanddisorders/genemutation/
+- National Cancer Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Genetic Testing for Inherited Cancer Risk; [updated 2024 Apr 18; cited 2026 Sep 15]; [about 12 screens]. Available from: https://www.cancer.gov/about-cancer/causes-prevention/genetics/genetic-testing-fact-sheet
+- National Cancer Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Thyroid Cancer Treatment (PDQ) â Health Professional Version; [updated 2025 May 9; cited 2026 Sep 15]; [about 71 screens]. Available from: https://www.cancer.gov/types/thyroid/hp/thyroid-treatment-pdq
+- National Cancer Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Colon Cancer Treatment (PDQ) â Health Professional Version; [updated 2025 Feb 12; cited 2026 Sep 15]; [about 83 screens]. Available from: https://www.cancer.gov/types/colorectal/hp/colon-treatment-pdq
+- National Cancer Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; NCI Dictionary of Cancer Terms: BRAF gene; [cited 2026 Sep 15]; [about 1 screen]. Available from: https://www.cancer.gov/publications/dictionaries/cancer-terms/def/braf-gene
+- National Cancer Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; NCI Dictionary of Cancer Terms: BRAF (V600) mutation; [cited 2026 Sep 15]; [about 1 screen]. Available from: https://www.cancer.gov/publications/dictionaries/cancer-terms/def/braf-v600-mutation
+- National Cancer Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; NCI Dictionary of Cancer Terms: gene; [cited 2026 Sep 15]; [about 2 screens]. Available from: https://www.cancer.gov/publications/dictionaries/cancer-terms/def/gene
+- National Cancer Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; NCI Dictionary of Cancer Terms: oncogene; [cited 2026 Sep 15]; [about 1 screen]. Available from: https://www.cancer.gov/publications/dictionaries/cancer-terms/def/oncogene
+- Quest Diagnostics [Internet]. Quest Diagnostics; c2000â2026. Test Center: Melanoma, BRAF V600 Mutation, Cobas; [cited 2026 Sep 15]; [about 3 screens]. Available from: https://testdirectory.questdiagnostics.com/test/test-detail/90956/melanoma-braf-v600-mutation-cobas?p=r&q=Melanoma,%20BRAF%20V600%20Mutation,%20Cobas%C2%AE&cc=MASTER
+- Testing.com [Internet]. Seattle (WA): OneCare Media; c2026. Genetic Tests for Targeted Cancer Therapy; [modified 2021 May 13; cited 2026 Sep 15]; [about 15 screens]. Available from: https://www.testing.com/tests/genetic-tests-targeted-cancer-therapy/
+- Qin D. Next-generation sequencing and its clinical application. Cancer Biol Med. 2019 Feb (cited 2026 Sep 15);16(1):4-10. doi: 10.20892/j.issn.2095-3941.2018.0055. PMID: 31119042; PMCID: PMC6528456. Available from: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6528456/
+- Ye P, Cai P, Xie J, Zhang J. Reliability of BRAF mutation detection using plasma sample: A systematic review and meta-analysis. Medicine (Baltimore). 2021 Dec 23;100(51):e28382. doi: 10.1097/MD.0000000000028382. Erratum in: Medicine (Baltimore). 2022 Jan 14 [cited 2026 Sep 15];101(2):e28577. doi: 10.1097/MD.0000000000028577. PMID: 34941166; PMCID: PMC8701458. Available from: https://pmc.ncbi.nlm.nih.gov/articles/PMC8701458/
+The information on this site should not be used as a substitute for professional medical care or advice. Contact a health care provider if you have questions about your health.

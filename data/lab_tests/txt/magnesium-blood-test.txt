@@ -1,0 +1,96 @@
+Magnesium Blood Test
+Source: https://medlineplus.gov/lab-tests/magnesium-blood-test/
+
+## Magnesium Blood Test
+
+## What is a magnesium blood test?
+A magnesium blood test measures the amount of magnesium in a sample of your blood. Magnesium is an electrolyte (an electrically charged mineral ). Electrolytes help control the amount of fluid and the balance of acids and bases (pH balance) in your body.
+Your body needs magnesium to:
+- Help your muscles, nerves, and heart work properly
+- Help control blood pressure and blood glucose Â (also called blood sugar)
+- Build strong bones
+- Support your immune system
+You get magnesium from eating foods such as nuts, seeds, beans, fortified breakfast cereals, green leafy vegetables, and milk. Your body then stores magnesium in your bones, organs, and other body tissue. Normally, only a small amount is found in your blood. That's because your body tightly controls the amount of magnesium in your blood using your:
+- Kidneys, which filter extra magnesium from your blood and get rid of it through urine (pee)
+- Intestines, which control how much magnesium you absorb from the foods you eat
+However, if you have unusually high or low levels of magnesium in your blood, it may be a sign of a health problem.
+Other names: Mg, Mag, Magnesium-Serum
+
+## What is it used for?
+A magnesium blood test is used to see if your magnesium levels are outside of a healthy range. A health care provider may order it if they think your levels are:
+- Too low. This is called magnesium deficiency (or hypomagnesemia). This can happen if you don't eat enough food with magnesium or if your kidneys and intestine are getting rid of too much magnesium.
+- Too high. This is called hypermagnesemia and is much less common. Most cases happen in people who have kidney failure.
+Your provider can use the results of these tests to:
+- Help diagnose a variety of disorders, including digestive disorders like Crohn's disease and Celiac disease (if your levels are too low) or Addison disease and hypothyroidism (if your levels are too high)
+- Monitor your health if you have certain conditions, such as chronic kidney disease or diabetes that's not well controlled
+A magnesium blood test may also be used to help find the cause of abnormal levels of other minerals, including calcium , potassium , and phosphorus. That's because magnesium plays a role in how your body absorbs these minerals.
+
+## Why do I need a magnesium blood test?
+You may need a magnesium blood test if you have symptoms that could be caused by abnormal magnesium levels. Symptoms of low magnesium include:
+- Loss of appetite
+- Nausea and vomiting
+- Fatigue and weakness
+- Muscle cramps
+- Numbness and/or tingling
+- Irregular heartbeat ( arrhythmia )
+- Seizures (if magnesium levels are extremely low)
+Symptoms of high magnesium may be like those of low magnesium levels. For example, if you have high magnesium levels, you may experience nausea and fatigue. However, symptoms of high magnesium levels may also include:
+- Diarrhea
+- Abdominal (belly) cramping
+- Difficulty breathing
+You may also need to have your magnesium levels checked to monitor your health if you:
+- Had cardiac arrest because of extremely high magnesium levels.
+- Take medicine that can decrease magnesium levels, such as diuretics (âwater pillsâ), certain antibiotics , and proton pump inhibitors to reduce stomach acid.
+- Take medicine that can increase magnesium levels, such as aspirin, lithium, and medicines that contain magnesium. Medicines that contain magnesium include laxatives for constipation and certain antacids for heartburn or gastroesophageal reflux disease (GERD) .
+- Are being treated with magnesium or calcium.
+- Have a condition that's linked to abnormal magnesium levels.
+Conditions linked to abnormal magnesium levels include:
+- Chronic kidney disease
+- Diabetes that's not well controlled
+- Alcohol use disorder
+- Malabsorption syndrome
+- Malnutrition
+- Chronic (long-lasting) diarrhea
+- Low levels of potassium and/or calcium
+
+## What happens during a magnesium blood test?
+A health care professional will take a blood sample from a vein in your arm, using a small needle. After the needle is inserted, a small amount of blood will be collected into a test tube or vial. You may feel a little sting when the needle goes in or out. This usually takes less than five minutes.
+
+## Will I need to do anything to prepare for the test?
+There's usually no preparation for a magnesium blood test. If you're having other blood tests at the same time, you may need to fast Â (not eat or drink) for several hours before your test.
+Your provider will let you know if you need to prepare for your test. Be sure to tell your provider about any prescription and over-the-counter medicines and/or supplements that you are taking.
+
+## Are there any risks to the test?
+There is very little risk to having a blood test. You may have slight pain or bruising at the spot where the needle was put in, but most symptoms go away quickly.
+
+## What do the results mean?
+If the results of your magnesium blood test are above or below the healthy range, your provider will use your medical history and the results of other tests to diagnose the cause. Many different conditions can affect magnesium levels, so ask your provider to explain what your test results mean.
+In general, low magnesium levels may mean that:
+- You're not getting enough magnesium in your diet. Older adults and people with alcohol use disorder or malnutrition are more likely to have this problem.
+- Your body isn't able to absorb magnesium, even if you eat the right amount. Digestive disorders and certain medicines can cause this problem.
+- Your body is getting rid of too much magnesium. Causes include kidney problems, long-term diarrhea, and diabetes, which can cause frequent urination (peeing) if blood glucose levels are too high.
+Other health conditions linked to low magnesium include underactive parathyroid glands and pregnancy, which increases the need for magnesium.
+In general, high magnesium levels may mean that:
+- You're getting too much magnesium from dietary supplements , laxatives, antacids, or certain prescription medicines. It's rare to get too much magnesium from food alone.
+- Your body has a problem getting rid of magnesium. The most common cause is kidney failure.
+Other health conditions linked to high magnesium include dehydration and overactive parathyroid glands.
+Treatment for abnormal magnesium levels will depend on your condition.
+Learn more about laboratory tests, reference ranges, and understanding results .
+
+## Is there anything else I need to know about a magnesium blood test?
+The amount of magnesium in your blood may be normal even though the amount of magnesium stored in your body is low. That's because your body will take magnesium from your bones to keep blood levels stable.
+To get more information about your magnesium levels, your provider may also order a magnesium in urine test or a magnesium red blood cell (RBC) test. A magnesium RBC test measures the amount of magnesium inside your red blood cells. This test may be better at finding low magnesium levels than a regular magnesium blood test. A magnesium in urine test measures how much magnesium your body gets rid of through your urine over a 24 hour period.
+
+## References
+- Allen MJ, Sharma S. Magnesium. [Updated 2023 Feb 20; cited 2026 Oct 15]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2026 Jan-. Available from: https://www.ncbi.nlm.nih.gov/books/NBK519036/#_NBK519036_pubdet_
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2026. Hypomagnesemia; [reviewed 2022 Jun 14; cited 2026 Oct 15]; [about 5 screens]. Available from: https://my.clevelandclinic.org/health/diseases/23264-hypomagnesemia#diagnosis-and-tests
+- Harvard T.H. Chan School of Public Health [Internet]. Boston: The President and Fellows of Harvard College; c2026. The Nutrition Source: Magnesium; [reviewed 2023 Mar; cited 2026 Oct 15]; [about 11 screens]. Available from: https://www.hsph.harvard.edu/nutritionsource/magnesium/
+- Mayo Clinic: Mayo Medical Laboratories [Internet]. Mayo Foundation for Medical Education and Research; c1995â2026. Test ID: MGS: Magnesium, Serum: Clinical & Interpretive; [cited 2026 Oct 15]; [about 2 screens]. Available from: https://www.mayocliniclabs.com/test-catalog/Overview/8448#clinical-and-interpretive
+- Merck Manual Consumer Version [Internet]. Kenilworth (NJ): Merck & Co., Inc.; c2026. Hypermagnesemia (High Level of Magnesium in the Blood); [modified 2025 Jul; cited 2026 Oct 15]; [about 2 screens]. Available from: https://www.merckmanuals.com/home/hormonal-and-metabolic-disorders/electrolyte-balance/hypermagnesemia-high-level-of-magnesium-in-the-blood
+- Merck Manual Consumer Version [Internet]. Kenilworth (NJ): Merck & Co., Inc.; c2026. Hypomagnesemia (Low Level of Magnesium in the Blood); [modified 2025 Jul; cited 2026 Oct 15]; [about 3 screens]. Available from: https://www.merckmanuals.com/home/hormonal-and-metabolic-disorders/electrolyte-balance/hypomagnesemia-low-level-of-magnesium-in-the-blood
+- Merck Manual Consumer Version [Internet]. Kenilworth (NJ): Merck & Co., Inc.; c2026. Overview of Magnesium's Role in the Body; [modified 2025 Jul; cited 2026 Oct 15]; [about 2 screens]. Available from: https://www.merckmanuals.com/home/hormonal-and-metabolic-disorders/electrolyte-balance/overview-of-magnesium-s-role-in-the-body
+- National Institutes of Health: Office of Dietary Supplements [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Magnesium: Fact Sheet for Consumers [updated 2021 Mar 22; cited 2026 Oct 15]; [about 9 screens]. Available from: https://ods.od.nih.gov/factsheets/Magnesium-Consumer/
+- National Institutes of Health: Office of Dietary Supplements [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Magnesium: Fact Sheet for Health Professionals [updated 2026 Jan 6; cited 2026 Oct 15]; [about 14 screens]. Available from: https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/
+- Testing.com [Internet]. Seattle (WA): OneCare Media; c2026. Electrolyte Panel; [modified 2026 Aug 6; cited 2026 Oct 15]; [about 15 screens]. Available from: https://www.testing.com/tests/electrolytes-and-anion-gap/
+- Testing.com [Internet]. Seattle (WA): OneCare Media; c2026. Magnesium RBC; [modified 2026 Oct 8; cited 2026 Oct 15]; [about 13 screens]. Available from: https://www.testing.com/tests/magnesium/
+The information on this site should not be used as a substitute for professional medical care or advice. Contact a health care provider if you have questions about your health.

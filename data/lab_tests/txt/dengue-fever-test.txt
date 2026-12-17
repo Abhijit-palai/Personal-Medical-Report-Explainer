@@ -1,0 +1,94 @@
+Dengue Fever Test
+Source: https://medlineplus.gov/lab-tests/dengue-fever-test/
+
+## Dengue Fever Test
+
+## What is a dengue fever test?
+Dengue fever is a viral infection spread to people through bites from infected mosquitoes . A dengue fever test checks a sample of your blood to see if you have the virus.
+The test is used if you have symptoms of dengue fever and have been in an area where mosquitoes carry the virus.
+There are two main types of this test:
+- Molecular tests look for genetic material from the dengue virus in your blood sample. A PCR test Â (polymerase chain reaction) is a type of molecular test thatâs used to check for dengue. These tests can be done during the first seven days after your symptoms begin. Tests done later than that may not have accurate results.
+- Antibody tests check your blood sample for proteins, called antibodies, that your immune system Â makes to fight viruses and other germs. Your body needs time to make specific antibodies to fight dengue. So, these tests are most accurate when they are done four days or more after your symptoms begin.
+One of the PCR tests can check for dengue along with two other viruses that mosquitoes carry. These viruses, chikungunya and zika , are common in the same places as the dengue virus, and they cause similar symptoms. Your provider can order this test from your state or local public health department.
+Other names: dengue virus antibody, dengue virus by PCR
+
+## What is it used for?
+A dengue fever test is used to find out if you have one of the four types of dengue virus. It is mostly used for people who have symptoms related to dengue fever and have recently traveled to an area where dengue infections are common.
+The dengue virus is most common in parts of the world with tropical and subtropical climates, including:
+- South and Central America
+- The Caribbean, including Puerto Rico and the U.S. Virgin Islands
+- Asia
+- The Middle East
+- The Pacific Islands
+- Africa
+Outbreaks of dengue fever are rare in the U.S., but small outbreaks have been reported in parts of Florida and Texas.
+Most people who get the dengue virus wonât become sick. If youâve traveled to an area where the virus is common, but you donât have symptoms, it is unlikely that your health care provider will test you for dengue. Your provider may, however, order the test if you donât have symptoms but are at higher risk for developing severe dengue fever. These risk factors include:
+- Being pregnant. The only known way for an infected person to pass dengue to someone else is from a pregnant woman to her fetus or from a mother to her child during childbirth.
+- Being over 65 years old.
+- Getting dengue fever for the second time. Because there are multiple types of the dengue virus, you can get dengue fever more than once. If youâve already had dengue, youâre more likely to develop severe dengue fever after the second infection.
+Severe dengue fever can cause internal bleeding and shock , which can be life-threatening.
+
+## Why do I need a dengue fever test?
+You may need to be tested for the dengue virus if you have symptoms of dengue fever and have been in an area where the virus is common. Symptoms usually show up four to ten days after being bitten by an infected mosquito.
+Symptoms of dengue fever include a sudden high fever Â (104Â°F or higher) with any of these other symptoms:
+- Nausea and vomiting
+- Rash
+- Eye pain, typically behind the eyes
+- Headache
+- Joint, bone or muscle pain
+Some people may develop a more severe case of dengue fever, sometimes called Dengue Hemorrhagic Fever. This type may begin 24 to 48 hours after the fever has gone away. Get medical help right away if you or a family member has any of these warning signs of severe dengue:
+- Abdominal (belly) pain or tenderness
+- Vomiting (at least 3 times in 24 hours)
+- Bleeding from the nose or gums
+- Vomiting blood or blood in stool (poop)
+- Feeling tired, restless, or irritable
+You may also need a dengue fever test if youâve been to an area where the virus is common, and you are at higher risk of developing severe dengue fever.
+
+## What happens during a dengue fever test?
+Your provider will ask about your symptoms and your recent travels. If an infection is suspected, you will get a blood test to check for the dengue virus.
+During a blood test, a health care professional will take a blood sample from a vein in your arm, using a small needle. After the needle is inserted, a small amount of blood will be collected into a test tube or vial. You may feel a little sting when the needle goes in or out. This usually takes less than five minutes.
+
+## Will I need to do anything to prepare for the test?
+You donât need any special preparations for a dengue fever test.
+
+## Are there any risks to the test?
+There is very little risk to having a blood test. You may have slight pain or bruising at the spot where the needle was put in, but most symptoms go away quickly.
+
+## What do the results mean?
+If you had a molecular test (a PCR test):
+- A positive test result means that the test found genetic material from the virus in your blood sample. You most likely have a dengue infection.
+- A negative test result means that the dengue virus wasnât found in your blood sample. You probably donât have dengue. However, itâs possible that there wasnât enough of the virus in your blood sample for the test to find. That might happen if the test was done more than seven days after your symptoms began. If your molecular test result is negative, your provider will usually order an antibody test to confirm that you donât have dengue.
+If you had an antibody test , your test results may be reported either as positive or negative, or as a measurement of the dengue antibodies found in your blood sample.
+- A positive test result means that antibodies for the dengue virus were found. You probably have a dengue infection, but you may need another test to confirm the results. Thatâs because the antibody test may have found antibodies that fight other similar viruses that mosquitoes carry, such as zika. Your provider may order another type of blood test to find out exactly which type of viral infection you have.
+- A negative test result means that dengue antibodies werenât found in your blood sample. Dengue may not be causing your symptoms. But a negative result could mean that you were tested before your body had time to make enough antibodies to show on the test. So, your provider may order another antibody test after a few days to check again.
+If you have dengue fever, your provider can tell you how to treat your symptoms. While there is no specific medicine that can cure or treat dengue fever, most people will recover after about a week. Always follow your providerâs instructions for how best to recover from an infection. In general, care for dengue fever includes:
+- Getting plenty of rest.
+- Drinking lots of fluids.
+- Taking acetaminophen (Tylenol) to control fever and relieve pain. Do not take aspirin, ibuprofen (Advil, Motrin), or naproxen sodium (Aleve), because they can increase the risk of bleeding.
+- Watching carefully for symptoms of severe dengue. Dengue fever, which can appear and worsen quickly. Get medical help right away if you develop the symptoms of severe dengue.
+Dengue fever can also raise the risk of pre-term delivery in pregnant women and low birth weight in babies. If you are pregnant and have dengue fever, talk to your provider about how best to lower these risks.
+Learn more about laboratory tests, reference ranges, and understanding results .
+
+## Is there anything else I need to know about a dengue fever test?
+The U.S. has approved a vaccine called Dengvaxia to treat dengue fever in children. However, it is only available in certain areas where Dengue is common and is not available to children traveling to those areas. This vaccine is available for children ages 9 to 16 who:
+- Have already had dengue fever. The vaccine helps protect against future dengue infections or from getting severe dengue disease. Before getting the vaccine, a child must have a blood test to confirm a past dengue infection. Thatâs because the vaccine can be harmful to a child who has never had dengue fever.
+- Live in areas where dengue is common. These areas include Puerto Rico, the U.S, Virgin Islands, the U.S. territories of American Samoa, the Federated States of Micronesia, the Republic of the Marshall Islands, and the Republic of Palau. The vaccine is only available in these areas. It isnât approved for children traveling to these areas to visit.
+To get this vaccine, a child will need to get three injections, each six months apart.
+If you travel to an area where dengue is common, you can reduce the risk of infection by preventing mosquito bites.
+
+## References
+- Centers for Disease Control and Prevention [Internet]. Atlanta: U.S. Department of Health and Human Services; Dengue: About a Dengue Vaccine; [updated 2025 May 15; cited 2026 Jun 5]; [about 4 screens]. Available from: https://www.cdc.gov/dengue/vaccine/index.html
+- Centers for Disease Control and Prevention [Internet]. Atlanta: U.S. Department of Health and Human Services; Preventing Dengue; [updated 2025 May 15; cited 2026 Jun 5]; [about 2 screens]. Available from: https://www.cdc.gov/dengue/prevention/
+- Centers for Disease Control and Prevention [Internet]. Atlanta: U.S. Department of Health and Human Services; Dengue: Reasons to Get Vaccinated; [cited 2025 May 28]; [about 2 screens]. Available from: https://www.cdc.gov/dengue/vaccine/reasons-to-vaccinate.html
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2026. Dengue Fever; [reviewed 2026 Jan 23; cited 2026 Jun 5]; [about 5 screens]. Available from: https://my.clevelandclinic.org/health/diseases/17753-dengue-fever
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2026. Blood Tests; [reviewed 2022 Dec 06; cited 2026 Jan 5]; [about 16 screens]. Available from: https://my.clevelandclinic.org/health/diagnostics/24508-blood-tests
+- Mayo Clinic [Internet]. Mayo Foundation for Medical Education and Research; c1998â2026. Dengue Fever; [updated 2026 May 27; cited 2026 Jun 5]; [about 13 screens]. Available from: https://www.mayoclinic.org/diseases-conditions/dengue-fever/symptoms-causes/syc-20353078
+- Mayo Clinic: Mayo Medical Laboratories [Internet]. Mayo Foundation for Medical Education and Research; c1995â2026. Test ID: DENGM: Dengue Virus Antibody, IgG and IgM, Serum: Clinical and Interpretive; [cited 2026 Jun 5]; [about 3 screens]. Available from: https://www.mayocliniclabs.com/test-catalog/overview/83865#Clinical-and-Interpretive
+- Merck Manual Consumer Version [Internet]. Kenilworth (NJ): Merck & Co. Inc.; c2026. Dengue; [reviewed 2025 Aug; cited 2026 Jun 5]; [about 4 screens]. Available from: https://www.merckmanuals.com/home/infections/arboviruses-arenaviruses-filoviruses/dengue
+- Nemours KidsHealth [Internet]. Jacksonville (FL): The Nemours Foundation; c1995-2026. Getting a Blood Test; [reviewed 2021 Sep; cited 2026 Jun 5]; [about 4 screens]. Available from: https://kidshealth.org/en/parents/blood-tests.html
+- Johns Hopkins Medicine [Internet]. The Johns Hopkins University, The Johns Hopkins Hospital, and Johns Hopkins Health System; c2026. Health: Blood Test; [cited 2026 Jun 5]; [about 3 screens]. Available from: https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/blood-test
+- Schaefer TJ, Panda PK, Wolford RW. Dengue Fever. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2026 Jan-. [Updated 2026 Mar 29; cited 2026 Jun 5]. Available from: https://www.ncbi.nlm.nih.gov/books/NBK430732/
+- Testing.com [Internet]. Seattle (WA): OneCare Media; c2026. Dengue Fever Testing; [modified 2021 Nov 9; cited 2026 Jun 5]; [about 15 screens]. Available from: https://www.testing.com/tests/dengue-fever-test/
+- Testing.com [Internet]. Seattle (WA): OneCare Media; c2026. Shock; [cited 2026 Jun 5]; [about 1 screen]. Available from: https://www.testing.com/glossary/#shock
+- World Health Organization [Internet]. Geneva (SUI): World Health Organization; c2026. Dengue and severe dengue; 2025 Aug 1 [cited 2026 Jun 5]; [about 7 screens]. Available from: http://www.who.int/en/news-room/fact-sheets/detail/dengue-and-severe-dengue
+The information on this site should not be used as a substitute for professional medical care or advice. Contact a health care provider if you have questions about your health.

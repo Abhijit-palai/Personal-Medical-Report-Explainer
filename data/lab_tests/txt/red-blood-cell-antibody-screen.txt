@@ -1,0 +1,65 @@
+Red Blood Cell Antibody Screen
+Source: https://medlineplus.gov/lab-tests/red-blood-cell-antibody-screen/
+
+## Red Blood Cell Antibody Screen
+
+## What is an RBC antibody screen?
+An RBC (red blood cell) antibody screen is a blood test that looks for RBC antibodies in your blood. These antibodies destroy red blood cells that are foreign (different from your own).
+Antibodies are proteins that your immune system Â makes to attack germs and other foreign substances in your body, including red blood cells that aren't like yours. Your immune system recognizes foreign red blood cells by chemical markers on the cells, called antigens.
+All red blood cells have antigens. Your blood Â type is based on the kind of antigens you have on your cells. The main antigens found on red blood cells are A, B, and Rh Factor (also called D antigen). If you're exposed to red blood cells with antigens that aren't like yours, the foreign antigens will trigger your immune system to make RBC antibodies to destroy the foreign red blood cells.
+You may have RBC antibodies in your blood if you have been exposed to foreign red blood cells in a blood transfusion , or if you have been pregnant Â with a fetus whose blood type was different from your own. RBC antibodies that attack foreign blood cells won't harm your health, but these antibodies could cause problems if you are exposed to foreign red blood cells again, for example:
+- If you have a blood transfusion, RBC antibodies could cause serious illness.
+- If you are pregnant with a fetus who has a blood type that's different from yours, certain RBC antibodies could harm your fetus.
+Once your body makes RBC antibodies, you will always have them.
+Other names: antibody screen, indirect antiglobulin test, indirect anti-human globulin test, IAT, indirect coombs test, erythrocyte Ab, RBC antibody identification
+
+## What is it used for?
+An RBC antibody screen is used to check your blood for RBC antibodies before you have a blood transfusion or when you're pregnant:
+- Before a blood transfusion , the test can help your health care provider select donor blood (the blood you will get) that's well matched with your blood. This prevents you from getting blood that triggers an immune reaction that could make you very sick.
+- During pregnancy , the test can show whether you have RBC antibodies that could attack the red blood cells of your fetus, causing a very serious type of fetal anemia . RBC antibodies that may cause problems in pregnancy include Rh antibodies and Kell antibodies . Rh antibodies attack an antigen on red blood cells called Rh factor. You inherit the Rh factor from your father or your mother. Most people have this antigen, but some don't. Early in your pregnancy, or even before you're pregnant, you'll have a prenatal blood test Â to find out whether you have the Rh antigen: If you have the Rh antigen, you're Rh positive. That means your immune system won't make antibodies to attack blood cells with Rh antigens because they aren't foreign. But you may still have an RBC antibody screen to look for other less common red blood cell antibodies that could affect your fetus. If you don't have the Rh antigen, you're Rh negative. If your fetus could be Rh positive, you have Rh incompatibility , which may harm them. If blood from your fetus gets into your bloodstream, the Rh antigens may trigger your immune system to make Rh antibodies. These antibodies could enter the fetal bloodstream and attack their red blood cells. If you have Rh incompatibility, you may have several RBC antibody screens during your pregnancy to find out whether you've made Rh antibodies. Rh incompatibility isn't common, but it causes most cases of anemia in babies. It's unlikely to harm your baby the first time it happens. That's because exposure to your baby's blood mostly happens during childbirth. They will likely be born before your body has had time to make antibodies. But once you have Rh antibodies, they could cause problems in future pregnancies, or if you need a blood transfusion. Kell antigens are a group of red blood cell antigens that can trigger a strong immune response if you don't have Kell antigens in your own blood. During pregnancy, if your fetus has Kell antigens and you don't, you may make Kell RBC antibodies. They can cause a very severe anemia that may be life-threatening for the fetus. Most people with Kell RBC antibodies develop them over time after having many transfusions with blood that has Kell antigens.
+- If you have the Rh antigen, you're Rh positive. That means your immune system won't make antibodies to attack blood cells with Rh antigens because they aren't foreign. But you may still have an RBC antibody screen to look for other less common red blood cell antibodies that could affect your fetus.
+- If you don't have the Rh antigen, you're Rh negative. If your fetus could be Rh positive, you have Rh incompatibility , which may harm them. If blood from your fetus gets into your bloodstream, the Rh antigens may trigger your immune system to make Rh antibodies. These antibodies could enter the fetal bloodstream and attack their red blood cells. If you have Rh incompatibility, you may have several RBC antibody screens during your pregnancy to find out whether you've made Rh antibodies.
+
+## Why do I need an RBC antibody screen?
+Your provider may order an RBC antibody screen if:
+- You need a blood transfusion. The test helps make sure you get donor blood that's safe for you.
+- You're pregnant. The test is usually done in early pregnancy, as part of routine prenatal testing . The test helps your provider know what care you will need during your pregnancy.
+
+## What happens during an RBC antibody screen?
+A health care professional will take a blood sample from a vein in your arm, using a small needle. After the needle is inserted, a small amount of blood will be collected into a test tube or vial. You may feel a little sting when the needle goes in or out. This usually takes less than five minutes.
+
+## Will I need to do anything to prepare for the test?
+You don't need any special preparations for an RBC screen.
+
+## Are there any risks to the test?
+There is very little risk to having a blood test. You may have slight pain or bruising at the spot where the needle was put in, but most symptoms go away quickly.
+
+## What do the results mean?
+If you are getting a blood transfusion:
+- A positive result means you have one or more RBC antibodies in your blood that could destroy red blood cells in certain types of donor blood. You will likely need more tests to find out exactly what type of RBC antibodies you have so your provider can select donor blood that's a good match for you.
+- A negative result means no RBC antibodies were found.
+If you are pregnant:
+- A positive test result means that you have RBC antibodies in your blood that could harm your fetus. You will likely need more tests to find out what type of RBC antibodies you have. If you have Rh antibodies , you may have more frequent tests during your pregnancy. There is no treatment to stop your body from making more Rh antibodies. If you have other RBC antibodies, but no Rh antibodies , your pregnancy will be closely watched. If you are Rh-negative, your provider may give you an injection (shot) to prevent your body from making Rh antibodies.
+- If you have Rh antibodies , you may have more frequent tests during your pregnancy. There is no treatment to stop your body from making more Rh antibodies.
+- If you have other RBC antibodies, but no Rh antibodies , your pregnancy will be closely watched. If you are Rh-negative, your provider may give you an injection (shot) to prevent your body from making Rh antibodies.
+- A negative result means that no RBC antibodies were found. If you are Rh-negative, your provider may give you an injection to prevent your body from making Rh antibodies.
+If you have questions about your results, talk with your provider.
+Learn more about laboratory tests, reference ranges, and understanding results .
+
+## Is there anything else I need to know about an RBC antibody screen?
+Once you have RBC antibodies, they never go away. But you may have too few to show up on a test. If you have had an RBC antibody screen that showed you have RBC antibodies, make sure to tell your provider, especially if you need a blood transfusion or are pregnant.
+
+## References
+- ACOG: The American Congress of Obstetricians and Gynecologists [Internet]. Washington D.C.: American Congress of Obstetricians and Gynecologists; c2025. The Rh Factor: How It Can Affect Your Pregnancy; [updated 2024 Sep; cited 2025 Jan 7]; [about 3 screens]. Available from: https://www.acog.org/womens-health/faqs/the-rh-factor-how-it-can-affect-your-pregnancy
+- American Pregnancy Association [Internet]. Irving (TX): American Pregnancy Association; c2025. Rh Factor; [cited 2025 Jan 7]; [about 9 screens]. Available from: https://americanpregnancy.org/healthy-pregnancy/pregnancy-complications/rh-factor/
+- American Society of Hematology [Internet]. Washington D.C.: American Society of Hematology; c2025. Hematology Glossary; [cited 2025 Jan 7]; [about 5 screens]. Available from: https://www.hematology.org/education/patients/blood-basics/hematology-glossary
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2025. Blood Tests; [reviewed 2022 Dec 06; cited 2025 Jan 7]; [about 16 screens]. Available from: https://my.clevelandclinic.org/health/diagnostics/24508-blood-tests
+- Dean L. Blood Groups and Red Cell Antigens [Internet]. Bethesda (MD): National Center for Biotechnology Information (US); 2005. Chapter 2, Blood group antigens are surface markers on the red blood cell membrane. [cited 2025 Jan 7]; [about 5 screens]. Available from: https://www.ncbi.nlm.nih.gov/books/NBK2264/
+- Dean L. Blood Groups and Red Cell Antigens [Internet]. Bethesda (MD): National Center for Biotechnology Information (US); 2005. Chapter 8, The Kell blood group. [cited 2025 Jan 7]; [about 3 screens]. Available from: https://www.ncbi.nlm.nih.gov/books/NBK2270/
+- Mayo Clinic [Internet]. Mayo Foundation for Medical Education and Research; c1998-2025. Tests and Procedures: Rh factor blood test; 2022 Jul 29 [cited 2025 Jan 7]; [about 5 screens]. Available from: https://www.mayoclinic.org/tests-procedures/rh-factor/about/pac-20394960
+- Nemours KidsHealth [Internet]. Jacksonville (FL): The Nemours Foundation; c1995-2025. Getting a Blood Test; [reviewed 2021 Sep; cited 2025 Jan 7]; [about 4 screens]. Available from: https://kidshealth.org/en/parents/blood-tests.html
+- Quest Diagnostics [Internet]. Quest Diagnostics; c2000-2025. Clinical Education Center: ABO Group and Rh Type [cited 2025 Jan 7]; [about 3 screens]. Available from: https://www.questdiagnostics.com/healthcare-professionals/clinical-education-center/faq/faq111
+- Testing.com [Internet]. Seattle (WA): OneCare Media; c2025. Blood Typing; [modified 2022 Sep 13; cited 2025 Jan 7]; [about 14 screens]. Available from: https://www.testing.com/tests/blood-typing/
+- Testing.com [Internet]. Seattle (WA): OneCare Media; c2025. Red Blood Cell (RBC) Antibody Screen; [modified 2021 Nov 9; cited 2025 Jan 7]; [about 9 screens]. Available from: https://www.testing.com/tests/red-blood-cell-rbc-antibody-screen/
+- Verywell Health [Internet]. New York: Dotdash Media, Inc. c2025. Blood Types: What Letters, Positive, and Negative Signs Mean. Verywell Health; 2023 Sept 15 [cited 2025 Aug 07]; [about 8 screens]. Available from: https://www.verywellhealth.com/blood-types-7967031
+The information on this site should not be used as a substitute for professional medical care or advice. Contact a health care provider if you have questions about your health.

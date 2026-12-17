@@ -1,0 +1,102 @@
+Allergy Skin Test
+Source: https://medlineplus.gov/lab-tests/allergy-skin-test/
+
+## Allergy Skin Test
+
+## What is an allergy skin test?
+An allergy is an overreaction by your immune system Â to something that doesn't bother most people. An allergy skin test helps find out what is causing your allergic reaction by exposing your skin to allergy-causing substances known as allergens.
+Your immune system is your body's defense system. It usually fights germs. But when you have an allergy, your immune system sees a harmless substance, like dust or pollen, as a threat. Your immune system responds to this "threat" and causes an allergic reaction. Symptoms of an allergic reaction can range from sneezing and a stuffy nose to a life-threatening condition known as anaphylactic shock .
+During an allergy skin test, your health care provider will expose your skin to a suspected allergen to see if you have an allergic reaction. Substances that could cause an allergic reaction can include:
+- Pollen
+- Dust mites
+- Molds
+- Pet dander
+- Food
+- Insect bites and stings
+- Medicines
+- Household chemicals
+The overreaction an allergy causes is also known as a hypersensitivity of your immune system. There are four main types of overreactions, known as Type 1 through Type IV hypersensitivities. Type 1 hypersensitivity causes some of the most common allergies. These include dust mites, pollens, foods, and animal dander. Other types of hypersensitivities cause different immune system overreactions. These range from mild skin rashes to serious autoimmune disorders .
+An allergy skin test usually checks for allergies caused by Type 1 hypersensitivity. The test looks for reactions to specific allergens that are placed on the skin.
+Other names: type 1 hypersensitivity skin test, hypersensitivity test allergy scratch test, allergy patch test, intradermal test, prick test, puncture test
+
+## What is it used for?
+An allergy skin test is used to diagnose certain allergies. The test can show which substances (allergens) are causing your allergic reaction. This can help your provider plan how to treat your allergy.
+
+## Why do I need an allergy skin test?
+Your provider may order allergy testing if you have symptoms of an allergy. These include:
+- Stuffy or runny nose
+- Sneezing
+- Itchy, watery eyes
+- Hives , a rash with raised red patches
+- Diarrhea
+- Vomiting
+- Shortness of breath
+- Coughing
+- Wheezing
+
+## What happens during an allergy skin test?
+You will most likely get tested by an allergist or a dermatologist. You may get one or more of the following allergy skin tests:
+An allergy scratch test, also known as a skin prick test , is the most common allergy skin test.
+During the test:
+- Your provider will place small drops of specific allergens on different areas on your skin, such as your forearm or back.
+- Your provider will then lightly scratch or prick your skin through each drop.
+- If you are allergic to any allergens, you will develop a hive or a small red bump, known as a wheal, at that area or areas within about 15 to 20 minutes.
+An intradermal test may be used to see if you are allergic to insect stings and the medicine penicillin. Food allergies are not tested with this method. You need to use more of the allergen to test for food allergies , and that raises the risk of severe reactions such as anaphylactic shock.
+During the test:
+- Your provider will inject a small amount of allergen just below the skin surface, using a tiny, thin needle.
+- Your provider will watch the spot for a reaction. If you are allergic to any allergens, you will develop a hive or a small red bump, known as a wheal, at the area or areas within about 60 to 90 minutes.
+This test is sometimes used if your allergy scratch test is negative, but your provider still thinks you might have an allergy.
+An allergy patch test checks to see if you have an allergic reaction to allergens that come in contact with your skin. Your provider may ask what soap, lotion, or makeup you use.
+During the test:
+- Your provider will place small patches on your skin. The patches look like adhesive bandages. They contain small amounts of specific allergens. You'll be asked to avoid getting the testing area wet.
+- You'll wear the patches for 48 to 96 hours and then return to your provider's office.
+- Your provider will remove the patches and check for rashes , a condition called contact dermatitis, or other reactions.
+
+## Will I need to do anything to prepare for the test?
+You may need to stop taking certain medicines before the test. These could include antihistamines and certain antidepressants . Your provider will tell you which medicines to avoid before your test and for how long. They may also ask about any products you use on your skin and if you are normally around animals.
+If you are having a patch test, your provider may want you to avoid heavy sun exposure Â and tanning for at least two weeks before the test.
+If your child is being tested, the provider may apply a numbing cream to their skin before the test.
+
+## Are there any risks to the test?
+There is very little risk to having allergy skin tests. The test itself is not painful. The most common side effect is red, itchy skin at the test areas.
+In very rare cases, an allergy skin test may cause anaphylactic shock. This is why skin tests must be done in a provider's office where emergency equipment is available. If you've had a patch test and feel intense itching or pain under the patches once you are home, remove the patches and call your provider.
+
+## What do the results mean?
+Test results are usually reported as positive or negative:
+- If you have red bumps or swelling at any testing areas, the test is positive . This means you are probably allergic to those substances. Usually, the larger the reaction, the more likely you are to be allergic.
+- If you do not have red bumps or swelling at any of the testing areas, the test is negative . This means that you are probably not allergic to those substances.
+If you are diagnosed with an allergy, your provider will recommend a treatment plan. The plan may include:
+- Avoiding the allergen when possible
+- Medicines
+- Lifestyle changes such as reducing dust in your home
+Your provider will consider your symptoms and medical history to understand the results of an allergy skin test. They may also want to do a physical exam.
+Learn more about laboratory tests, reference ranges, and understanding results .
+If you are at risk for anaphylactic shock, you may need to carry an emergency epinephrine treatment with you at all times. Epinephrine is a drug used to treat severe allergies. It comes in a device called an epinephrine auto-injector that contains a premeasured amount of epinephrine. If you experience symptoms of anaphylactic shock, you should inject the device into your skin and call 911.
+
+## Is there anything else I need to know about an allergy skin test?
+Your provider may recommend an allergy blood test Â instead if you:
+- Have a skin condition such as severe eczema or psoriasis Â on your arms and back where the skin is usually tested
+- Are taking medicines that might interfere with test results
+- Have had a severe allergic reaction in the past
+
+## References
+- Abbas M, Moussa M, Akel H. Type I Hypersensitivity Reaction. 2023 Jul 17. [cited 2024 March 11]; [about 3 screens]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2024 Jan-. PMID: 32809396.
+- American Academy of Allergy Asthma & Immunology [Internet]. Milwaukee (WI): American Academy of Allergy Asthma & Immunology; c2024. Allergy Defined; [cited 2024 Jan 31]; [about 2 screens]. Available from: https://www.aaaai.org/Tools-for-the-Public/Allergy,-Asthma-Immunology-Glossary/Allergy-Defined
+- American Academy of Allergy Asthma & Immunology [Internet]. Milwaukee (WI): American Academy of Allergy Asthma & Immunology; c2024. Drug Allergies; [reviewed 2018 Jan 28; cited 2024 Jan 31]; [about 9 screens]. Available from: https://acaai.org/allergies/types/drug-allergies
+- American College of Allergy Asthma & Immunology [Internet]. Arlington Heights (IL): American College of Allergy Asthma & Immunology; c2024. Anaphylaxis; [reviewed 2018 Jan 29; cited 2024 Jan 31]; [about 7 screens]. Available from: https://acaai.org/allergies/anaphylaxis
+- American College of Allergy Asthma & Immunology [Internet]. Arlington Heights (IL): American College of Allergy Asthma & Immunology; c2024. Skin Test; [reviewed 2023 Jun 28; cited 2024 Jan 31]; [about 7 screens]. Available from: https://acaai.org/allergies/treatment/allergy-testing/skin-test
+- Aspire Allergy and Sinus [Internet]. Aspire Allergy and Sinus. What to expect from an allergy test; [updated 2019 Aug 1; cited 2024 Jan 31]; Available from: https://www.aspireallergy.com/blog/what-to-expect-from-an-allergy-test
+- Asthma and Allergy Foundation of America [Internet]. Arlington (VA): Asthma and Allergy Foundation of America; c1995-2023. Allergy Diagnosis; [reviewed 2015 Oct; cited 2024 Jan 31]; [about 3 screens]. Available from: https://www.aafa.org/allergy-diagnosis
+- Asthma and Allergy Foundation of America [Internet]. Arlington (VA): Asthma and Allergy Foundation of America; c1995-2023. Allergy Overview; [reviewed 2015 Sep; cited 2024 Jan 31]; [about 3 screens]. Available from: https://www.aafa.org/allergies
+- Asthma and Allergy Foundation of America [Internet]. Arlington (VA): Asthma and Allergy Foundation of America; c1995-2023. Allergy Treatment; [reviewed 2018 Mar; cited 2024 Jan 31]; [about 4 screens]. Available from: https://www.aafa.org/allergy-treatments
+- Birch K, Pearson-Shaver AL. Allergy Testing. [Updated 2023 Jul 24; cited 2024 March 11]. (about 6 screens]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2024 Jan-. Available from: https://www.ncbi.nlm.nih.gov/books/NBK537020/
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2023. Allergy Skin Test; [reviewed 2023 April 12; cited 2024 March 11]; [about 9 screens]. Available from: https://my.clevelandclinic.org/health/diagnostics/24912-allergy-skin-test
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2023. Allergy Testing; [reviewed 2024 Feb 16; cited 2024 March 11]; [about 12 screens]. Available from: https://my.clevelandclinic.org/health/diagnostics/21495-allergy-testing
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2026. Hypersensitivity Reactions; [reviewed 2025 Sep 23; cited 2026 Nov 11]; [about 6 screens]. Available from: https://my.clevelandclinic.org/health/diseases/hypersensitivity-reactions
+- HealthyChildren.org [Internet]. Itasca (IL): American Academy of Pediatrics; c2024. Tests Used to Diagnose Allergies; [updated 2021 Mar 21; cited 2026 Mar 25]; [about 2 screens]. Available from: https://www.healthychildren.org/English/health-issues/conditions/allergies-asthma/Pages/Tests-Used-to-Diagnose-Allergies.aspx?_gl=1*pzhja9*_ga*MTA4MDg2MzIxMy4xNzc0MDA4MzEx*_ga_FD9D3XZVQQ*czE3NzQ0NDM5NzIkbzYkZzEkdDE3NzQ0NDM5ODQkajQ4JGwwJGgw
+- Marwa K, Kondamudi NP. Type IV Hypersensitivity Reaction. 2023 Aug 12. [cited 2024 March 11].; [about 2 screens]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2024 Jan-. PMID: 32965899.
+- Mayo Clinic [Internet]. Mayo Foundation for Medical Education and Research; c1998-2024. Allergy skin tests: Overview; 2022 Jan 6 [cited 2024 Jan 31]; [about 8 screens]. Available from: https://www.mayoclinic.org/tests-procedures/allergy-tests/about/pac-20392895
+- Merck Manual Consumer Version [Internet]. Kenilworth (NJ): Merck & Co., Inc.; c2024. Overview of Allergic Reactions; [updated 2022 Oct; cited 2024 Jan 31]; [about 12 screens]. Available from: https://www.merckmanuals.com/home/immune-disorders/allergic-reactions-and-other-hypersensitivity-disorders/overview-of-allergic-reactions
+- Nemours KidsHealth [Internet]. Jacksonville (FL): The Nemours Foundation; c1995-2023.What is Skin Testing for Allergies?; [reviewed 2022 Jan; cited 2024 March 11]; [about 4 screens]. Available from: https://kidshealth.org/en/parents/skin-test.html
+- Testing.com [Internet]. Seattle (WA): OneCare Media; c2024. Allergy Testing; [modified 2021 Dec 3; cited 2024 March 11]; [about 12 screens]. Available from: https://www.testing.com/tests/skin-allergy-test/
+The information on this site should not be used as a substitute for professional medical care or advice. Contact a health care provider if you have questions about your health.

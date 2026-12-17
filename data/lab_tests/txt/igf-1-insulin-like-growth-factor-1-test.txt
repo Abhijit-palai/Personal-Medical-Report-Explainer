@@ -1,0 +1,89 @@
+IGF-1 (Insulin-like Growth Factor 1) Test
+Source: https://medlineplus.gov/lab-tests/igf-1-insulin-like-growth-factor-1-test/
+
+## IGF-1 (Insulin-like Growth Factor 1) Test
+
+## What is an IGF-1 test?
+This test measures the amount of IGF-1 (insulin-like growth factor 1) in your blood. IGF-1 is a hormone , a chemical messenger in your bloodstream that controls the actions of certain cells or organs. IGF-1 manages the effects of growth hormone (GH) in your body. Together, IGF-1 and GH promote normal growth of bones and tissues.
+GH levels in the blood change throughout the day, depending on your diet and activity levels. But IGF-1 levels are more stable. So, a reliable way to track GH in your body is by measuring the level of IGF-I in the blood.
+Levels of IGF-1 and GH change throughout your life. They:
+- Are normally low when you are a child
+- Increase until they peak during puberty
+- Decrease once you are an adult
+Besides growth, GH also helps control your metabolism (the process your body uses to make energy from the food you eat). Some conditions, such as pituitary tumors , can cause your body to make too much or too little GH.
+Other names: somatomedin C test
+
+## What is it used for?
+An IGF-1 test is used to detect and monitor growth hormone disorders , including:
+- GH deficiency. In children, GH is essential for normal growth and development. A GH deficiency can cause a child to grow more slowly and be much shorter than children of the same age. In adults, GH deficiency can lead to low bone density Â and reduced muscle mass.
+- GH insensitivity, also known as Laron syndrome . This is a rare genetic disorder Â in which your body is unable to use the growth hormone it produces. It causes a slowed growth rate in children and shorter than normal height.
+- Gigantism. This rare childhood disorder causes your body to produce too much growth hormone. Children with gigantism are very tall for their age and have large hands and feet.
+- Acromegaly. This condition affects adults and causes your body to produce too much growth hormone. Adults with acromegaly have thicker than normal bones and enlarged hands, feet, and facial features.
+
+## Why do I need an IGF-1 test?
+Your health care provider may order an IGF-1 test if you or your child has symptoms of a GH disorder or to monitor treatment for a GH disorder.
+Symptoms of GH deficiency or GH insensitivity in children include:
+- Slowed growth rate compared with children of the same age
+- Shorter height, arms, and legs, and lower weight than children of the same age
+- Small penis in males
+- Thin hair
+- Poor nail growth
+Adults with GH deficiency may have symptoms such as fatigue Â and decreased bone density and muscle mass. But IGF-1 testing isn't common for adults, as other disorders are much more likely to cause these symptoms.
+Symptoms of GH excess (gigantism) in children include:
+- Excessive growth compared with children of the same age
+- Overly large head
+- Larger than normal hands and feet
+- Mild to moderate obesity
+Symptoms of GH excess (acromegaly) in adults include:
+- Deep, husky voice
+- Larger than normal facial features such as lips, nose, and tongue
+- Excessive sweating Â and body odor
+- Thickening of bones
+- Coarse, oily skin
+- Irregular menstrual cycles Â in women
+- Erectile dysfunction in men
+
+## What happens during an IGF-1 test?
+A health care professional will take a blood sample from a vein in your arm, using a small needle. After the needle is inserted, a small amount of blood will be collected into a test tube or vial. You may feel a little sting when the needle goes in or out. This usually takes less than five minutes.
+
+## Will I need to do anything to prepare for this test?
+You don't need any special preparations for an IGF-1 test.
+
+## Are there any risks to this test?
+There is very little risk to you or your child in having a blood test. There may be slight pain or bruising at the spot where the needle was put in, but most symptoms go away quickly.
+
+## What do the results mean?
+If your child's results show lower than normal levels of IGF-1 , it probably means they have a GH deficiency or insensitivity to GH. In a child, this may be caused by a genetic disorder or brain disease . Your child may benefit from treatment with GH supplementation. GH supplementation is an injected medicine that contains manufactured human growth hormone. When GH deficiency is diagnosed and treated early, some children can grow several inches in the first year of treatment. Others grow less and more slowly but still benefit from treatment.
+If your results show lower than normal IGF-1 , it may be due to a normal age-related decrease in the hormone or other conditions. Your provider may order more tests to help make a diagnosis.
+Higher than normal levels of IGF-1 may mean gigantism in children or acromegaly in adults. Gigantism and acromegaly are most often caused by a tumor in the pituitary gland, a small organ in the base of the brain that controls many functions, including growth. Treatment for the tumor may include radiation therapy , surgery, and/or medicines. But if the cause is not a tumor, you or your child may need more tests to identify the cause.
+Learn more about laboratory tests, references ranges, understanding results .
+
+## Is there anything else I need to know about an IGF-1 test?
+Your provider may order growth hormone tests Â to help diagnose a GH disorder. These include:
+- A GH stimulation test , which helps diagnose a GH deficiency or insensitivity.
+- A GH suppression test , which helps diagnose a GH excess (too much GH).
+- IGBP-3 test. IGBP-3 is a protein that is the main carrier of IGF-1. This test can help diagnose a GH deficiency, GH insensitivity, or GH excess.
+
+## References
+- Brinkman JE, Tariq MA, Leavitt L, et al. Physiology, Growth Hormone. [Updated 2023 May 1; cited 2024 May 24]; [about 4 screens]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2024 Jan-. Available from: https://www.ncbi.nlm.nih.gov/books/NBK482141/
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2024. Acromegaly; [reviewed 2022 Jun 20; cited 2024 May 24]; [about 12 screens]. Available from: https://my.clevelandclinic.org/health/diseases/17743-acromegaly
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2024. Blood Tests; [reviewed 2022 Dec 06; cited 2024 May 24]; [about 16 screens]. Available from: https://my.clevelandclinic.org/health/diagnostics/24508-blood-tests
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2025. Growth Hormone Deficiency (GHD); [reviewed 2022 Jun 21; cited 2024 May 24]; [about 16 screens]. Available from: https://my.clevelandclinic.org/health/diseases/23343-growth-hormone-deficiency-ghd
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2024. Human Growth Hormone (HGH); [reviewed 2022 Jun 21; cited 2024 May 24]; [about 11 screens]. Available from: https://my.clevelandclinic.org/health/articles/23309-human-growth-hormone-hgh
+- MAGIC Foundation [Internet]. Warrenville (IL): Magic Foundation; c1989â2026. Insulin-like Growth Factor Deficiency; [cited 2026 Aug 15]; [about 2 screens]. Available from: https://www.magicfoundation.org/disorders/insulin-like-growth-factor-deficiency
+- Mayo Clinic [Internet]. Mayo Foundation for Medical Education and Research; c1998-2024. Acromegaly: Diagnosis and treatment; [cited 2024 May 24]; [about 6 screens]. Available from: https://www.mayoclinic.org/diseases-conditions/acromegaly/diagnosis-treatment/drc-20351226
+- Mayo Clinic [Internet]. Mayo Foundation for Medical Education and Research; c1998-2024. Acromegaly: Symptoms and causes; [cited 2024 May 24]; [about 5 screens]. Available from: https://www.mayoclinic.org/diseases-conditions/acromegaly/symptoms-causes/syc-20351222
+- Mayo Clinic Laboratories [Internet]. Mayo Foundation for Medical Education and Research; c1995-2026. Test ID: IGFMS: Insulin-Like Growth Factor-1, Mass Spectgrometry, Serum; [cited 2026 Jul 15]; [about 4 screens]. Available from: https://www.mayocliniclabs.com/test-notifications/attachment.php?id=84997
+- Merck Manual Consumer Version [Internet]. Kenilworth (NJ): Merck & Co., Inc.; c2024. Growth Hormone Deficiency in Children; [reviewed 2024 Apr; cited 2024 May 24]; [about 5 screens]. Available from: https://www.merckmanuals.com/home/children-s-health-issues/hormonal-disorders-in-children/growth-hormone-deficiency-in-children
+- National Cancer Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; NCI Dictionary of Cancer Terms: IGF; [cited 2024 May 24]; [about 1 screen]. Available from: https://www.cancer.gov/publications/dictionaries/cancer-terms/def/igf
+- National Center for Advancing Translational Sciences/Genetic and Rare Diseases Information Center [Internet]. Gaithersburg (MD): U.S. Department of Health and Human Services; Acromegaly; [updated 2025 Feb 27; cited 2025 Mar 6]; [about 6 screens]. Available from: https://rarediseases.info.nih.gov/diseases/5725/acromegaly
+- National Center for Advancing Translational Sciences [Internet]. Gaithersburg (MD): U.S. Department of Health and Human Services; Pituitary gigantism; [updated 2024 Feb; cited 2024 May 24]; [about 7 screens]. Available from: https://rarediseases.info.nih.gov/diseases/6506/gigantism
+- National Center for Advancing Translational Sciences [Internet]. Gaithersburg (MD): U.S. Department of Health and Human Services; Laron syndrome; [updated 2024 Feb; cited 2024 May 24]; [about 6 screens]. Available from: https://rarediseases.info.nih.gov/diseases/6859/laron-syndrome
+- National Institute of Diabetes and Digestive and Kidney Diseases [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Acromegaly; [reviewed 2020 Jan; cited 2024 May 26]; [about 10 screens]. Available from: https://www.niddk.nih.gov/health-information/endocrine-diseases/acromegaly
+- Nemours KidsHealth [Internet]. Jacksonville (FL): The Nemours Foundation; c1995-2024. Getting a Blood Test; [reviewed 2021 Sep; cited 2024 May 24]; [about 4 screens]. Available from: https://kidshealth.org/en/parents/blood-tests.html
+- Nemours KidsHealth [Internet]. Jacksonville (FL): The Nemours Foundation; c1995-2024. Blood Test: IGF Binding Protein-3 (IGFBP-3); [reviewed 2023 May; cited 2024 May 24]; [about 2 screens]. Available from: https://kidshealth.org/en/parents/test-igfbp3.html
+- Nemours KidsHealth [Internet]. Jacksonville (FL): The Nemours Foundation; c1995-2024. Blood Test: Somatomedin C (IGF-1); [reviewed 2023 May; cited 2024 May 24]; [about 2 screens]. Available from: https://kidshealth.org/en/parents/somatomedin-test.html
+- NORD: National Organization for Rare Disorders [Internet]. Danbury (CT): NORD: National Organization for Rare Disorders; c2024. Growth Hormone Deficiency; [updated 2016 Sept 9; cited 2024 May 24]; [about 2 screens]. Available from: https://rarediseases.org/rare-diseases/growth-hormone-deficiency
+- Pathology Tests Explained [Internet]. Alexandria (Australia): Australasian Association for Clinical Biochemistry and Laboratory Medicine; c2026. IGF-1; [reviewed 2023 Jun 1; cited 2026 Sep 17]; [about 7 screens]. Available from: https://ptex.au/ptests.php?q=IGF-1
+- Testing.com [Internet]. Seattle (WA).: OneCare Media; c2024. Insulin-like Growth Factor-1 (IGF-1); [modified 2021 Nov 9; cited 2024 May 24]; [about 9 screens]. Available from: https://www.testing.com/tests/insulin-growth-factor-1-igf-1/
+The information on this site should not be used as a substitute for professional medical care or advice. Contact a health care provider if you have questions about your health.

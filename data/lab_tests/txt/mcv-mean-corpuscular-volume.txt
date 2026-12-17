@@ -1,0 +1,67 @@
+MCV (Mean Corpuscular Volume)
+Source: https://medlineplus.gov/lab-tests/mcv-mean-corpuscular-volume/
+
+## MCV (Mean Corpuscular Volume)
+
+## What is an MCV blood test?
+MCV stands for mean corpuscular volume. An MCV blood test measures the average size of your red blood cells.
+Red blood cells carry oxygen from your lungs to every cell in your body. Your cells need oxygen to grow, reproduce, and make energy. If your red blood cells are too small or too large, it could be a sign of a blood disorder such as anemia , a lack of certain vitamins, or other medical conditions.
+Other names: CBC with differential, Mean Cell Volume, Mean Corpuscular Volume
+
+## What is it used for?
+An MCV blood test is often part of a complete blood count Â (CBC), a group of tests that measures the number and type of cells in your blood. It is used to check your general health.
+An MCV test may also be used with other tests to help diagnose or monitor certain blood disorders, including anemia. There are several types of anemia, and each type has a different effect on the size, shape, and/or quality of your red blood cells. An MCV test can help diagnose which type of anemia you have.
+
+## Why do I need an MCV blood test?
+Your health care provider may order a complete blood count, which includes an MCV test, as part of your routine checkup . You may also have the test if you have a chronic (long-lasting) condition that could lead to anemia or if you have symptoms of anemia, which could include:
+- Shortness of breath
+- Weakness or fatigue
+- Headache
+- Dizziness
+- Arrhythmia (a problem with the rate or rhythm of your heartbeat)
+
+## What happens during an MCV blood test?
+During the test, a health care professional will take a blood sample from a vein in your arm, using a small needle. After the needle is inserted, a small amount of blood will be collected into a test tube or vial. You may feel a little sting when the needle goes in or out. This usually takes less than five minutes.
+
+## Will I need to do anything to prepare for the test?
+You don't need any special preparations for an MCV blood test. If your provider has ordered more tests on your blood sample, you may need to fast Â (not eat or drink) for several hours before the test. Your provider will let you know if there are any special instructions to follow.
+
+## Are there any risks to the test?
+There is very little risk to having a blood test. You may have slight pain or bruising at the spot where the needle was put in, but most symptoms go away quickly.
+
+## What do the results mean?
+An MCV test alone cannot diagnose any disease. Your provider will use the results of your MCV, other test results, and your medical history to make a diagnosis.
+If your results show that your red blood cells are smaller than normal , it may be a sign of:
+- Certain types of anemia, including iron deficiency anemia, the most common form of anemia. It happens when you don't have enough iron Â in your body.
+- Thalassemia , which is a group of blood disorders that are inherited (passed down through families). These disorders cause your body to make fewer healthy red blood cells and less hemoglobin. This can cause severe anemia.
+If your results show that your red blood cells are larger than normal , it may be a sign of:
+- Pernicious anemia, which may be caused by: A lack of vitamin B12 A disease that affects your body's ability to use vitamin B12, such as certain autoimmune diseases , celiac disease , or Crohn's disease
+- A lack of vitamin B12
+- A disease that affects your body's ability to use vitamin B12, such as certain autoimmune diseases , celiac disease , or Crohn's disease
+- Anemia caused by a lack of folic acid
+- Liver disease
+It's also possible to have anemia with a normal MCV . This may happen if anemia is caused by conditions, such as:
+- A sudden l oss of blood
+- Kidney failure
+- Aplastic anemia (uncommon)
+If your MCV levels are not in the normal range, it doesn't always mean you have a medical problem that needs treatment. Your age, diet, activity level, medicines, menstrual period , and other conditions can affect the test results. Talk with your provider to learn what your results mean.
+Learn more about laboratory tests, reference ranges, and understanding results .
+
+## Is there anything else I need to know about an MCV blood test?
+If your provider thinks you may have anemia or another blood disorder, you may have other red blood cell tests with an MCV. These tests may include a red blood cell count and measurements of hemoglobin. All together, these tests are called red blood cell indices .
+
+## References
+- American Society of Hematology [Internet]. Washington D.C.: American Society of Hematology; c2024. Anemia [cited 2024 Oct 17]; [about 3 screens]. Available from: https://www.hematology.org/education/patients/anemia
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2024. Blood Tests; [reviewed 2022 Dec 06; cited 2024 Oct 17]; [about 16 screens]. Available from: https://my.clevelandclinic.org/health/diagnostics/24508-blood-tests
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2024. MCV Blood Test; [reviewed 2023 Jan 19; cited 2024 Oct 17]; [about 6 screens]. Available from: https://my.clevelandclinic.org/health/diagnostics/24641-mcv-blood-test
+- Cleveland Clinic: Health Library: Diseases & Conditions [Internet]. Cleveland (OH): Cleveland Clinic; c2024. Pernicious Anemia; [reviewed 2022 Feb 07; cited 2024 Oct 17]; [about 13 screens]. Available from: https://my.clevelandclinic.org/health/diseases/22377-pernicious-anemia
+- Curry CV. Mean Corpuscular Volume (MCV). [updated 2019 Nov 19; cited 2024 Oct 17]. In Medscape: Drugs & Diseases: Laboratory medicine [Internet]. Atlanta (GA): WebMD LLC; c1994-2024. Available from: https://emedicine.medscape.com/article/2085770-overview#showall
+- Maner BS, Moosavi L. Mean Corpuscular Volume. [Updated 2024 Jul 27; cited 2024 Oct 17]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2024 Jan-. Available from: https://www.ncbi.nlm.nih.gov/books/NBK545275/
+- Mayo Clinic [Internet]. Mayo Foundation for Medical Education and Research; c1998-2024. Macrocytosis; [cited 2024 Oct 17]; [about 1 screen]. Available from: https://www.mayoclinic.org/macrocytosis/expert-answers/faq-20058234
+- National Heart, Lung, and Blood Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Thalassemia Diagnoses [updated 2022 Jun 1; cited 2024 Oct 17]; [about 2 screens]. Available from: https://www.nhlbi.nih.gov/health/thalassemia/diagnosis
+- National Heart, Lung, and Blood Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Iron-Deficiency Anemia; [updated 2022 Mar 24; cited 2024 Oct 17]; [about 6 screens]. Available from: https://www.nhlbi.nih.gov/health/anemia/iron-deficiency-anemia
+- Nemours KidsHealth [Internet]. Jacksonville (FL): The Nemours Foundation; c1995-2024. Getting a Blood Test; [reviewed 2021 Sep; cited 2024 Oct 17]; [about 4 screens]. Available from: https://kidshealth.org/en/parents/blood-tests.html
+- Testing.com [Internet]. Seattle (WA): OneCare Media; c2024. Anemia Testing; [modified 2021 Nov 9; cited 2024 Oct 17]; [about 11 screens]. Available from: https://www.testing.com/anemia-testing/
+- Testing.com [Internet]. Seattle (WA): OneCare Media; c2024. CBC Blood Test (Complete Blood Count); [modified 2022 Sep 28; cited 2024 Oct 17]; [about 12 screens]. Available from: https://www.testing.com/tests/complete-blood-count-cbc/
+- Testing.com [Internet]. Seattle (WA): OneCare Media; c2022. MCV Blood Test (Mean Corpusal Volume); [modified 2022 Sep 28; cited 2024 Oct 17]; [about 8 screens]. Available from: https://www.testing.com/tests/mcv-test/
+The information on this site should not be used as a substitute for professional medical care or advice. Contact a health care provider if you have questions about your health.

@@ -1,0 +1,96 @@
+Heart Disease Risk Assessment
+Source: https://medlineplus.gov/lab-tests/heart-disease-risk-assessment/
+
+## Heart Disease Risk Assessment
+
+## What is a heart disease risk assessment?
+Heart disease is the leading cause of death in the United States. A heart disease risk assessment, or cardiovascular disease (CVD) risk assessment, is a screening tool that measures your risk of heart disease or CVD. Heart disease and CVD are related, but they are not the same thing:
+- CVD is the term for all diseases that affect the heart and blood vessels .Â
+- Heart disease is a type of CVD. It is the term for a variety of conditions that affect the heart's structure and function, including coronary artery disease (the most common type), heart attack , heat failure , and heart valve diseases .
+There are various screening tools that can check your heart disease risk, but they are meant to be used before you have a heart problem. You can complete a heart risk assessment online or at your health care provider's office. The risk assessment includes questions about certain risk factors, including your age, family history, and lifestyle habits such as diet and exercise. It then calculates your risk of developing heart disease in the future. Even if you feel healthy now, the assessment can show if you need to take steps to prevent or reduce your chances of developing heart disease later.
+Other names: cardiovascular disease assessment, CVD risk factors assessment, heart disease risk calculator, ASCVD risk calculator
+
+## What is it used for?
+Most heart disease risk assessments check how likely it is that you will develop heart disease in the next 10 years. Some also evaluate your 30-year or lifetime risk.
+
+## Why do I need a heart disease risk assessment?
+Most of the assessments can be helpful if you are 40 to 75 years old and do not have heart disease. If you are younger than 40, there are a few new assessments that your provider may use if you have a family history of heart disease or certain CVD risk factors.
+
+## What happens during a heart disease risk assessment?
+There are different types of heart disease risk assessments. These screening tools each include general questions about your health and possible risk factors for heart disease. Some common heart disease risk assessments include:
+- ASCVD Risk Calculator . This tool helps predict your 10-year or lifetime risk of atherosclerotic cardiovascular disease (ASCVD). ASCVD refers to conditions caused by atherosclerosis , which develops when plaque (fatty deposits) build up inside your arteries. The buildup can block blood flow and may lead to heart attack or stroke .
+- ACC/AHA Cardiovascular Risk Calculator. This is a shorter version of the ASCVD Risk Calculator. Both make suggestions to improve your risk score.
+- Pooled Cohort Equation (PCE). This is an updated version of the ASCVD Risk Calculator, which estimates the 10-year risk of heart attack and/or stroke for people ages 30 to 79.
+- Predicting Risk of Cardiovascular Disease Events (PREVENT) Calculator. This new tool considers other health conditions to estimate the risk of heart attack, stroke, and heart failure for people ages 30 to 79. It is used to estimate your 10- and 30-year risk.
+- Reynolds Risk Score. This test was originally developed for women, but now they have a test that can be used for men. It estimates the 10-year risk of having a heart attack, stroke, or death related to heart disease for people ages 45 to 80. It is only used if you don't have diabetes .
+You can choose and complete a test online, or your health care provider may tell you which one might be best for you and/or review the questions with you. Your assessment may include questions about some or all of the following:
+- Age
+- Your sex
+- Height and weight
+- Blood pressure
+- Cholesterol levels
+- Whether you smoke or have smoked in the past
+- Whether you have diabetes
+- Activity level
+- Diet
+- Family history of heart conditions
+
+## Will I need to do anything to prepare for the test?
+You don't need any special preparations for a heart disease risk assessment.
+
+## Are there any risks to the test?
+There is no risk in taking a questionnaire.
+
+## What do the results mean?
+Heart disease risk assessment results are calculated based on data from clinical studies on heart disease. Your answers will be compared with patient data from these studies. Your results will be given as a percentage.
+- Â A lower percentage means you have less risk of developing heart disease.Â
+- A higher percentage means you have a greater risk. If your percentage is high, your provider may recommend steps to lower your risk.
+Some risk factors, such as age and family history, can't be controlled. But you can take steps to lower your risk for some factors, for example by:
+- Eating a healthy diet
+- Getting regular physical activity
+- Limiting alcohol Â use
+- Quitting smoking .
+- Managing stress Â and health conditions such as diabetes, high blood pressure, or high cholesterol
+These steps can benefit all adults.
+If you are at a high risk of heart disease, your provider may also recommend medicines.Â These medicines may be used to treat health conditions which raise your risk or to help prevent certain heart diseases: Â They may include:
+- Medicines to lower cholesterol , such as statins .
+- Blood pressure medicines , also called antihypertensives
+- Blood thinners , which may help prevent heart attacks and strokes. This may include taking a daily aspirin. But aspirin therapy has some risks and is only recommended for people with certain risk factors for heart disease. Talk to your provider about the risks and benefits before you start taking a daily aspirin.
+If you have questions about your results, talk to your provider.
+
+## Is there anything else I need to know about a heart disease risk assessment?
+Depending on the results of your assessment, your provider may order additional tests including:
+- Cholesterol levels , a test that measures cholesterol levels in your blood
+- Electrocardiogram , a test that measures electrical signals in your heart
+- Stress test , a test that measures how well your heart handles physical activity
+
+## References
+- American College of Cardiology [Internet]. Washington D.C.: American College of Cardiology Foundation; c2024. ASCVD Risk Estimator Plus; [cited 2024 Jun 19]; [about 3 screens]. Available from: https://tools.acc.org/ascvd-risk-estimator-plus/#!/calculate/estimate
+- American College of Cardiology [Internet]. Washington D.C.: American College of Cardiology Foundation; c2024. New Risk Assessment Tool May Better Predict Dynamic Risk of Heart Disease; 2016 Nov 4 [updated 2019 Aug; cited 2024 Jun 19]; [about 3 screens]. Available from: https://www.acc.org/about-acc/press-releases/2016/11/04/11/11/new-risk-assessment-tool-may-better-predict-dynamic-risk-of-heart-disease
+- American Heart Association [Internet]. Dallas (TX): American Heart Association Inc.; c2024. Leading cardiologists reveal new heart disease risk calculator; [updated 2024 Jan 1; cited 2024 Jun 19]; [about 4 screens]. Available from: https://newsroom.heart.org/news/leading-cardiologists-reveal-new-heart-disease-risk-calculator
+- American Heart Association [Internet]. Dallas (TX): American Heart Association Inc.; c2024. Risk assessment calculator accurately predicts heart attacks, strokes; 2014 Apr 1 [cited 2024 Jun 19]; [about 3 screens]. Available from: https://www.heart.org/en/news/2019/10/21/risk-assessment-calculator-accurately-predicts-heart-attacks-strokes
+- American Heart Association [Internet]. Dallas (TX): American Heart Association Inc.; c2024.2018 Prevention Guidelines Tool CV Risk Calculator; [cited 2024 Jun 20]; [about 2 screens]. Available from: https://static.heart.org/riskcalc/app/index.html#!/baseline-risk
+- American Heart Association [Internet]. Dallas (TX): American Heart Association Inc.; c2024. Types of Blood Pressure Medications; [reviewed 2024 May 24; cited 2024 Jun 19]; [about 5 screens]. Available from: https://www.heart.org/en/health-topics/high-blood-pressure/changes-you-can-make-to-manage-high-blood-pressure/types-of-blood-pressure-medications
+- American Heart Association [Internet]. Dallas (TX): American Heart Association Inc.; c2024. What is Cardiovascular Disease?; [reviewed 2024 Jan 10; cited 2024 Jun 19]; [about 3 screens]. Available from: https://www.heart.org/en/health-topics/consumer-healthcare/what-is-cardiovascular-disease
+- Badawy MAEMD, Naing L, Johar S, Ong S, Rahman HA, Tengah DSNAP, Chong CL, Tuah NAA. Evaluation of cardiovascular diseases risk calculators for CVDs prevention and management: scoping review. BMC Public Health. 2022 Sep 14; [cited 2024 Jun 20]; [about 15 screens]. 22(1):1742. doi: 10.1186/s12889-022-13944-w. PMID: 36104666; PMCID: PMC9471025.
+- Blaha MJ, Whelton SP, Al Rifai M, Dardari Z, Shaw LJ, Al-Mallah MH, Matsushita K, Rozanski A, Rumberger JA, Berman DS, Budoff MJ, Miedema MD, Nasir K, Cainzos-Achirica M. Comparing Risk Scores in the Prediction of Coronary and Cardiovascular Deaths: Coronary Artery Calcium Consortium. JACC Cardiovasc Imaging. 2021 Feb;14[cited 2024 Jun 20]; [about 15 screens].(2):411-421. doi: 10.1016/j.jcmg.2019.12.010. Epub 2020 Jan 15. PMID: 31954640; PMCID: PMC7343587.
+- Centers for Disease Control and Prevention [Internet]. Atlanta: U.S. Department of Health and Human Services; About Heart Disease; [reviewed 2024 May 15; cited 2024 Jun 19]; [about 3 screens]. Available from: https://www.cdc.gov/heart-disease/about/index.html
+- Centers for Disease Control and Prevention [Internet]. Atlanta: U.S. Department of Health and Human Services; Heart Disease Deaths; [reviewed 2023 Jun 26; cited 2024 Jun 20]; [about 4 screens]. Available from: https://www.cdc.gov/nchs/hus/topics/heart-disease-deaths.htm
+- Centers for Disease Control and Prevention [Internet]. Atlanta: U.S. Department of Health and Human Services; Heart Disease: Heart Disease Risk Factors; [reviewed 2024 May 15; cited 2024 Jun 19]; [about 2 screens]. Available from: https://www.cdc.gov/heart-disease/risk-factors/
+- Centers for Disease Control and Prevention [Internet]. Atlanta: U.S. Department of Health and Human Services; Heart Disease: Preventing Heart Disease; [reviewed 2024 May 15; cited 2024 Jun 20]; [about 2 screens]. Available from: https://www.cdc.gov/heart-disease/prevention/index.html
+- Cleveland Clinic [Internet]. Cleveland (OH): Cleveland Clinic; c2024. Cardiac Risk Calculator; [reviewed 2022 Jul 1; cited 2024 Jun 19]; [about 10 screens]. Available from: https://my.clevelandclinic.org/health/diagnostics/17085-heart-risk-factor-calculators
+- ClinCalc.com [Internet]. ClinCalc LLC; c2024; ASCVD Risk Calculator; [cited 2024 Jun 19]; [about 4 screens]. Available from: https://clincalc.com/cardiology/ascvd/pooledcohort.aspx
+- Familydoctor.org [Internet]. Leawood (KS): American Academy of Family Physicians; c2024.Heart Disease: Assessing Your Risk; [updated 2022 Sep 2; cited 2024 Jun 19]; [about 3 screens]. Available from: https://familydoctor.org/heart-disease-assessing-your-risk/
+- InformedHealth.org [Internet]. Cologne, Germany: Institute for Quality and Efficiency in Health Care (IQWiG); 2006-. In brief: What are anticoagulants? [Updated 2022 Oct 25; cited 2024 Jun 29]; [about 3 screens]. Available from: https://www.ncbi.nlm.nih.gov/books/NBK279433/
+- Larkin H. What to Know About PREVENT, the AHA's New Cardiovascular Disease Risk Calculator. JAMA. 2024 Jan 23; [cited 2024 Jun 19]; [about 1 screen]. 331(4):277-279. doi: 10.1001/jama.2023.25115. PMID: 38150239.
+- Lloyd-Jones DM, Braun LT, Ndumele CE, Smith SC Jr, Sperling LS, Virani SS, Blumenthal RS. Use of Risk Assessment Tools to Guide Decision-Making in the Primary Prevention of Atherosclerotic Cardiovascular Disease: A Special Report From the American Heart Association and American College of Cardiology. J Am Coll Cardiol. [Internet]. 2019 Jun 25 [cited 2024 Jun 19]; 73(24):3153-3167. Available from: https://pubmed.ncbi.nlm.nih.gov/30423392
+- Mahmood SR, Lobo SA, Fischer S. Cardiac Risk Assessment. [Updated 2023 Jul 24; cited 2024 Jun 19]; [about 9 screens]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2024 Jan-. Available from: https://www.ncbi.nlm.nih.gov/books/NBK537146/
+- Mayo Clinic [Internet]. Mayo Foundation for Medical Education and Research; c1998-2024. Daily aspirin therapy: Understand the benefits and risks; [cited 2024 Jun 19]; [about 4 screens]. Available from: https://www.mayoclinic.org/diseases-conditions/heart-disease/in-depth/daily-aspirin-therapy/art-20046797
+- Merck Manual Professional Version [Internet]. Kenilworth (NJ): Merck & Co., Inc.; c2024. Cardiovascular Risk Assessment (10-year, Revised Pooled Cohort Equations 2018; [cited 2024 Jun 19]; [about 1 screen]. Available from: https://www.merckmanuals.com/professional/multimedia/clinical-calculator/cardiovascular-risk-assessment-10-year-revised-pooled-cohort-equations-2018
+- National Heart, Lung, and Blood Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Calculating risks for heart disease; [updated 2022 Jul 28; cited 2024 Jun 19]; [about 5 screens]. Available from: https://www.nhlbi.nih.gov/news/2022/calculating-risks-heart-disease
+- National Heart, Lung, and Blood Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Know the Difference: Cardiovascular Disease, Heart Disease, Coronary Heart Disease; 2021 Oct [cited 2024 Jun 22]; [about 1 screen]. Available from: https://www.nhlbi.nih.gov/sites/default/files/publications/FactSheetKnowDiffDesign2020V4a.pdf
+- National Heart, Lung, and Blood Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; What is Atherosclerosis?; [updated 2022 Mar 22; cited 2024 Jun 20]; [about 2 screens]. Available from: https://www.nhlbi.nih.gov/health/atherosclerosis
+- National Institute of Neurological Disorders and Stroke [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Stroke: Assess and Treat; [reviewed 2024 Jun 17; cited 2024 Jun 19]; [about 5 screens]. Available from: https://www.ninds.nih.gov/health-information/stroke/assess-and-treat
+- Premier Health [Internet]. Dayton (OH): Premier Health; c2024. Heart Risk Assessment; [updated 2019 Jul 11; cited 2024 Jun 19]; [about 1 screen]. Available from: https://www.premierhealth.com/your-health/know-your-risk/heart-risk-assessment
+- Testing.com [Internet]. Seattle (WA).: OneCare Media; c2024. Cardiac Risk Assessment; [modified 2021 Nov 9; cited 2024 Jun 19]; [about 8 screens]. Available from: https://www.testing.com/tests/cardiac-risk-assessment/
+The information on this site should not be used as a substitute for professional medical care or advice. Contact a health care provider if you have questions about your health.

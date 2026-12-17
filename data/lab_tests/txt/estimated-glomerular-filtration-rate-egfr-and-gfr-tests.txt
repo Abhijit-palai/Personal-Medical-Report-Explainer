@@ -1,0 +1,111 @@
+Estimated Glomerular Filtration Rate (eGFR) and GFR Tests
+Source: https://medlineplus.gov/lab-tests/estimated-glomerular-filtration-rate-egfr-and-gfr-tests/
+
+## Estimated Glomerular Filtration Rate (eGFR) and GFR Tests
+
+## What are estimated glomerular filtration rate (eGFR) and GFR tests?
+Estimated glomerular filtration rate (eGFR) and GFR tests check how well your kidneys are working. Your kidneys are two organs on either side of your spine just below your rib cage. They have tiny filters called glomeruli. These filters remove waste and extra water from your blood and get rid of them through your urine (pee).
+A GFR test checks how well your kidneys are working directly by measuring the amount of certain waste substances in your blood. This is sometimes called a measured GFR (or mGFR). Health care providers do this by injecting you with certain substances and monitoring how quickly your kidneys can filter it out. However, this test is complicated and not widely available. It's usually only done in certain circumstances, such as if you have extreme obesity Â or are about to donate a kidney.
+Because mGFR tests aren't common, providers usually use an estimate (or eGFR) to see how well your kidneys are working. To measure your eGFR, providers often start by measuring your creatinine levels . Creatinine is a waste product that comes from normal wear and tear on your muscles. If your kidneys aren't working well, creatinine can build up in your blood.
+Your creatinine levels alone, however, can't determine your eGFR. This is because people make different amounts of creatinine, depending on their size, diet, and activity levels. So, to calculate your eGFR, your provider will also consider your:
+- Age
+- Weight
+- Height
+- Sex
+This information is put into a mathematical formula, called a GFR calculator, to find your eGFR.
+eGFR may also be calculated using the level of cystatin C in your blood. This is a protein that many cells in your body make. Unlike your creatinine levels, your cystatin C levels are not affected by muscle size, age, or diet. So some researchers think cystatin C provides a more accurate estimate of GFR than creatinine. In certain cases, creatinine and cystatin levels are both used to calculate eGFR in adults.
+Other names: estimated GFR, eGFR, calculated glomerular filtration rate, cGFR
+
+## What is it used for?
+An eGFR and mGFR test are used to see if your kidneys are filtering waste at a healthy rate. If they filter waste too slowly, it could be a sign that your kidneys have been damaged by kidney disease .
+eGFR tests are used to:
+- Screen for kidney disease in people without symptoms
+- Help diagnose kidney disease in people who have symptoms
+- Help find out how serious kidney disease is
+- Monitor people who are being treated for chronic kidney disease Â (CKD) or taking medicines that could harm their kidneys
+- Check kidney health before people start certain treatments that could affect their kidneys
+If an eGFR test helps to identify kidney disease early on, you and your provider can take steps to make sure it doesn't get worse.
+
+## Why do I need a GFR test?
+Often, your provider will check your eGFR during a routine checkup. They can do this by measuring your creatinine levels during a basic metabolic panel Â (a test that measures eight different substances in your blood).
+You may also need an eGFR test if you have:
+- Kidney disease without symptoms
+- A high risk for kidney disease
+- Symptoms of kidney disease
+Usually, kidney disease doesn't cause symptoms if it's in an early stage. Because of this, your provider may want to check your eGFR during a routine exam if they know you have early-stage kidney disease. That way, they can see if it gets worse before you start having symptoms.
+You may be at higher risk for kidney disease if you:
+- Have diabetes
+- Have high blood pressure
+- Have a family history of kidney disease, diabetes, or high blood pressure
+- Have heart disease
+- Are over 60 years old
+- Smoke
+- Have obesity
+If you have a condition that increases your risk of kidney disease, ask your provider how often you should get tested.
+Later stage kidney disease does cause symptoms. So, you may need an eGFR test if you have:
+- Swelling in your legs, feet, ankles, or hands or face
+- Urinating (peeing) more often or less often than usual
+- Dry skin and/or itching
+- Fatigue
+- Muscle cramps
+- Nausea and vomiting
+- Loss of appetite
+In some cases, your provider may measure your cystatin C levels instead of your creatinine levels. They may do this if you:
+- Are younger than 18 or over 65
+- Have a lot of muscle mass
+- Have obesity
+- Are pregnant
+An mGFR test that checks your blood is usually only used if:
+- Your provider needs a more exact measurement of your creatinine or cystatin C levels. They may need this if you take certain medicines such as a specific type of chemotherapy.
+- You have a health condition that makes an eGFR unreliable. These conditions include severe malnutrition , muscle wasting conditions such as atrophy, and advanced liver disease.
+- You've had a limb amputated . Muscle mass affects your creatinine levels, which are used in an eGFR calculation. So, if you've had a limb amputated, your creatinine levels may appear unhealthy even though they aren't. mGFR testing can give your provider a clearer picture.
+- You're about to donate a kidney. In this case, your provider will want to use mGFR testing because its more exact measurements can tell them if the kidney is working the way it should.
+
+## What happens during a GFR test?
+For eGFR testing , a health care professional will take a blood sample from a vein in your arm, using a small needle. After the needle is inserted, a small amount of blood will be collected into a test tube or vial. You may feel a little sting when the needle goes in or out. This usually takes less than five minutes.
+For mGFR testing , a health care professional will inject you with a substance called a filtration marker. Your kidneys then filter this filtration marker out of your blood. To see how well your kidneys do this, a health care professional will take a blood sample every 2 to 3 hours. They may also take a sample of your urine (pee).
+
+## Will I need to do anything to prepare for these tests?
+Your provider will let you know how to prepare for your eGFR test . You may need to fast Â (not eat or drink) or avoid certain foods, such as meat, for several hours before the test. This is because some foods like meat can affect your eGFR score. Certain medicines can also affect your results. So be sure to tell your provider everything you're taking. But don't stop taking any medicine unless your provider tells you to.
+If you're getting an mGFR test , you may need to fast or avoid certain foods before the test. If your provider wants to test your urine, you may be asked to drink a specific amount of water. Ask your provider if you need to do anything else to prepare for this test.
+
+## Are there any risks to the test?
+There is very little risk to having a blood test for an eGFR test. You may have slight pain or bruising at the spot where the needle was put in, but most symptoms go away quickly.
+In some cases, the substances used during an mGFR test can cause an allergic reaction . However, this isn't common.
+
+## What do the results mean?
+Your eGFR results may be reported as a number that shows how much blood your kidneys filter per minute. Your test results may also show your creatinine or cystatin C level.
+Ask your provider to explain what your eGFR says about your kidney health. An eGFR isn't a perfect test and may not always reflect kidney damage. It's also possible to have an abnormal result even if you don't have kidney damage. Because eGFR can vary from person to person based on factors like age, body size, and other health conditions, your provider can help you understand how these general ranges apply to you.
+In general:
+- An eGFR between 90 and 100 means that you probably don't have kidney disease
+- An eGFR between 60 and 90 means you may have early-stage kidney disease
+- An eGFR between 15 and 60 means that you may have kidney disease
+- An eGFR below 15 means that you may have kidney failure
+If your eGFR is lower than what's normal for you, your provider may order other tests that check your kidney health . These tests may be ordered with an eGFR or to find the cause of an abnormal eGFR result. They include:
+- A protein in urine test . Protein in urine is a sign of kidney damage.
+- A microalbumin creatinine ratio test . This test checks for very small amounts of a protein called albumin in a sample of your urine. Albumin in urine may be one of the first signs of kidney disease.
+- A BUN (blood urea nitrogen) test . BUN is a waste product your kidneys remove from blood. The test checks BUN levels in a sample of your blood.
+- An ultrasound or CT scan Â of your kidneys. This can help your provider see if there are any problems in your urinary system that are common in people with kidney disease.
+The results of an mGFR test are generally the same as those of an eGFR test.
+If you're diagnosed with kidney disease, your provider will explain what you can do to protect your kidneys from more damage and help prevent kidney failure.
+Learn more about laboratory tests, reference ranges, and understanding results .
+
+## References
+- American Kidney Fund [Internet]. Rockville (MD): American Kidney Fund, Inc.; c2026. Chronic Kidney Disease (CKD); [updated 2025 Jul 2; cited 2026 Aug 19]; [about 8 screens]. Available from: https://www.kidneyfund.org/all-about-kidneys/chronic-kidney-disease-ckd-symptoms-treatment-and-prevention
+- American Kidney Fund [Internet]. Rockville (MD): American Kidney Fund, Inc.; c2026. Blood test: eGFR (estimated glomerular filtration rate); [updated 2025 Jun 30; cited 2026 Aug 19]; [about 7 screens]. Available from: https://www.kidneyfund.org/all-about-kidneys/tests/blood-test-egfr
+- Bjornstad P, Karger AB, Maahs DM. Measured GFR in Routine Clinical Practice-The Promise of Dried Blood Spots. Adv Chronic Kidney Dis. 2018 Jan [cited 2026 Sep 3];25(1):76-83. doi: 10.1053/j.ackd.2017.09.003. PMID: 29499891; PMCID: PMC5836491. Available from: https://pmc.ncbi.nlm.nih.gov/articles/PMC5836491/#S2
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2026. Blood Tests; [reviewed 2022 Dec 06; cited 2026 Aug 19]; [about 16 screens]. Available from: https://my.clevelandclinic.org/health/diagnostics/24508-blood-tests
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2026. Estimated Glomerular Filtration Rate (eGFR); [reviewed 2025 May 28; cited 2026 Aug 19]; [about 6 screens]. Available from: https://my.clevelandclinic.org/health/diagnostics/21593-estimated-glomerular-filtration-rate-egfr
+- Ebert N, Bevc S, BÃ¶kenkamp A, Gaillard F, Hornum M, Jager KJ, Mariat C, Eriksen BO, Palsson R, Rule AD, van Londen M, White C, Schaeffner E. Assessment of kidney function: clinical indications for measured GFR. Clin Kidney J. 2021 Feb 22 [cited 2026 Sep 3];14(8):1861-1870. doi: 10.1093/ckj/sfab042. PMID: 34345408; PMCID: PMC8323140. Available from: https://pmc.ncbi.nlm.nih.gov/articles/PMC8323140/
+- Gounden V, Bhatt H, Jialal I. Renal Function Tests. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2026 Jan-. [Updated 2024 Jul 27; cited 2026 Aug 19]. Available from: https://www.ncbi.nlm.nih.gov/books/NBK507821/
+- Johns Hopkins Medicine [Internet]. The Johns Hopkins University, The Johns Hopkins Hospital, and Johns Hopkins Health System; c2026. Chronic Kidney Disease; [cited 2026 Aug 19]; [about 4 screens]. Available from: https://www.hopkinsmedicine.org/health/conditions-and-diseases/chronic-kidney-disease
+- Mayo Clinic [Internet]. Mayo Foundation for Medical Education and Research; c1998â2026. Chronic kidney disease; 2025 Dec 9 [cited 2026 Aug 19]; [about 21 screens]. Available from: https://www.mayoclinic.org/diseases-conditions/chronic-kidney-disease/diagnosis-treatment/drc-20354527
+- Mayo Clinic: Mayo Medical Laboratories [Internet]. Mayo Foundation for Medical Education and Research; c1995â2026. Test ID: HEXP: Iohexol, Plasma: Clinical & Interpretive; [cited 2026 Sep 8]; [about 2 screens]. Available from: https://www.mayocliniclabs.com/test-catalog/overview/606984#clinical-and-interpretive
+- Mayo Clinic: Mayo Medical Laboratories [Internet]. Mayo Foundation for Medical Education and Research; c1995â2026. HSRC / Iohexol Glumerular Filtration Rate: Detailed Collection Instructions; [cited 2026 Sep 8]; [about 3 screens]. Available from: https://www.mayocliniclabs.com/-/media/it-mmfiles/Special-Instructions/D/6/1/HSRC-Iohexol-Glomerular-Filtration-Rate-Collection-Instructions
+- National Institute of Diabetes and Digestive and Kidney Diseases [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Factors Affecting eGFR Accuracy; [updated 2025 May; cited 2026 Aug 19]; [about 2 screens]. Available from: https://www.niddk.nih.gov/research-funding/research-programs/kidney-clinical-research-epidemiology/laboratory/factors-affecting-egfr-accuracy
+- National Institute of Diabetes and Digestive and Kidney Diseases [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Estimated Glomerular Filtration Rate (GFR) Calculators; [reviewed 2024 May; cited 2026 Aug 19]; [about 2 screens]. Available from: https://www.niddk.nih.gov/health-information/professionals/clinical-tools-patient-management/kidney-disease/laboratory-evaluation/estimated-gfr-calculators?dkrd=%2Fhealth-information%2Fprofessionals%2Fclinical-tools-patient-management%2Fkidney-disease%2Flaboratory-evaluation%2Fglomerular-filtration-rate-calculators
+- National Kidney Foundation [Internet]. New York: National Kidney Foundation Inc., c2026. A to Z Health Guide: Chronic Kidney Disease (CKD); [updated 2023 Sep 11; cited 2026 Aug 19]; [about 12 screens]. Available from: https://www.kidney.org/kidney-topics/chronic-kidney-disease-ckd
+- National Kidney Foundation [Internet]. New York: National Kidney Foundation Inc., c2026. A to Z Health Guide: Estimated Glomerular Filtration Rate (eGFR); [updated 2026 Feb 5; cited 2026 Aug 19]; [about 10 screens]. Available from: https://www.kidney.org/kidney-topics/estimated-glomerular-filtration-rate-egfr
+- Nemours KidsHealth [Internet]. Jacksonville (FL): The Nemours Foundation; c1995-2026. Getting a Blood Test; [reviewed 2026 Mar; cited 2026 Aug 19]; [about 4 screens]. Available from: https://kidshealth.org/en/parents/blood-tests.html
+- Testing.com [Internet]. Seattle (WA): OneCare Media; c2026. Estimated Glomerular Filtration Rate (eGFR) Test; [modified 2025 Apr 4; cited 2026 Aug 19]; [about 16 screens]. Available from: https://www.testing.com/tests/estimated-glomerular-filtration-rate-egfr/
+The information on this site should not be used as a substitute for professional medical care or advice. Contact a health care provider if you have questions about your health.

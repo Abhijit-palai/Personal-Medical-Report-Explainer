@@ -1,0 +1,76 @@
+CSF Immunoglobulin G (IgG) Index
+Source: https://medlineplus.gov/lab-tests/csf-immunoglobulin-g-igg-index/
+
+## CSF Immunoglobulin G (IgG) Index
+
+## What is a CSF IgG index?
+CSF stands for cerebrospinal fluid. IgG stands for immunoglobulin G. It is a type of antibody. Antibodies are proteins that your immune system makes to fight germs . A CSF IgG index measures the levels of IgG in your cerebrospinal fluid.
+CSF is a clear, colorless fluid that flows in and around your brain and spinal cord. Your brain and spinal cord make up your central nervous system. Cerebrospinal fluid cushions your central nervous system from impact or injury. It also removes waste products from the brain and helps your central nervous system work right.
+Normally you have a tiny amount of IgG in your cerebrospinal fluid. High levels of IgG may mean you have an infection or an inflammatory or autoimmune disease that involves your central nervous system. An autoimmune disorder causes your immune system Â to attack your own healthy cells by mistake, which can lead to serious health problems.
+Other names: cerebrospinal fluid IgG level, cerebrospinal fluid IgG measurement, CSF IgG level, IgG (Immunoglobulin G) spinal fluid, IgG synthesis rate
+
+## What is it used for?
+A CSF IgG index is used to check for diseases of the central nervous system . It is often used to help diagnose multiple sclerosis Â (MS). MS is a chronic (long-lasting) autoimmune disorder that attacks the outside covering of your nerves.
+Most people with MS have higher than normal levels of IgG. But a CSF IgG test alone can't diagnose MS.
+
+## Why do I need a CSF IgG index?
+You may need a CSF IgG index if you have symptoms of a central nervous system disorder, especially multiple sclerosis (MS). The symptoms of MS often vary. They may come and go or steadily get worse. They include:
+- Blurred or double vision
+- Tingling, numbness, or pain in the arms, legs, body, or face
+- Painful muscle spasms
+- Weak muscles, often in the hands and legs
+- Dizziness
+- Problems with balance and walking
+- Bladder control problems
+- Fatigue
+- Problems with thinking or memory
+
+## What happens during a CSF IgG index?
+To get a sample of cerebrospinal fluid, a provider will do a procedure called a spinal tap, also known as a lumbar puncture. A spinal tap is usually done in a hospital. During the procedure:
+- You will lie on your side or sit on an exam table.
+- A provider will clean your back and inject an anesthetic into your skin, so you won't feel pain during the procedure. Your provider may put a numbing cream on your back before this injection.
+- When the area on your back is completely numb, your provider will insert a thin, hollow needle between two vertebrae in your lower spine. Vertebrae are the small backbones that make up your spine.
+- Your provider will withdraw a small amount of cerebrospinal fluid for testing. This will take about five minutes.
+- You'll need to stay very still while the fluid is being withdrawn.
+- Your provider may ask you to lie on your back for an hour or two after the procedure. This may prevent you from getting a headache afterward.
+
+## Will I need to do anything to prepare for the test?
+You don't need any special preparations for a CSF IgG index, but you may be asked to empty your bladder (pee) and bowels (poop) before the test.
+
+## Are there any risks to the test?
+There is very little risk to having a spinal tap. You may feel a little pinch or pressure when the needle is inserted. After the test, you may feel some pain or tenderness in your back at the site where the needle was inserted.
+You may also have some bleeding at the site or get a headache. The headache may last for several hours or up to a week or more. Your provider may suggest treatment to help relieve the pain.
+
+## What do the results mean?
+A CSF IgG index that's higher than normal may be a sign of an infection or an inflammatory or autoimmune condition that affects your central nervous system, such as:
+- Multiple sclerosis
+- Transverse myelitis (TM)
+- Syphilis that infects your nervous system (neurosyphilis)
+- Connective tissue disorders
+- Guillain-Barre syndrome
+- Encephalitis caused by herpes simplex
+You may need more tests before your provider can diagnose your condition.
+A CSF IgG index that's lower than normal may be a sign that your body is unable to make enough IgG antibodies, and you are likely to get sick with infections. Experts don't know what causes this problem. Normally, a test of IgG levels in blood Â is used to check whether you may lack IgG antibodies.
+If you have questions about your results, talk with your provider.
+Learn more about laboratory tests, reference ranges, and understanding results .
+
+## Is there anything else I need to know about a CSF IgG index?
+The CSF IgG index is often used to help diagnose multiple sclerosis (MS), but there is no specific test for MS. If your provider thinks you have MS, you will probably have other tests to help diagnose or rule out the disease.
+While there is no cure for MS, there are many treatments available that can relieve symptoms and help keep it from getting worse.
+
+## References
+- Allina Health [Internet]. Minneapolis: Allina Health; Cerebrospinal fluid IgG measurement, quantitative; [cited 2025 Apr. 14]; [about 3 screens]. Available from: https://account.allinahealth.org/library/content/49/150438
+- Hrishi AP, Sethuraman M. Cerebrospinal Fluid (CSF) Analysis and Interpretation in Neurocritical Care for Acute Neurological Conditions. Indian J Crit Care Med [Internet]. 2019 Jun [cited 2025 Apr. 14];23(Suppl 2):S115-S119. doi: 10.5005/jp-journals-10071-23187. PMID: 31485118; PMCID: PMC6707491. Available from: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6707491/
+- Johns Hopkins Medicine [Internet]. The Johns Hopkins University; c2025. Health: IgG Deficiencies; [cited 2025 Apr. 14]; [about 3 screens]. Available from: https://www.hopkinsmedicine.org/health/conditions-and-diseases/igg-deficiencies
+- Johns Hopkins Medicine [Internet]. The Johns Hopkins University; c2025. Health: Lumbar Puncture; [cited 2025 Apr. 14]; [about 3 screens]. Available from: https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/lumbar-puncture
+- LabCorp [Internet]. Burlington (NC): Laboratory Corporation of America(r) Holdings and Lexi-Comp Inc; c2025. Immunoglobulin G Index; [cited 2025 Apr. 14]; [about 4 screens]. Available from: https://www.labcorp.com/tests/002238/immunoglobulin-g-index
+- Labpedia.net [Internet]. c.2014-2025. Cerebrospinal Fluid Analysis: Part 2 - Cerebrospinal fluid (CSF) Normal/Abnormal Interpretations; [cited 2025 Apr. 14]; [about 19 screens]. Available from: https://labpedia.net/cerebrospinal-fluid-analysis-part-2-cerebrospinal-fluid-csf-normal-abnormal-interpretations/
+- Mayo Clinic: Mayo Medical Laboratories [Internet]. Mayo Foundation for Medical Education and Research; c1995-2025. Test ID: SFINC: Cerebrospinal Fluid (CSF) IgG Index, Spinal Fluid; [cited 2025 Apr. 14]; [about 2 screens]. Available from: https://www.mayocliniclabs.com/test-catalog/overview/2762#Clinical-and-Interpretive
+- Merck Manual Consumer Version [Internet]. Kenilworth (NJ): Merck & Co. Inc.; c2025. Tests for Brain, Spinal Cord, and Nerve Disorders; [modified 2024 Jul; cited 2025 Apr. 14]; [about 8 screens]. Available from: https://www.merckmanuals.com/home/brain,-spinal-cord,-and-nerve-disorders/diagnosis-of-brain,-spinal-cord,-and-nerve-disorders/tests-for-brain,-spinal-cord,-and-nerve-disorders
+- National Cancer Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; NCI Dictionary of Cancer Terms: multiple myeloma; [cited 2025 Apr. 14]; [about 2 screens]. Available from: https://www.cancer.gov/publications/dictionaries/cancer-terms/def/multiple-myeloma
+- National Institute of Neurological Disorders and Stroke [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Multiple Sclerosis [reviewed 2025 Jan. 31; cited 2025 Apr. 14 ]; [about 7 screens]. Available from: https://www.ninds.nih.gov/health-information/patient-caregiver-education/hope-through-research/multiple-sclerosis-hope-through-research#3215
+- National Multiple Sclerosis Society [Internet]. National Multiple Sclerosis Society; c2025. How MS is Diagnosed; [cited 2025 Apr. 14]; [about 3 screens]. Available from: https://www.nationalmssociety.org/understanding-ms/what-is-ms/how-ms-is-diagnosed
+- National Multiple Sclerosis Society [Internet]. National Multiple Sclerosis Society; c2025. Multiple Sclerosis Symptoms; [cited 2025 Apr. 14]; [about 4 screens]. Available from: https://www.nationalmssociety.org/understanding-ms/what-is-ms/ms-symptoms
+- Testing.com [Internet]. Seattle (WA): OneCare Media; c2025. Autoantibodies Test; [modified 2021 Nov 9; cited 2025 Apr. 14]; [about 5 screens]. Available from: https://www.testing.com/tests/autoantibodies/
+- Testing.com [Internet]. Seattle (WA): OneCare Media; c2025. Cerebrospinal Fluid (CSF) Testing; [modified 2021 Nov 9; cited 2025 Apr. 14]; [about 19 screens]. Available from: https://www.testing.com/tests/cerebrospinal-fluid-csf-testing/
+The information on this site should not be used as a substitute for professional medical care or advice. Contact a health care provider if you have questions about your health.

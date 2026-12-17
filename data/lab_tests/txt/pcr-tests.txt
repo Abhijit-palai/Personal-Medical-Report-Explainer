@@ -1,0 +1,93 @@
+PCR Tests
+Source: https://medlineplus.gov/lab-tests/pcr-tests/
+
+## PCR Tests
+
+## What are PCR tests?
+PCR (polymerase chain reaction) tests are a reliable and accurate way to diagnose certain infectious diseases , some types of cancer , and certain genetic changes. The tests check for small amounts of genetic material of a pathogen (disease-causing organism) or abnormal cells in a sample of your blood, saliva, mucus, or tissue. The genetic material could be:
+- DNA , which contains the genetic information needed for a person and most other living things to develop and grow. DNA is copied from one generation to the next.
+- RNA , which contains information copied from DNA. Many types of RNA help your cells make proteins. Some viruses use RNA instead of DNA to carry their genetic information.
+Most viruses and other pathogens contain DNA or RNA.
+Unlike many other tests, PCR tests can find signs of disease in the earliest stages of infection. They can also find pieces of a virus you had, after you are no longer infected. Other tests may miss early signs of disease because there aren't enough viruses , bacteria , or other pathogens in your sample, or your body hasn't had enough time to develop an antibody response. Antibodies are proteins your immune system makes to attack foreign substances, such as viruses and bacteria. PCR tests can detect disease when there is only a very small amount of pathogens in your body.
+As part of a PCR test, a small amount of genetic material in your sample is copied multiple times. The copying process is known as amplification. If your sample contains pathogens, amplification can make them much easier to detect.
+Other names: polymerase chain reaction, rtPCR, reverse transcription PCR, qPCR, quantitative PCR, real-time PCR
+
+## How are they used?
+PCR tests are used to:
+- Diagnose certain infectious diseases
+- Identify certain genetic changes that can cause disease
+- Find small amounts of certain cancer cells that might be missed in other types of tests
+
+## How do they work?
+To do a PCR test:
+- A health care professional will take a sample of blood , saliva, mucus, or tissue.
+- The sample will contain your own DNA and possibly the DNA of a pathogen or cancer cell.
+- The sample, an enzyme called polymerase, and certain chemicals are put in a thermal cycler. This machine makes copies of a special segment of DNA through heating and cooling cycles.
+- The copying process is repeated multiple times. After about an hour, billions of copies are made. If a virus or other pathogen is present, it will be shown on the machine.
+Certain viruses, including COVID-19 , are made up of RNA rather than DNA. For these viruses, the RNA must be changed into DNA before copying. This process is called reverse transcription PCR (rtPCR).
+
+## What happens during a PCR test?
+There are different ways to get a sample for a PCR test. Common methods include blood tests and nasal swabs.
+During a blood test , a health care professional will take a blood sample from a vein in your arm, using a small needle. After the needle is inserted, a small amount of blood will be collected into a test tube or vial. You may feel a little sting when the needle goes in or out. This usually takes less than five minutes.
+A nasal swab may be taken from the front part of your nostrils (anterior nares). It also may be taken from the back of your nostrils, in a procedure known as a nasal mid-turbinate (NMT) swab, or from the nasopharynx, the uppermost part of your nose and throat. In some cases, your provider will ask you to do an anterior nares test or an NMT swab yourself.
+During an anterior nares test , you will start by tilting your head back. Then you or your provider will:
+- Gently insert a swab inside your nostril.
+- Rotate the swab in four or five sweeping circles for 10 to 15 seconds.
+- Remove the swab and insert it into your second nostril.
+- Swab the second nostril using the same technique.
+- Remove the swab.
+If you only swab one nostril, don't rotate the swab in your nostril, or keep the swab in one area, you may not get a good sample.
+If you are doing the test yourself, your provider will let you know how to prepare and package your sample. This often involves placing your swab in a sterile tube, closing it, and sealing it in a special bag. You would then give the specimen bag to your provider or follow the instructions on how to return your specimen for testing.
+During an NMT swab , you will start by tilting your head back. Then you or your provider will:
+- Gently insert a swab onto the bottom of your nostril, pushing it until you feel it stopping.
+- Rotate the swab for 10 to 15 seconds.
+- Remove the swab and insert it into your second nostril.
+- Swab the second nostril using the same technique.
+- Remove the swab.
+If you only swab one nostril, don't rotate the swab in your nostril, or only keep the swab in one area, you may not get a good sample.
+If you are doing the test yourself, your provider will let you know how to prepare and package your sample. This often involves placing your swab in a sterile tube, closing it, and sealing it in a special bag. You would then give the specimen bag to your provider or follow the instructions on how to return your specimen for testing.
+During a nasopharyngeal (NP) swab:
+- You will tilt your head back.
+- Your provider will insert a long swab into your nostril until it reaches your nasopharynx (the upper part of your throat).
+- Your provider will rotate the swab for 10 to 15 seconds and remove it.
+If your provider gets enough of a sample from one of your nostrils, they may only need to do one. But they may need to get a sample from your other nostril as well if they had trouble getting the sample from the first side.
+
+## Do I need to do anything to prepare for this test?
+You don't need any special preparations for a PCR test.
+
+## Are there are any risks to a PCR test?
+There is very little risk to having a blood test. You may have slight pain or bruising at the spot where the needle was put in, but most symptoms go away quickly.
+A nasal swab may tickle your throat or cause you to cough. A nasopharyngeal swab may be uncomfortable and cause coughing or gagging. All these effects are temporary.
+
+## Is there anything else I need to know about PCR tests?
+PCR tests are considered the best and most effective method for identifying many infectious diseases, including COVID-19 and HPV . Because they often diagnose infections before symptoms start, PCR tests play a very important role in preventing the spread of diseases.
+Learn more about laboratory tests, reference ranges, and understanding results .
+
+## References
+- Allina Health [Internet]. Minneapolis: Allina Health; Nasopharyngeal culture; [cited 2024 May 22]; [about 2 screens]. Available from: https://account.allinahealth.org/library/content/49/150402
+- American Cancer Society [Internet]. Atlanta: American Cancer Society Inc.; c2024. Tests used on biopsy and cytology specimens to diagnose and classify cancer; [updated 2023 Aug 1; cited 2024 May 22]; [about 2 screens]. Available from: https://www.cancer.org/treatment/understanding-your-diagnosis/tests/testing-biopsy-and-cytology-specimens-for-cancer/special-tests.html
+- Bettini A, Lapa D, Garbuglia AR. Diagnostics of Ebola virus. Front Public Health. 2023 Feb 23; [cited 2024 May 22]; [about 18 screens].11:1123024. doi: 10.3389/fpubh.2023.1123024. PMID: 36908455; PMCID: PMC9995846.
+- Britannica [Internet]. Chicago: Encyclopedia Britannic, Inc.; c2024. Reverse transcriptase; [cited 2024 May 22]; [about 9 screens]. Available from: https://www.britannica.com/science/reverse-transcriptase
+- Centers for Disease Control and Prevention [Internet]. Atlanta: U.S. Department of Health and Human Services; COVID-19: Testing for COVID-19; [updated 2024 Aug 24; cited 2024 Aug 24]; [about 3 screens]. Available from: https://www.cdc.gov/covid/testing/
+- Centers for Disease Control and Prevention [Internet]. Atlanta: U.S. Department of Health and Human Services; How to Collect Your Anterior Nasal Swab Specimen for COVID-19 Testing; [reviewed 2021 Feb 4; cited 2026 Oct 14]; [about 2 screens]. Available from: https://stacks.cdc.gov/view/cdc/104217
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2024. Blood Tests; [reviewed 2022 Dec 06; cited 2024 May 22]; [about 16 screens]. Available from: https://my.clevelandclinic.org/health/diagnostics/24508-blood-tests
+- Cleveland Clinic [Internet]. Cleveland (OH): Cleveland Clinic; c2024. COVID-19 and PCR Testing; [reviewed 2021 Aug 24; cited 2024 May 22]; [about 8 screens]. Available from: https://my.clevelandclinic.org/health/diagnostics/21462-covid-19-and-pcr-testing
+- Enzo [Internet]. Farmingdale (NY): Enzo Life Sciences, Inc.; c2024. What are the differences between PCR, RT-PCR, qPCR, and RT-qPCR?; [cited 2024 May 22]; [about 5 screens]. Available from: https://www.enzolifesciences.com/science-center/technotes/2017/march/what-are-the-differences-between-pcr-rt-pcr-qpcr-and-rt-qpcr?
+- FDA: US Food and Drug Administration [Internet]. Silver Spring (MD): U.S. Department of Health and Human Services; COVID-19 Test Basics; [current as of 2023 Sep 7; cited 2024 May 22]; [about 4 screens]. Available from: https://www.fda.gov/consumers/consumer-updates/covid-19-test-basics
+- Khehra N, Padda IS, Swift CJ. Polymerase Chain Reaction (PCR) [Updated 2023 Mar 6; cited 2024 May 22]; [about 5 screens]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2024 Jan-. Available from: https://www.ncbi.nlm.nih.gov/books/NBK589663/
+- Mayo Clinic [Internet]. Mayo Foundation for Medical Education and Research; c1998-2024. COVID-19 diagnostic testing: Overview; [cited 2024 May 22]; [about 8 screens]. Available from: https://www.mayoclinic.org/tests-procedures/covid-19-diagnostic-test/about/pac-20488900
+- Merck Manual Consumer Version [Internet]. Kenilworth (NJ): Merck & Co. Inc.; c2024. Genetic Diagnostic Technologies; [updated 2023 Jun; cited 2024 May 22]; [about 2 screens]. Available from: https://www.merckmanuals.com/home/fundamentals/genetics/genetic-diagnostic-technologies
+- National Cancer Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; NCI Dictionary of Cancer Terms: DNA; [cited 2024 May 22]; [about 1 screen]. Available from: https://www.cancer.gov/publications/dictionaries/cancer-terms/def/dna
+- National Cancer Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; NCI Dictionary of Cancer Terms: molecular testing; [cited 2024 May 22]; [about 1 screen]. Available from: https://www.cancer.gov/publications/dictionaries/cancer-terms/def/molecular-testing
+- National Cancer Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; NCI Dictionary of Cancer Terms: RNA; [cited 2024 May 22]; [about 1 screen]. Available from: https://www.cancer.gov/publications/dictionaries/cancer-terms/def/rna
+- Nemours KidsHealth [Internet]. Jacksonville (FL): The Nemours Foundation; c1995-2024. Getting a Blood Test; [reviewed 2021 Sep; cited 2024 May 22]; [about 4 screens]. Available from: https://kidshealth.org/en/parents/blood-tests.html
+- New England BioLabs [Internet]. Frankfurt (GER): New England BioLabs, c2021. qPCR (Real-Time PCR) and RT-qPCR; [cited 2024 May 22]; [about 3 screens]. Available from: https://www.neb-online.de/en/pcr-and-dna-amplification/qpcr-real-time-pcr-and-rt-qpcr
+- NIH National Human Genome Research Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Polymerase Chain Reaction (PCR) Fact Sheet; 2020 Aug 17 [cited 2024 May 22]; [about 2 screens]. Available from: https://www.genome.gov/about-genomics/fact-sheets/Polymerase-Chain-Reaction-Fact-Sheet
+- NIH National Human Genome Research Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Understanding COVID-19 PCR Testing; 2022 Jan 18 [cited 2024 May 22]; [about 4 screens]. Available from: https://www.genome.gov/about-genomics/fact-sheets/Understanding-COVID-19-PCR-Testing
+- Tan X, Sun L, Chen J, Chen ZJ. Detection of Microbial Infections Through Innate Immune Sensing of Nucleic Acids. Annu Rev Microbiol [Internet]. 2018 Sep 8 [cited 2024 May 22]; 72:447-478. Available from: https://pubmed.ncbi.nlm.nih.gov/30200854
+- The Free Dictionary [Internet]. Farlex, Inc. c2003-2024. Medical Dictionary: pathogen; [cited 2024 May 22]; [about 1 screen]. Available from: https://medical-dictionary.thefreedictionary.com/pathogen
+- The International Atomic Energy Agency. How Do COVID-19 Tests Work: RT-PCR Explained [Internet]. YouTube. 2021 Feb 12 [cited 2024 May 22]; Available from: https://www.youtube.com/watch?v=xiTQ6-MOgdk
+- Thermo Fisher Scientific [Internet]. Waltham (MA): Thermo Fisher Scientific, Inc.; c2024. The Basics: RT-PCR; [cited 2024 May 22]; [about 4 screens]. Available from: https://www.thermofisher.com/us/en/home/references/ambion-tech-support/rtpcr-analysis/general-articles/rt--pcr-the-basics.html
+- Thermo Fisher Scientific [Internet]. Waltham (MA): Thermo Fisher Scientific, Inc.; c2024. What is qPCR?; 2020 Feb 7 [cited 2024 May 22]; [about 3 screens]. Available from: https://www.thermofisher.com/blog/ask-a-scientist/what-is-qpcr
+- Verywell Health [Internet]. New York: About, Inc.; c2024. Polymerase Chain Reaction (PCR) for STI Detection and Testing; 2024 Apr 29 [cited 2024 May 22]; [about 6 screens]. Available from: https://www.verywellhealth.com/polymerase-chain-reaction-pcr-3132814
+The information on this site should not be used as a substitute for professional medical care or advice. Contact a health care provider if you have questions about your health.

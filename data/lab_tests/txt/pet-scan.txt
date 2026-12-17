@@ -1,0 +1,75 @@
+PET Scan
+Source: https://medlineplus.gov/lab-tests/pet-scan/
+
+## PET Scan
+
+## What is a PET scan?
+A PET (positron emission tomography) scan is a nuclear imaging test that looks at how well your tissues and organs are working. It also checks for signs of cancer . For the scan, you will get an injection of a small amount of a tracer, which is a safe radioactive substance.
+The tracer settles in areas of your body that have high levels of chemical activity. This activity can be a sign of cancer or other diseases. The tracer can also help measure blood flow, oxygen use, and changes in the metabolism of a particular tissue or organ. Metabolism is the process your body uses to make energy from the food you eat.
+Chemical changes in your body can show up before you even have symptoms of a disease. Since a PET scan can see how your organs are working in real-time, it can find signs of disease at an early stage, often before the disease can be seen on other imaging tests.
+Other names: positron emission tomography
+
+## What is it used for?
+A PET scan is most often used to:
+- Diagnose or monitor certain cancers, including breast , thyroid , and lung cancers
+- Find out how well your heart muscle is working
+- Check blood flow to your heart
+- Check for signs of certain brain disorders, such as Parkinson's disease , Huntington's disease , Alzheimer's disease , and other types of dementia
+A PET scan is often done along with a CT scan , a type of x-ray that takes a series of pictures as it rotates around you.
+
+## Why do I need a PET scan?
+You may need a PET scan to find out if you have cancer. If you've already been diagnosed with cancer, you may need this test to see if your cancer treatment is working.
+A PET scan also helps diagnose and monitor heart and brain diseases. So you may need this test if you:
+- Have a family history of heart disease .
+- Are being treated for heart disease. This test can show if the treatment is working.
+- Have symptoms of a brain disease , such as tremors , memory problems, and/or seizures .
+
+## What happens during a PET scan?
+Before the scan, you will change into a hospital gown. You may be asked to empty your bladder. During the scan:
+- A health care provider will inject the radioactive tracer into your vein through an intravenous (IV) line. The tracer sends out a form of energy called gamma rays. The scanner picks up the rays to create images of the inside of your body.
+- You will need to wait for your body to absorb the tracer, which takes 45 to 60 minutes.
+- You will then lie on a narrow, padded table, which will slide into a large, donut-shaped scanner.
+- The scanner will move slowly across your body to capture images. As this happens, you will need to be very still for about 30 minutes.
+- You will hear clicking or buzzing noises as the images are taken.
+- The scanner will send images to a computer monitor for your provider to review.
+- Your provider will then remove the IV line.
+The test takes about two hours to complete, including the time you wait for the tracer to be absorbed by your body.
+
+## Will I need to do anything to prepare for the test?
+Talk to your provider about how to prepare for the test.
+- You may be asked to fast (not eat or drink) for four to six hours before the test.
+- You may be asked to avoid tobacco products and food or drinks with caffeine Â or alcohol for 24 hours before the test.
+- If you have diabetes Â and use insulin, you may need to change the timing of your regular dose. Your provider will give you specific instructions about adjusting your insulin since people with diabetes may not absorb the sugar in the tracer. This may affect the results of your scan.
+- You may need to stop taking other medicines or supplements before the test, so tell your provider about everything you take. But don't stop taking any medicines unless your provider tells you to.
+- Also, tell your provider if you have claustrophobia (fear of enclosed spaces). Your provider may decide to give you a medicine to help you relax during the test.
+
+## Are there any risks to the test?
+There is very little exposure to radiation in a PET scan. Only a small amount of radioactive substance is used, and it will leave your body through your urine and stool (poop) within 2 to 10 hours. Drink more water after the test to help remove the remaining tracer from your body.
+While radiation exposure in a PET scan is safe for most adults, it can be harmful to a developing baby . So be sure to tell your provider if you are pregnant or think you may be pregnant. Also, tell your provider if you are breastfeeding , since the tracer may contaminate your breast milk.
+Allergic reactions to the tracer are rare and usually mild.
+
+## What do the results mean?
+Depending on which part of the body was being scanned, your results may show signs of:
+- Cancer. Cancer cells show up as bright spots on a PET scan.
+- Heart disease. The scan can show decreased blood flow to the heart.
+- A brain disorder. The scan may show changes in certain brain chemicals that can be a sign of a disease.
+Some cancers donât show up on a PET scan, so your provider may order additional tests based on your symptoms and medical history. If you also had a CT scan, your provider will review the results of the two scans to help make a diagnosis.Â
+If you have questions about your results, talk to your provider.
+
+## Is there anything else I need to know about a PET scan?
+Your PET scan results will be looked at by a radiologist, a doctor who specializes in diagnosing and treating medical conditions using imaging technologies. They will share the results with your provider.
+
+## References
+- ACR: American College of Radiology [Internet]. Reston (VA): American College of Radiology; What Is a Radiologist?; [cited 2024 May 4]; [about 2 screens]. Available from: https://www.acr.org/Practice-Management-Quality-Informatics/Practice-Toolkit/Patient-Resources/About-Radiology
+- American Cancer Society [Internet]. Atlanta (GA): American Cancer Society; c2024. Nuclear Medicine Scans for Cancer; [cited 2024 May 4]; [about 2 screens]. Available from: https://www.cancer.org/cancer/diagnosis-staging/tests/imaging-tests/nuclear-medicine-scans-for-cancer.html
+- American Heart Association [Internet]. Dallas (TX): American Heart Association Inc.; c2024. Positron Emission Tomography (PET); [cited 2024 May 4]; [about 4 screens]. Available from: https://www.heart.org/en/health-topics/heart-attack/diagnosing-a-heart-attack/positron-emission-tomography-pet
+- Cleveland Clinic: Health Library: Diseases & Conditions [Internet]. Cleveland (OH): Cleveland Clinic; c2024. Dementia; [reviewed 2022 Mar 12; cited 2024 May 4]; [about 12 screens]. Available from: https://my.clevelandclinic.org/health/diseases/9170-dementia
+- Cleveland Clinic: Health Library: Diagnostics & Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2024. PET Scan; [reviewed 2022 Oct 19; cited 2024 May 4]; [about 9 screens]. Available from: https://my.clevelandclinic.org/health/diagnostics/10123-pet-scan
+- Kapoor M, Kasi A. PET Scanning. [Updated 2022 Oct 3; cited 2024 May 4]; [about 5 screens]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2024 Jan-. Available from: https://www.ncbi.nlm.nih.gov/books/NBK559089/
+- Mayo Clinic [Internet]. Mayo Foundation for Medical Education and Research; c1998-2024. Positron emission tomography scan; [cited 2024 May 4]; [about 6 screens]. Available from: https://www.mayoclinic.org/tests-procedures/pet-scan/about/pac-20385078
+- Merck Manual Consumer Version [Internet]. Kenilworth (NJ): Merck & Co. Inc.; c2024. Positron Emission Tomography (PET); [updated 2023 Nov; cited 2024 May 4]; [about 3 screens]. Available from: https://www.merckmanuals.com/home/special-subjects/common-imaging-tests/positron-emission-tomography-pet
+- National Cancer Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; NCI Dictionary of Cancer Terms: PET Scan; [cited 2024 May 4]; [about 1 screen]. Available from: https://www.cancer.gov/publications/dictionaries/cancer-terms/def/pet-scan
+- Nemours KidsHealth [Internet]. Jacksonville (FL): The Nemours Foundation; c1995-2023.PET/MRI Scan; [reviewed 2021 Jan; cited 2024 May 4]; [about 4 screens]. Available from: https://kidshealth.org/en/parents/pet-mri.html#
+- RadiologyInfo.org [Internet]. Radiological Society of North America, Inc.; c2024. PET/CT; [reviewed 2023 May 1; cited 2024 May 4]; [about 6 screens]. Available from: https://www.radiologyinfo.org/en/info.cfm?pg=PET
+- Verywell Health [Internet]. New York: About, Inc.; c2024. What Is a PET Scan?; [updated 2024 Apr 11; cited 2024 May 4]; [about 7 screens]. Available from: https://www.verywellhealth.com/what-to-expect-during-a-petct-scan-2252467
+The information on this site should not be used as a substitute for professional medical care or advice. Contact a health care provider if you have questions about your health.
