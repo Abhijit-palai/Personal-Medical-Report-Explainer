@@ -1,13 +1,11 @@
 """
 This file to load data to Vector store (Chroma)
 """
-from langchain_huggingface import HuggingFaceEmbeddings
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_core.documents import Document
 from src.config import base_dir
 from src.vec_store import get_vector_store
 import json
-from langchain_chroma import Chroma
 
 JSON_DIR = base_dir / "data" / "lab_tests" / "json"
 
@@ -44,3 +42,6 @@ def main():
     vec_store.reset_collection()  # avoid duplicates on re-run
     vec_store.add_documents(chunks)
     print(f"Stored {len(chunks)} chunks")
+
+if __name__ == '__main__':
+    main()
