@@ -15,6 +15,8 @@ JSON_DIR = DATA_DIR / "lab_tests" / "json"                 # lab test pages (scr
 HEALTH_TOPICS_DIR = DATA_DIR / "health_topics" / "json"    # health topics (XML converter)
 CHROMA_DIR = base_dir/ "chroma_db"                        # vector database folder
 SAMPLE_DIR = base_dir / "sample_reports"
+XML_DIR = DATA_DIR / "xml"     
+
 api_key = os.getenv('GOOGLE_API_KEY')
 
 model = ChatGoogleGenerativeAI(

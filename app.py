@@ -1,18 +1,25 @@
 """
-app.py  (project root)
 Streamlit UI styled like a laboratory medical report.
 
-Run from the project root:
-    streamlit run app.py
 """
 
 import html
+import io
 from datetime import date
 
 import streamlit as st
 
 from src.chain import get_chain
-from src.parser import SUPPORTED_TYPES, extract_text, parse_report
+from src.config import model
+from src.document import (
+    analyze_file,
+    analyze_text,
+    build_doc_questions,
+    from_regex,
+    of_kind,
+    test_results,
+)
+from src.parser import SUPPORTED_TYPES, extract_text, redact
 
 MAX_QUESTIONS = 8  # keeps API usage and waiting time reasonable
 
@@ -80,11 +87,14 @@ def load_chain():
     return get_chain()
 
 
-def ask(chain, question: str) -> str:
+def stream_answer(chain, question: str, topic: str = ""):
+    """Yield the answer piece by piece, so st.write_stream can show it as it is written."""
+    # topic = clean search term used for the fallback links
+    inp = {"question": question, "topic": topic} if topic else question
     try:
-        return chain.invoke(question)
+        yield from chain.stream(inp)
     except Exception as e:
-        return f"Sorry, something went wrong: {e}"
+        yield f"Sorry, something went wrong: {e}"
 
 
 def fmt_range(r) -> str:
@@ -139,6 +149,77 @@ def section(title: str):
     st.markdown(f"<div class='sec-title'>{title}</div>", unsafe_allow_html=True)
 
 
+def simple_table_html(headers, rows) -> str:
+    """Small report-style table. Every cell is HTML-escaped."""
+    head = "".join(f"<th>{html.escape(h)}</th>" for h in headers)
+    body = "".join(
+        "<tr>" + "".join(f"<td>{html.escape(c)}</td>" for c in row) + "</tr>" for row in rows
+    )
+    return f"<table class='rpt'><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table>"
+
+
+def render_document(doc, how: str, include_normal: bool, chain):
+    """Show whatever was found in the document, then explain each item with the RAG chain."""
+    if not doc.items:
+        st.error(
+            "I could not find any medical content in this document. "
+            "Open the text box above to see what was read from your file."
+        )
+        return
+    if how in ("ai", "vision"):
+        st.info("This document was read with AI. Please check that the details below match your document.")
+
+    tests = test_results(doc)
+    diagnoses = of_kind(doc, "diagnosis")
+    findings = of_kind(doc, "finding")
+    medicines = of_kind(doc, "medicine")
+    advice = of_kind(doc, "advice")
+
+    section("Document summary")
+    if doc.document_type:
+        st.caption(f"Document type: {doc.document_type}")
+    if diagnoses:
+        chips = " ".join(f"<span class='flag flag-unknown'>{html.escape(d.name)}</span>" for d in diagnoses)
+        st.markdown(f"**Diagnosis written in the document:** {chips}", unsafe_allow_html=True)
+    if tests:
+        st.markdown("**Test results**")
+        st.markdown(summary_html(tests), unsafe_allow_html=True)
+        st.markdown(table_html(tests), unsafe_allow_html=True)
+    if findings:
+        st.markdown("**Findings**")
+        st.markdown(
+            simple_table_html(["Item", "As written"], [(f.name, f.value) for f in findings]),
+            unsafe_allow_html=True,
+        )
+    if medicines:
+        st.markdown("**Medicines (exactly as written)**")
+        st.markdown(
+            simple_table_html(["Medicine", "Instructions"], [(m.name, m.note) for m in medicines]),
+            unsafe_allow_html=True,
+        )
+        st.caption("Take medicines only as your doctor prescribed. This app never changes a prescription.")
+    if advice:
+        st.markdown("**Advice / follow-up**")
+        for item in advice:
+            st.markdown(f"- {item.name} {item.value}".strip())
+
+    all_items = build_doc_questions(doc, include_normal=include_normal, limit=1000)
+    if not all_items:
+        st.success("All results are within the ranges printed on the document.")
+        return
+    if len(all_items) > MAX_QUESTIONS:
+        st.info(f"Showing the first {MAX_QUESTIONS} of {len(all_items)} items.")
+
+    section("Interpretation notes")
+    for it in all_items[:MAX_QUESTIONS]:
+        with st.container(border=True):
+            st.markdown(
+                f"<div class='note-head note-{it['status']}'>{html.escape(it['label'])}</div>",
+                unsafe_allow_html=True,
+            )
+            st.write_stream(stream_answer(chain, it["question"], topic=it["topic"]))
+
+
 # ---------- Letterhead ----------
 st.markdown(CSS, unsafe_allow_html=True)
 st.markdown(
@@ -157,80 +238,78 @@ st.markdown(
 )
 
 chain = load_chain()
-tab_report, tab_ask = st.tabs(["📄 Explain my report", "💬 Ask a question"])
+MIME_BY_EXT = {"pdf": "application/pdf", "png": "image/png", "jpg": "image/jpeg", "jpeg": "image/jpeg"}
 
-# ---------- Tab 1: explain a report ----------
-with tab_report:
-    section("Report input")
-    st.caption("Each line should look like: `Hemoglobin  10.2  g/dL  12.0 - 15.5`")
-    uploaded = st.file_uploader("Upload report (.pdf, .docx, .txt, .csv or .json)", type=SUPPORTED_TYPES)
-    pasted = st.text_area("...or paste report text", height=140)
-    include_normal = st.checkbox("Also explain normal results", value=False)
+tab_doc, tab_ask = st.tabs(["📄 Explain my document", "💬 Ask a question"])
 
-    report_text = ""
-    if uploaded is not None:
-        try:
-            report_text = extract_text(uploaded, uploaded.name)
-        except Exception as e:
-            st.error(f"Could not read this file: {e}")
-        if uploaded is not None and not report_text.strip() and uploaded.name.lower().endswith(".pdf"):
-            st.warning(
-                "No text found in this PDF. It may be a scanned image, which this app "
-                "cannot read yet. Try a text-based PDF, a .docx file, or paste the text."
-            )
-    elif pasted.strip():
-        report_text = pasted
+# ---------- Tab 1: explain any medical document ----------
+with tab_doc:
+    section("Document input")
+    st.caption(
+        "Lab reports, doctor's notes, prescriptions, discharge summaries and more. "
+        "Accepted: PDF, DOCX, TXT, MD, CSV, JSON, XLSX, HTML and images (PNG, JPG)."
+    )
+    uploaded = st.file_uploader("Upload your document", type=SUPPORTED_TYPES)
+    pasted = st.text_area("...or paste the text", height=140)
+    include_normal = st.checkbox("Also explain normal test results", value=False)
+    use_ai = st.checkbox(
+        "Use AI to understand the document (names, phone numbers, IDs and addresses are removed "
+        "from the text before it is sent to Gemini)",
+        value=True,
+    )
+    use_vision = st.checkbox(
+        "Also let AI read scanned PDFs and images (the WHOLE file, including any personal "
+        "details, is sent to Gemini)",
+        value=False,
+    )
 
-    if st.button("Generate report summary", key="report_btn"):
-        if not report_text.strip():
-            st.info("Please upload a file or paste some text first.")
-        else:
-            results = parse_report(report_text)
-            used_fallback = False
-            if not results:  # second try: accept lines that have no reference range
-                results = parse_report(report_text, allow_no_range=True)
-                used_fallback = bool(results)
+    if st.button("Explain my document", key="doc_btn"):
+        data = uploaded.getvalue() if uploaded is not None else None
+        ext = uploaded.name.rsplit(".", 1)[-1].lower() if uploaded is not None else ""
 
-            with st.expander("Text read from your file (for checking)"):
-                st.text(report_text[:3000] or "(nothing was read)")
+        # 1. get the text
+        text = ""
+        if uploaded is not None:
+            try:
+                text = extract_text(io.BytesIO(data), uploaded.name)
+            except Exception as e:
+                st.error(f"Could not read this file: {e}")
+        elif pasted.strip():
+            text = pasted
 
-            if not results:
-                st.error(
-                    "No test results were found. Each test should be on one line with a "
-                    "number, for example: Hemoglobin  10.2  g/dL  12.0 - 15.5. "
-                    "Open the box above to see what was read from your file. "
-                    "You can also use the 'Ask a question' tab."
-                )
+        # 2. understand it
+        doc, how = None, ""
+        if text.strip():
+            if use_ai:
+                with st.spinner("Reading your document..."):
+                    try:
+                        doc, how = analyze_text(text,model), "ai"
+                    except Exception as e:
+                        st.warning(f"AI reading failed ({e}). Trying the basic reader instead.")
+            if doc is None or not doc.items:
+                doc, how = from_regex(text), "basic"
+            with st.expander("Text read from your file" + (" (personal details removed)" if use_ai else "")):
+                st.text((redact(text) if use_ai else text)[:3000])
+        elif data is not None and ext in MIME_BY_EXT:
+            if use_vision:
+                with st.spinner("Reading the scanned file with AI..."):
+                    try:
+                        doc, how = analyze_file(data, MIME_BY_EXT[ext], llm), "vision"
+                    except Exception as e:
+                        st.error(str(e))
             else:
-                if used_fallback:
-                    st.info(
-                        "No reference ranges were found in this report, so results cannot be "
-                        "marked high or low. I will explain what each test measures instead."
-                    )
-                section("Test results")
-                st.markdown(summary_html(results), unsafe_allow_html=True)
-                st.markdown(table_html(results), unsafe_allow_html=True)
+                st.warning(
+                    "No readable text was found. This looks like a scanned document or an image. "
+                    "Tick 'Also let AI read scanned PDFs and images' to try reading it with AI."
+                )
+        elif uploaded is not None:
+            st.warning("No text was found in this file.")
+        else:
+            st.info("Please upload a file or paste some text first.")
 
-                chosen = [r for r in results if include_normal or r.status != "normal"]
-                if not chosen:
-                    st.success("All results are within the ranges printed on your report.")
-                else:
-                    if len(chosen) > MAX_QUESTIONS:
-                        st.info(f"Showing the first {MAX_QUESTIONS} of {len(chosen)} results.")
-                        chosen = chosen[:MAX_QUESTIONS]
-
-                    section("Interpretation notes")
-                    for r in chosen:
-                        status_text = "NO RANGE" if r.status == "unknown" else r.status.upper()
-                        with st.container(border=True):
-                            st.markdown(
-                                f"<div class='note-head note-{r.status}'>"
-                                f"{html.escape(r.name)} &nbsp;·&nbsp; {r.value:g} "
-                                f"{html.escape(r.unit)} &nbsp;·&nbsp; {status_text}</div>",
-                                unsafe_allow_html=True,
-                            )
-                            with st.spinner("Searching trusted sources..."):
-                                st.markdown(ask(chain, r.to_question()))
+        # 3. show and explain
+        if doc is not None:
+            render_document(doc, how, include_normal, chain)
 
 # ---------- Tab 2: ask a question ----------
 with tab_ask:
@@ -243,8 +322,7 @@ with tab_ask:
             st.markdown(
                 "<div class='note-head'>Answer</div>", unsafe_allow_html=True
             )
-            with st.spinner("Searching trusted sources..."):
-                st.markdown(ask(chain, question.strip()))
+            st.write_stream(stream_answer(chain, question.strip()))
 
 # ---------- Footer ----------
 st.markdown(

@@ -1,5 +1,5 @@
 """
-src/ingest.py
+
 Builds the knowledge base (Chroma vector database) for the RAG app.
 
 It combines TWO data sources:
@@ -11,10 +11,6 @@ It combines TWO data sources:
 Steps:
   load lab tests + health topics -> split into chunks -> embed -> save to Chroma
 
-Run from the project root:
-    python -m src.ingest
-
-Credit: information is from MedlinePlus.gov (U.S. National Library of Medicine).
 """
 
 import json

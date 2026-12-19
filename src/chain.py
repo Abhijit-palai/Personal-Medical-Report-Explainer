@@ -1,5 +1,5 @@
 """
-src/chain.py
+
 RAG chain: question -> retrieve chunks -> fill prompt -> LLM -> text answer.
 LangSmith traces every step automatically (set LANGSMITH_* in .env).
 
@@ -7,15 +7,14 @@ If the knowledge base cannot answer, the prompt tells the model to share the
 "fallback links" built here. The links are created in code (not by the LLM),
 so the model never has to invent a URL.
 
-Test it from the project root:
-    python -m src.chain
 """
 
 import re
+from operator import itemgetter
 from urllib.parse import quote_plus
 
 from langchain_core.output_parsers import StrOutputParser
-from langchain_core.runnables import RunnableLambda, RunnablePassthrough
+from langchain_core.runnables import RunnableLambda
 
 from src.config import model
 from src.prompts import prompt
@@ -34,33 +33,46 @@ def format_docs(docs) -> str:
     )
 
 
+def clean_topic(text: str) -> str:
+    """'Endometrial Thickness (ET)' -> 'endometrial thickness'."""
+    text = re.sub(r"\([^)]*\)", "", text.lower())
+    return re.sub(r"\s+", " ", text).strip(" ?.!,")
+
+
 def search_term(question: str) -> str:
     """Shorten a question to its keywords, e.g. 'What is ovulation in women?' -> 'ovulation in women'."""
-    term = question.strip().lower()
-    term = re.sub(r"\([^)]*\)", "", term)  # drop "(165 mg/dL)"
+    term = clean_topic(question)
     term = re.sub(r"^(what|how|why|when|who|which)\b(\s+(is|are|does|do|can|to))?(\s+(the|a|an))?\s+", "", term)
-    term = term.strip(" ?.!")
     term = re.sub(r"\s+(mean|means)$", "", term)  # "... result mean" -> "... result"
-    term = re.sub(r"\s+", " ", term)  # collapse double spaces
     return term or question.strip()
 
 
-def build_fallback_links(question: str) -> str:
+def build_fallback_links(term: str) -> str:
     """Trusted links to show when the knowledge base has no answer."""
-    term = search_term(question)
     return (
         f"- Search MedlinePlus for '{term}': {MEDLINEPLUS_SEARCH}{quote_plus(term)}\n"
         f"- MedlinePlus A-Z list of health topics: {MEDLINEPLUS_TOPICS_AZ}"
     )
 
 
+def _normalize_input(inp) -> dict:
+    """Accept a plain question string or a {"question", "topic"} dict."""
+    if isinstance(inp, dict):
+        question = inp["question"]
+        topic = clean_topic(inp["topic"]) if inp.get("topic") else search_term(question)
+    else:
+        question, topic = inp, search_term(inp)
+    return {"question": question, "topic": topic}
+
+
 def get_chain():
     retriever = get_retriever()  # build once, reuse for every question
     return (
-        {
-            "context": retriever | format_docs,
-            "question": RunnablePassthrough(),
-            "fallback_links": RunnableLambda(build_fallback_links),
+        RunnableLambda(_normalize_input)
+        | {
+            "context": itemgetter("question") | retriever | format_docs,
+            "question": itemgetter("question"),
+            "fallback_links": itemgetter("topic") | RunnableLambda(build_fallback_links),
         }
         | prompt
         | model
