@@ -1,5 +1,4 @@
 """
-src/vectorstore.py
 The ONE place where the Chroma vector database is defined.
 Both ingest.py and retriever.py import get_vector_store() from here.
 """

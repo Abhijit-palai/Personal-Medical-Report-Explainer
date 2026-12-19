@@ -1,5 +1,4 @@
 """
-src/prompts.py
 System prompt, safety rules and the prompt template for the RAG chain.
 """
 
