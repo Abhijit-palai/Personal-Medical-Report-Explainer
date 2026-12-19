@@ -13,3 +13,5 @@ chromadb
 pypdf                  
 streamlit              
 langsmith 
+pdfplumber
+python-docx
