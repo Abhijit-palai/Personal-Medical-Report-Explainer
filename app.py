@@ -42,6 +42,9 @@ CSS = """
 .lab-title { font-size: 1.45rem; font-weight: 700; letter-spacing: 1.5px; }
 .lab-sub { font-size: .85rem; opacity: .9; margin-top: 2px; }
 .lab-meta { font-size: .78rem; text-align: right; line-height: 1.5; opacity: .95; }
+.lab-meta a { color: #ffffff; text-decoration: underline; font-weight: 600; }
+.lab-meta a:hover { color: #bfe9e6; }
+.footer a { color: #0b5c7a; font-weight: 600; }
 .notice {
     background: #fff8e6; border: 1px solid #f0d78c; border-left: 5px solid #e0a800;
     color: #5c4a00; padding: .6rem .9rem; font-size: .83rem; border-radius: 3px; margin-bottom: 1rem;
@@ -226,7 +229,7 @@ st.markdown(
     f"""<div class='letterhead'>
 <div><div class='lab-title'>🩺 MEDICAL REPORT EXPLAINER</div>
 <div class='lab-sub'>Laboratory results in plain language</div></div>
-<div class='lab-meta'>Date: {date.today().strftime('%d %b %Y')}<br>Knowledge source: MedlinePlus.gov</div>
+<div class='lab-meta'>Date: {date.today().strftime('%d %b %Y')}<br>Knowledge source: <a href='https://medlineplus.gov' target='_blank' rel='noopener noreferrer'>MedlinePlus.gov</a></div>
 </div>""",
     unsafe_allow_html=True,
 )
@@ -294,7 +297,7 @@ with tab_doc:
             if use_vision:
                 with st.spinner("Reading the scanned file with AI..."):
                     try:
-                        doc, how = analyze_file(data, MIME_BY_EXT[ext], llm), "vision"
+                        doc, how = analyze_file(data, MIME_BY_EXT[ext], model), "vision"
                     except Exception as e:
                         st.error(str(e))
             else:
