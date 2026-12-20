@@ -1,6 +1,9 @@
 """
+app.py  (project root)
 Streamlit UI styled like a laboratory medical report.
 
+Run from the project root:
+    streamlit run app.py
 """
 
 import html
@@ -240,6 +243,26 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
+@st.cache_resource(show_spinner="Building the knowledge base (first start only)...")
+def ensure_database() -> str:
+    """On a fresh deployment (for example Streamlit Cloud) the vector DB does not exist yet: build it once."""
+    from src.vec_store import get_vector_store
+
+    if get_vector_store()._collection.count() > 0:
+        return ""
+    from src.ingest import main as build_database
+
+    try:
+        build_database()
+        return ""
+    except SystemExit as e:  # ingest stops with a message when no data files are found
+        return str(e)
+
+
+db_error = ensure_database()
+if db_error:
+    st.error(f"The knowledge base is empty. {db_error}")
+
 chain = load_chain()
 MIME_BY_EXT = {"pdf": "application/pdf", "png": "image/png", "jpg": "image/jpeg", "jpeg": "image/jpeg"}
 
@@ -286,7 +309,7 @@ with tab_doc:
             if use_ai:
                 with st.spinner("Reading your document..."):
                     try:
-                        doc, how = analyze_text(text,model), "ai"
+                        doc, how = analyze_text(text, model), "ai"
                     except Exception as e:
                         st.warning(f"AI reading failed ({e}). Trying the basic reader instead.")
             if doc is None or not doc.items:
@@ -329,7 +352,7 @@ with tab_ask:
 
 # ---------- Footer ----------
 st.markdown(
-    "<div class='footer'>Information from MedlinePlus.gov, U.S. National Library of Medicine. "
+    "<div class='footer'>Information from <a href='https://medlineplus.gov' target='_blank' rel='noopener noreferrer'>MedlinePlus.gov</a>, U.S. National Library of Medicine. "
     "Reference ranges differ between laboratories: always compare with the range printed on "
     "your own report.<br>This tool does not provide medical advice, diagnosis or treatment.</div>",
     unsafe_allow_html=True,
