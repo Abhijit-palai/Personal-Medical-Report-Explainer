@@ -233,7 +233,7 @@ Observed behaviour during development (qualitative, no benchmark numbers):
 
 ## Live Demo
 
-🚀 **Try the application:** [Personal Medical Report Explainer](YOUR_LIVE_URL)
+🚀 **Try the application:** [Personal Medical Report Explainer](https://5l39rjvtgf82lr96evrrmo.streamlit.app/)
 
 Quick try with a fake report (paste it into the app):
 
