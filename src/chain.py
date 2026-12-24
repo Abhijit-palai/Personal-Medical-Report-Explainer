@@ -79,6 +79,19 @@ def get_chain():
         | StrOutputParser()
     )
 
+def generate_answer(question: str, docs: list, topic: str = "") -> str:
+    """Write an answer from chunks you ALREADY have (the evaluation scripts use this).
+
+    get_chain() does retrieve + answer in one go. Evaluation needs the two steps
+    apart: it tests the retriever alone, then the answer step alone.
+    """
+    term = clean_topic(topic) if topic else search_term(question)
+    answer_chain = prompt | model | StrOutputParser()
+    return answer_chain.invoke({
+        "context": format_docs(docs),
+        "question": question,
+        "fallback_links": build_fallback_links(term),
+    })
 
 if __name__ == "__main__":
     chain = get_chain()
