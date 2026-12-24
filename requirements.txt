@@ -16,3 +16,4 @@ langsmith
 pdfplumber
 python-docx
 openpyxl
+deepeval>=4.0
