@@ -1,0 +1,24 @@
+[
+  {"id": "d1_lab_simple", "regex_should_work": true,
+   "text": "LABORATORY REPORT\nHemoglobin        10.2   g/dL    12.0 - 15.5\nLDL Cholesterol   165    mg/dL   < 100\nHDL Cholesterol   55     mg/dL   > 40\nHbA1c             6.1    %       4.0 - 5.6\nTSH               2.1    mIU/L   0.4 - 4.0\n",
+   "secrets": [],
+   "expected": [
+     {"name_contains": "hemoglobin", "value": 10.2, "status": "low"},
+     {"name_contains": "ldl", "value": 165, "status": "high"},
+     {"name_contains": "hdl", "value": 55, "status": "normal"},
+     {"name_contains": "hba1c", "value": 6.1, "status": "high"},
+     {"name_contains": "tsh", "value": 2.1, "status": "normal"}]},
+  {"id": "d2_lab_messy_layout", "regex_should_work": false,
+   "text": "LABORATORY REPORT\nTest: Total Cholesterol\nResult: 232 mg/dL\nDesirable: Below 200\n\nTest: Creatinine\nResult: 0.9 mg/dL\nBiological Ref. Interval: 0.6 to 1.2\n",
+   "secrets": [],
+   "expected": [
+     {"name_contains": "cholesterol", "value": 232, "status": "high"},
+     {"name_contains": "creatinine", "value": 0.9, "status": "normal"}]},
+  {"id": "d3_case_sheet", "regex_should_work": false,
+   "text": "OP CASE SHEET\nMRN: ABC102408030242 Date: March 22, 2025 12:02\nPatient Name: Miss JANE EXAMPLE DOE Department: GYNAECOLOGY\nAddress: SOME VILLAGE, SOME STATE Consultation Type: REVISIT\nVisit No: OP-002 Mobile No: 9876543210\nHISTORY\nF/c/o endometriosis; came to show USG reports.\nDiagnosis: Endometriosis\nINVESTIGATION - USG PELVIS\nUterus: Appears slightly retroverted, heterogeneous.\nEndometrial Thickness (ET): 8.7 mm\nRx\n1. Continue TAB EXAMPLEMED for 1 year.\n",
+   "secrets": ["JANE", "9876543210", "ABC1024", "SOME VILLAGE"],
+   "expected": [
+     {"name_contains": "endometriosis", "kind_in": ["diagnosis"]},
+     {"name_contains": "examplemed", "kind_in": ["medicine"]},
+     {"name_contains": "endometrial thickness", "value": 8.7}]}
+]
