@@ -16,7 +16,7 @@ import time
 from deepeval.test_case import LLMTestCase
 from streamlit.testing.v1 import AppTest
 
-from evaluation import helpers
+from evals import helpers
 
 APP_FILE = str(helpers.ROOT / "app.py")
 SAMPLE_LAB = "Hemoglobin 10.2 g/dL 12.0 - 15.5\nLDL Cholesterol 165 mg/dL < 100\nTSH 2.1 mIU/L 0.4 - 4.0"
